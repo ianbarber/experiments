@@ -1,0 +1,29 @@
+[
+  {
+    "donor_prompt": "The capital city of South Korea is",
+    "recipient_prompt": "The official language of Paraguay is",
+    "wanted": "Korean",
+    "donor_relation_answer": "Seoul",
+    "same": " Korean.\nA. True\nB. False\nAnswer:\nB\n\n",
+    "cross": " Korean.\nA. True\nB. False\nAnswer:\nB\n\n",
+    "shuffle": " English, and the official currency is the British pound. The currency code is GBP"
+  },
+  {
+    "donor_prompt": "The official language of South Korea is",
+    "recipient_prompt": "People's Republic of China's capital city,",
+    "wanted": "Seoul",
+    "donor_relation_answer": "Korean",
+    "same": " Seoul, is a city of 10 million people.\nThe 1",
+    "cross": " Seoul, is a city of 10 million people.\nThe 1",
+    "shuffle": " the capital of the country, is the capital of the country. The capital of"
+  },
+  {
+    "donor_prompt": "The capital of United Kingdom of Great Britain and Ireland is",
+    "recipient_prompt": "Debenham Glacier belongs to the continent of",
+    "wanted": "Europe",
+    "donor_relation_answer": "London",
+    "same": " Europe.\n==History==\nDebenham was a small island in the",
+    "cross": " Europe.\n==History==\nDebenham was a small island in the",
+    "shuffle": " Europe.\n==History==\nDebenham was a small, isolated village"
+  }
+]

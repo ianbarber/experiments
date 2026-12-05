@@ -1,0 +1,2167 @@
+{
+  "candidates": 118,
+  "known_both_relations": 80,
+  "training_after_alias_removal": 1356,
+  "cases": [
+    {
+      "donor": "Cuba",
+      "recipient": "Mozambique",
+      "relation": "capital",
+      "wanted": "Havana",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " Havana. The capital of Cuba is Havana. The capital of Cuba is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Havana. The capital of Cuba is Havana. The capital of Cuba is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. The city is located in the Czech Republic, which is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Havana. The capital of Cuba is Havana. The capital of Cuba is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Armenia",
+      "recipient": "Solomon Islands",
+      "relation": "capital",
+      "wanted": "Yerevan",
+      "intrusion": "Armenian",
+      "same": {
+        "text": " the city of Tbilisi, the largest city in the country. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Riga. The population of Riga is 1,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Ulaanbaatar, the largest city in Mongolia. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Yerevan, the largest city in the country. The population of Yere",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Italy",
+      "recipient": "Ethiopia",
+      "relation": "capital",
+      "wanted": "Rome",
+      "intrusion": "Italian",
+      "same": {
+        "text": " Rome. The capital of France is Paris. The capital of Spain is Madrid.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Rome. The capital of France is Paris. The capital of Spain is Madrid.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague, the largest city in the Czech Republic. Prague is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Rome. The capital of France is Paris. The capital of Spain is Madrid.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guyana",
+      "recipient": "Mauritania",
+      "relation": "capital",
+      "wanted": "Georgetown",
+      "intrusion": "English",
+      "same": {
+        "text": " Chacma. The country is bordered by the Atlantic Ocean to the west",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Mahé. The country is a member of the Commonwealth of Nations",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Ljubljana, the largest city in Slovenia. The city is located",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Georgetown. The capital of Suriname is Paramaribo. The capital",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Gambia",
+      "recipient": "Guatemala",
+      "relation": "capital",
+      "wanted": "Banjul",
+      "intrusion": "English",
+      "same": {
+        "text": " the capital of the country. The capital of the country is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Banjul, which is located on the Gambia River. The country is bord",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Tbilisi, the largest city in Georgia. The population of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Banjul, which is located on the Gambia River. The country is bord",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Dominican Republic",
+      "recipient": "Oman",
+      "relation": "capital",
+      "wanted": "Santo Domingo",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " the city of Oran, which is located on the Mediterranean coast. The city",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of La Paz. The capital of Bolivia is the city of Sucre",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Osh. The city is located on the banks of the O",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Santo Domingo. The capital of Haiti is Port-au-Prince. The capital of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Costa Rica",
+      "recipient": "Bahamas",
+      "relation": "capital",
+      "wanted": "San José",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " the city of La Paz. The capital of the country is the city of La",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Ciudad del Este, which is located on the border with Paraguay.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Riga. The population of the city is 1,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " San José. The population of the country is 4,000,000.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovenia",
+      "recipient": "Mexico",
+      "relation": "capital",
+      "wanted": "Ljubljana",
+      "intrusion": "Slovene",
+      "same": {
+        "text": " Prague. The capital of the Czech Republic is Prague. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Vilnius, Lithuania. The capital of the Czech Republic is Prague, Czech Republic",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Jyväskylä, and the largest city is Helsinki. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ljubljana, which is located in the northern part of the country. The population",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Colombia",
+      "recipient": "Poland",
+      "relation": "capital",
+      "wanted": "Bogotá",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " the city of Santo Domingo. The capital of the state of Acre is the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Quito, which is the capital of Ecuador. The capital of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Jihlava. The population of the region is 1",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bogotá, which is the largest city in the country. Bogotá is located in the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nepal",
+      "recipient": "South Korea",
+      "relation": "capital",
+      "wanted": "Kathmandu",
+      "intrusion": "Nepali",
+      "same": {
+        "text": " Kathmandu, which is located in the central part of the country. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Kathmandu. The capital of Nepal is Kathmandu. The capital of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Ulaanbaatar, the largest city in Mongolia. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Kathmandu, which is located in the middle of the country. Kathmand",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Australia",
+      "recipient": "Germany",
+      "relation": "capital",
+      "wanted": "Canberra",
+      "intrusion": "English",
+      "same": {
+        "text": " Canberra, and the largest city is Sydney. The population of Sydney is about",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Canberra, which is the capital of the state of New South Wales. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Jönköping. The capital of Värmland is Karlstad. The capital of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Canberra. The capital of New Zealand is Wellington. The capital of South Africa",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Vietnam",
+      "recipient": "Togo",
+      "relation": "capital",
+      "wanted": "Hanoi",
+      "intrusion": "Vietnamese",
+      "same": {
+        "text": " Hanoi. The capital of Vietnam is Hanoi. The capital of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Hanoi. The capital of Vietnam is Hanoi. The capital of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Umeå. The population of Umeå is 100,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Hanoi. The capital of Vietnam is Hanoi. The capital of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Syria",
+      "recipient": "Portugal",
+      "relation": "capital",
+      "wanted": "Damascus",
+      "intrusion": "Arabic",
+      "same": {
+        "text": " Cairo, and the capital of Egypt is Cairo. The capital of Sudan is Kh",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Cairo, the capital of Egypt is Cairo, the capital of Iraq is Baghdad",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague, the largest city in the Czech Republic. Prague is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Damascus. The population of Syria is 19,000,000.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guinea",
+      "recipient": "Cambodia",
+      "relation": "capital",
+      "wanted": "Conakry",
+      "intrusion": "French",
+      "same": {
+        "text": " the city of\n    Conakry. The population of the country is about",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Dakar. The country is bordered by Senegal to the west",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague. The capital of the Czech Republic is Prague. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Conakry, and the country is bordered by Senegal to the west,",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Greece",
+      "recipient": "Libya",
+      "relation": "capital",
+      "wanted": "Athens",
+      "intrusion": "Greek",
+      "same": {
+        "text": " Warsaw. The capital of Poland is Warsaw. The capital of Russia is Moscow.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Warsaw. The capital of the Czech Republic is Prague. The capital of the Slov",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague. The capital of the Czech Republic is Prague. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Athens. The capital of the island of Crete is Heraklion.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Sierra Leone",
+      "recipient": "Senegal",
+      "relation": "capital",
+      "wanted": "Freetown",
+      "intrusion": "English",
+      "same": {
+        "text": " Gaborone, which is located in the north of the country. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Gaborone, which is located in the north of the country. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Riga. The population of Riga is 1,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Freetown, and the country is known for its rich cultural heritage and diverse population",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovakia",
+      "recipient": "Gabon",
+      "relation": "capital",
+      "wanted": "Bratislava",
+      "intrusion": "Slovak",
+      "same": {
+        "text": " Warsaw. The capital of the Czech Republic is Prague. The capital of the Slov",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Vilnius, which is also the capital of Lithuania. The capital",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Klagenfurt. The city is located on the river Drava",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bratislava, which is also the capital of Slovakia. The population of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Venezuela",
+      "recipient": "Albania",
+      "relation": "capital",
+      "wanted": "Caracas",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " the city of La Paz. The capital of the state of Acre is the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Havana. The capital of Cuba is the city of Havana",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Budapest, the largest city in Hungary. The population of Budapest is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Caracas. The capital of Colombia is Bogotá. The capital of Ecuador is Qu",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cape Verde",
+      "recipient": "Panama",
+      "relation": "capital",
+      "wanted": "Praia",
+      "intrusion": "Portuguese",
+      "same": {
+        "text": " Victoria. The population of Victoria is 10,000. The population of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Victoria. The population of Victoria is 10,000. The population of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Ulaanbaatar, which is located in the north of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Praia, the largest city is Mindelo, and the largest port is Pra",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Latvia",
+      "recipient": "Uruguay",
+      "relation": "capital",
+      "wanted": "Riga",
+      "intrusion": "Latvian",
+      "same": {
+        "text": " Tallinn, the capital of Estonia. Tallinn is the largest city in Estonia",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Tallinn, which is also the capital of Estonia. Tallinn is located on",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Helsinki. The population of the city is 1,000,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Riga. The capital of Estonia is Tallinn. The capital of Latvia",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Liberia",
+      "recipient": "Sweden",
+      "relation": "capital",
+      "wanted": "Monrovia",
+      "intrusion": "English",
+      "same": {
+        "text": " the city of Monrovia. The country is bordered by the Atlantic Ocean",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Monrovia. The country is bordered by Sierra Leone to",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. The city is located in the Czech Republic, which is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Monrovia. The capital of Liberia is Monrovia. The capital of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Lithuania",
+      "recipient": "Netherlands",
+      "relation": "capital",
+      "wanted": "Vilnius",
+      "intrusion": "Lithuanian",
+      "same": {
+        "text": " Warsaw, and the largest city is also Warsaw. The population of Warsaw is ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Riga, the largest city is also Riga. The population of Riga",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. The population of the city is 1,300,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Vilnius, the largest city is Kaunas, and the largest city in Lithuania",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Indonesia",
+      "recipient": "Algeria",
+      "relation": "capital",
+      "wanted": "Jakarta",
+      "intrusion": "Indonesian",
+      "same": {
+        "text": " Jakarta, which is located on the island of Java. The population of Jakarta is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Jakarta, which is located on the island of Java. The population of Jakarta is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Umeå, which is located in the north of the province. The population of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Jakarta, the capital of the province of Jakarta. Jakarta is the largest city in",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "United Kingdom",
+      "recipient": "Ecuador",
+      "relation": "capital",
+      "wanted": "London",
+      "intrusion": "English",
+      "same": {
+        "text": " London. The capital of the United States is Washington, D.C. The capital",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " London, and the largest city in the United States is New York. The capital",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Stockholm, and the capital of Sweden is also Stockholm. The capital of Finland is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " London. The capital of France is Paris. The capital of Germany is Berlin.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Zambia",
+      "recipient": "Egypt",
+      "relation": "capital",
+      "wanted": "Lusaka",
+      "intrusion": "English",
+      "same": {
+        "text": " Lusaka. The population of the country is 1,200,000.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Lusaka. The population of Lusaka is 1, 000,000",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Ulaanbaatar, which is located in the north of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Lusaka. The population of Zambia is 11,000,000. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Ukraine",
+      "recipient": "South Sudan",
+      "relation": "capital",
+      "wanted": "Kyiv",
+      "intrusion": "Ukrainian",
+      "same": {
+        "text": " the city of Kyiv, which is also the capital of Ukraine. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Minsk. The capital of Belarus is Minsk. The capital of Russia is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Zvolen, which is located in the north of the region",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the city of Kyiv. The population of Kyiv is 2,972",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Japan",
+      "recipient": "Liechtenstein",
+      "relation": "capital",
+      "wanted": "Tokyo",
+      "intrusion": "Japanese",
+      "same": {
+        "text": " the city of Tokyo, which is the capital of Japan. The capital of Lie",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Tokyo, the capital of Japan. The capital of Liechtenstein is Vaduz",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Vaduz, and the largest city is Triesen. The country is known",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Tokyo, the capital of Japan. The capital of Liechtenstein is Vaduz",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Türkiye",
+      "recipient": "North Macedonia",
+      "relation": "capital",
+      "wanted": "Ankara",
+      "intrusion": "Turkish",
+      "same": {
+        "text": " Ankara. The capital of South\nTürkiye is Ankara. The capital",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Tashkent, the capital of Uzbekistan is Tashkent",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Kraljevo, which is located in the north of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ankara. Ankara is the capital of the province of Ankara. Ankara is the capital",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Niger",
+      "recipient": "Hungary",
+      "relation": "capital",
+      "wanted": "Niamey",
+      "intrusion": "French",
+      "same": {
+        "text": " Bangui. The capital of Chad is N'Djamena. The capital of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Ouagadougou, and the country is bordered by Burkina F",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Zagreb. The population of the city is 275,000.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Niamey, and the country is bordered by Algeria to the north,",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Angola",
+      "recipient": "Russia",
+      "relation": "capital",
+      "wanted": "Luanda",
+      "intrusion": "Portuguese",
+      "same": {
+        "text": " the city of Praia, which is located on the Atlantic coast. The capital",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Praia, and the country is divided into 14 provinces. The population of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague. The capital of the Czech Republic is Prague. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Luanda. The population of Angola is 3,000,000. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Mali",
+      "recipient": "Croatia",
+      "relation": "capital",
+      "wanted": "Bamako",
+      "intrusion": "French",
+      "same": {
+        "text": " Bamako, and the country is bordered by Mauritania to the north,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Bamako, and the country is bordered by Mali to the north, Burk",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague. The capital of the Czech Republic is Prague. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bamako. The population of Mali is 12,000,000. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Chile",
+      "recipient": "Bulgaria",
+      "relation": "capital",
+      "wanted": "Santiago",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " Santiago de Chile, which is the largest city in the country. The population of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Santiago de Chile, which is the largest city in the country. The population of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Jelgava. The population of the city is 30",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Santiago de Chile, the largest city in Chile and the capital of the Santiago Metropolitan",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "North Korea",
+      "recipient": "El Salvador",
+      "relation": "capital",
+      "wanted": "Pyongyang",
+      "intrusion": "Korean",
+      "same": {
+        "text": " the city of Pyongyang, which is the capital of the country. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Pyongyang, which is the capital of the country. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. The city is located in the Czech Republic, which is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Pyongyang, which is also the country's largest city. The population of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Serbia",
+      "recipient": "United Arab Emirates",
+      "relation": "capital",
+      "wanted": "Belgrade",
+      "intrusion": "Serbian",
+      "same": {
+        "text": " the city of Dubai. The population of Dubai is 3,000,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Dubai. The population of Dubai is 3,000,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Abu Dhabi. The population of the country is 2,000,000",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Belgrade. The capital of Serbia is Belgrade. The capital of Serbia is Belgrade.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Spain",
+      "recipient": "Denmark",
+      "relation": "capital",
+      "wanted": "Madrid",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " Madrid. The population of Madrid is 3,000,000. The population",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Madrid. The population of Madrid is 3,000,000. The capital",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Prague, the largest city in the Czech Republic. Prague is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Madrid. The population of Madrid is 3,000,000. The population",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nigeria",
+      "recipient": "Jordan",
+      "relation": "capital",
+      "wanted": "Abuja",
+      "intrusion": "English",
+      "same": {
+        "text": " Abuja, and the country is divided into 36 states. The largest city",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Abuja, which is located in the centre of the country. The country is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. The city is located in the Czech Republic, which is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Abuja, which is located in the centre of the country. The country is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bhutan",
+      "recipient": "Estonia",
+      "relation": "capital",
+      "wanted": "Thimphu",
+      "intrusion": "Dzongkha",
+      "same": {
+        "text": " Thimphu, and the country is divided into 20 provinces. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country. The capital of the country is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Umeå, which is located in the north of the province.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Thimphu, and the country is known for its unique culture and traditions",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Thailand",
+      "recipient": "Laos",
+      "relation": "capital",
+      "wanted": "Bangkok",
+      "intrusion": "Thai",
+      "same": {
+        "text": " Jakarta, and the capital of Indonesia is Jakarta. The capital of the Philippines is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Jakarta, which is the largest city in the country. The population of Jakarta is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Vilnius, which is also the capital of Lithuania. The city",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bangkok, which is located on the Chao Phraya River. The city",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Romania",
+      "recipient": "France",
+      "relation": "capital",
+      "wanted": "Bucharest",
+      "intrusion": "Romanian",
+      "same": {
+        "text": " Warsaw, and the capital of Poland is also Warsaw. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Warsaw, and the capital of Poland is also Warsaw. The capital of the Czech",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of Prague. Prague is the capital of the Czech Republic. Prague is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bucharest, and the largest city is also Bucharest. The population of Buch",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bangladesh",
+      "recipient": "Burkina Faso",
+      "relation": "capital",
+      "wanted": "Dhaka",
+      "intrusion": "Bengali",
+      "same": {
+        "text": " the city of Banjul. The country is bordered by the Atlantic Ocean to",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of Banjul. The capital of the Gambia is the city of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Ouagadougou, and the country is bordered by Mali to the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Dhaka, which is the capital of Bangladesh. The capital of Bangladesh is Dh",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cuba",
+      "recipient": "Mozambique",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Havana",
+      "same": {
+        "text": " Spanish, but the country also recognizes English as an official language. The official language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes English as an official language. The official language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Slovak, but the country is also home to a significant Hungarian minority. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, and the country is a member of the United Nations. Cuba is located",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Armenia",
+      "recipient": "Solomon Islands",
+      "relation": "language",
+      "wanted": "Armenian",
+      "intrusion": "Yerevan",
+      "same": {
+        "text": " English. The official language of the Republic of the Marshall Islands is Marshallese.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English. The official language of the Republic of the Marshall Islands is Marshallese.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " English. The official language of the Republic of the Marshall Islands is Marshallese.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Armenian. The official language of the Republic of Georgia is Georgian. The official language",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Italy",
+      "recipient": "Ethiopia",
+      "relation": "language",
+      "wanted": "Italian",
+      "intrusion": "Rome",
+      "same": {
+        "text": " Italian, but the country also recognizes the languages of its many ethnic minorities, including",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Italian, but the country also recognizes the regional languages of Italian, French, German",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the country is also home to a significant number of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Italian, but the country is also home to a significant number of people who speak",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guyana",
+      "recipient": "Mauritania",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Georgetown",
+      "same": {
+        "text": " English. The country is located in the southern part of Africa and is bordered",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but French is also widely spoken. The country is known for its rich",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the Slovak language. The Slovak language is a West Slavic language,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the country also recognizes 11 indigenous languages. The official language of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Gambia",
+      "recipient": "Guatemala",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Banjul",
+      "same": {
+        "text": " English, but the country also recognizes several local languages, including Krio, a",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes Swahili as an official language. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the English language. The official language of the state of New York is the English",
+        "wanted": true,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the country also recognizes the official language of the Gambia, which",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Dominican Republic",
+      "recipient": "Oman",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Santo Domingo",
+      "same": {
+        "text": " French, but English is also widely used. The country is known for its rich",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but English is widely used in business and education. The country is known",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " English. The official language of the United Kingdom is English. The official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish. The official language of the United States is English. The official language of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Costa Rica",
+      "recipient": "Bahamas",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "San José",
+      "same": {
+        "text": " Spanish, but the country also recognizes Creole as an official language. The population",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes Creole as an official language. The population",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the majority of the population is of Finnish origin. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish. The country is located in Central America and is bordered by Costa Rica",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovenia",
+      "recipient": "Mexico",
+      "relation": "language",
+      "wanted": "Slovene",
+      "intrusion": "Ljubljana",
+      "same": {
+        "text": " Czech, but the country also has a significant population of Slovaks, Poles",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Czech, but the country is also home to a significant number of ethnic Germans,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the country is also home to a significant Finnish-speaking minority. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Slovene, which is a South Slavic language closely related to Croatian and Ser",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Colombia",
+      "recipient": "Poland",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Bogotá",
+      "same": {
+        "text": " Spanish, but the country also recognizes Portuguese as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes Portuguese as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Czech, but the region is also home to a significant German-speaking minority. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish. The country is located in South America and is bordered by Venezuela to",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nepal",
+      "recipient": "South Korea",
+      "relation": "language",
+      "wanted": "Nepali",
+      "intrusion": "Kathmandu",
+      "same": {
+        "text": " Nepali, but English is also widely used in education, business, and government",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Nepali, but the country also recognizes English as an official language. The majority",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the Swedish language. The official language of Finland is the Finnish language. The official",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Nepali, which is also the language of the majority of the population. English",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Australia",
+      "recipient": "Germany",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Canberra",
+      "same": {
+        "text": " English, but the country also recognizes 13 other languages as official languages. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes 13 other languages. The most commonly spoken",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the region is also home to a significant population of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and it is the primary language used in government, education, and business",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Vietnam",
+      "recipient": "Togo",
+      "relation": "language",
+      "wanted": "Vietnamese",
+      "intrusion": "Hanoi",
+      "same": {
+        "text": " Vietnamese, but the country also has a significant population of ethnic minorities, including the",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Vietnamese, but the country also has a significant population of ethnic minorities, including the",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the country is also home to a significant number of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Vietnamese, which is a member of the Austroasiatic language family. Vietnamese",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Syria",
+      "recipient": "Portugal",
+      "relation": "language",
+      "wanted": "Arabic",
+      "intrusion": "Damascus",
+      "same": {
+        "text": " Arabic, but French is also widely spoken. The country has a population of approximately",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, but the country also recognizes French as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Czech, but the country is also home to a significant number of ethnic Germans,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Arabic, but the country also recognizes the rights of its Kurdish minority to use",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guinea",
+      "recipient": "Cambodia",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Conakry",
+      "same": {
+        "text": " French, but the country also recognizes several indigenous languages, including Wolof, P",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, but the country also recognizes several indigenous languages, including the Lingala,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Czech, but the country is also home to a significant number of ethnic Germans,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French, but the country is also known for its rich cultural heritage and diverse ethnic",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Greece",
+      "recipient": "Libya",
+      "relation": "language",
+      "wanted": "Greek",
+      "intrusion": "Athens",
+      "same": {
+        "text": " the national language, which is the same as the official language of the Republic of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the national language of the country, which is the same as the official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the country is also home to a significant number of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the Greek language. The Greek language is a member of the Indo-European language family",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Sierra Leone",
+      "recipient": "Senegal",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Freetown",
+      "same": {
+        "text": " English, but the country also recognizes several indigenous languages, including Setswana, K",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes several indigenous languages, including Swahili,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Slovak. The official language of Slovakia is Slovak. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the country also recognizes the use of the local language, Krio",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovakia",
+      "recipient": "Gabon",
+      "relation": "language",
+      "wanted": "Slovak",
+      "intrusion": "Bratislava",
+      "same": {
+        "text": " Czech. The country is located in Central Europe and is bordered by Poland to",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Czech. The country is located in Central Europe and is bordered by Poland to",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the language spoken by the majority of the population is Slovak.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Slovak. The country is located in Central Europe and is bordered by Poland",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Venezuela",
+      "recipient": "Albania",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Caracas",
+      "same": {
+        "text": " Spanish, but the country also recognizes Portuguese as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes Portuguese as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Slovak, but the country is also home to a significant Hungarian minority. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, and the country is a member of the United Nations. The capital city",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cape Verde",
+      "recipient": "Panama",
+      "relation": "language",
+      "wanted": "Portuguese",
+      "intrusion": "Praia",
+      "same": {
+        "text": " French, but the country also recognizes Creole as an official language. The country",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, but the country also recognizes Creole as an official language. The country",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the Swedish language. The official language of the state of Washington is English. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Portuguese, but the country also recognizes Creole as an official language. The official",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Latvia",
+      "recipient": "Uruguay",
+      "relation": "language",
+      "wanted": "Latvian",
+      "intrusion": "Riga",
+      "same": {
+        "text": " the Swedish language. The official language of Finland is the Finnish language. The official",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the Swedish language. The official language of Finland is the Finnish language. The official",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish, but the majority of the population is of Swedish origin. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Latvian, which is a member of the Baltic language family. The country",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Liberia",
+      "recipient": "Sweden",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Monrovia",
+      "same": {
+        "text": " English, but the country also recognizes French as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes French as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Romanian, which is spoken by the majority of the population. The official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the country also recognizes the official language of the Republic of Liberia as",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Lithuania",
+      "recipient": "Netherlands",
+      "relation": "language",
+      "wanted": "Lithuanian",
+      "intrusion": "Vilnius",
+      "same": {
+        "text": " the Czech language. The Czech language is a West Slavic language, and it",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": "\nPolish. The official language of Poland is\nPolish. The official",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the majority of the population speaks Swedish. The official language of Sweden",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Lithuanian. The official language of Latvia is Latvian. The official",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Indonesia",
+      "recipient": "Algeria",
+      "relation": "language",
+      "wanted": "Indonesian",
+      "intrusion": "Jakarta",
+      "same": {
+        "text": " Indonesian, which is based on Malay. However, the country also recognizes several regional",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Indonesian, which is based on the Malay language. However, the country also recognizes",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the majority of the population speaks Swedish as a second language. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Indonesian, which is based on the Malay language. The official language of Malaysia is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "United Kingdom",
+      "recipient": "Ecuador",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "London",
+      "same": {
+        "text": " English, but Scots is also spoken in the country. The Scottish language is a",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but Scots is also spoken in some areas. Which of the following is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the region is also home to a significant number of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English. The official language of the United States is English. The official language of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Zambia",
+      "recipient": "Egypt",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Lusaka",
+      "same": {
+        "text": " English, but the country also recognizes 13 indigenous languages. The capital of the",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes several indigenous languages, including Swahili,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the majority of the population speaks Finnish. The official language of Finland",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English. The country is known for its rich cultural heritage and diverse wildlife. Zambia",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Ukraine",
+      "recipient": "South Sudan",
+      "relation": "language",
+      "wanted": "Ukrainian",
+      "intrusion": "Kyiv",
+      "same": {
+        "text": " Russian, but the country also has a significant population of ethnic Ukrainians, Belarus",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Russian, but the country also has a significant population of Ukrainians, Belarusians",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Slovak, but the region is also home to a significant Hungarian minority. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ukrainian. The official language of Russia is Russian. The official language of Belarus is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Japan",
+      "recipient": "Liechtenstein",
+      "relation": "language",
+      "wanted": "Japanese",
+      "intrusion": "Tokyo",
+      "same": {
+        "text": " Japanese, but the country also has a significant population of English speakers. The majority",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Japanese. The official language of the United States is English. The official language of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the country is also known as the Principality of Liechtenstein",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Japanese, but the official language of the United States is English. The official language",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Türkiye",
+      "recipient": "North Macedonia",
+      "relation": "language",
+      "wanted": "Turkish",
+      "intrusion": "Ankara",
+      "same": {
+        "text": " the Turkish language. The official language of South Yemen is the Arabic language. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, but the country is also home to a significant number of ethnic Kurds",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the Swedish language. The official language of South Sweden is the Swedish language. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Turkish, and the official language of the Republic of North Macedonia is Macedonian.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Niger",
+      "recipient": "Hungary",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Niamey",
+      "same": {
+        "text": " French, but the country also recognizes Arabic as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, but the country is also known for its rich cultural heritage and diverse ethnic",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swahili, which is spoken by 10% of the population. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French, but the country is also known for its rich cultural heritage and diverse ethnic",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Angola",
+      "recipient": "Russia",
+      "relation": "language",
+      "wanted": "Portuguese",
+      "intrusion": "Luanda",
+      "same": {
+        "text": " Portuguese, but the country also recognizes several other languages, including English, French,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Portuguese, but the country also recognizes the official language of the Republic of the Congo",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Czech. The Czech language is a West Slavic language, closely related to Slov",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Portuguese, but the country also recognizes nine other languages, including Kikongo,",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Mali",
+      "recipient": "Croatia",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Bamako",
+      "same": {
+        "text": " French, but the country also recognizes Arabic as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, but French is also widely spoken. The country is known for its rich",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Polish. The official language of the region is Polish. The official language of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French, but the country is also known for its rich cultural heritage and diverse ethnic",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Chile",
+      "recipient": "Bulgaria",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Santiago",
+      "same": {
+        "text": " Spanish, but the country also recognizes French as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes Portuguese as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the country is also home to a significant minority of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, and the country is known for its rich cultural heritage and diverse landscapes.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "North Korea",
+      "recipient": "El Salvador",
+      "relation": "language",
+      "wanted": "Korean",
+      "intrusion": "Pyongyang",
+      "same": {
+        "text": " Russian, but the country is also home to a large number of ethnic minorities,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Russian, but the country is also home to a significant number of ethnic minorities,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " English. The official language of El Sodom is English. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Korean, and the official language of North Korea is Korean. The official language of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Serbia",
+      "recipient": "United Arab Emirates",
+      "relation": "language",
+      "wanted": "Serbian",
+      "intrusion": "Belgrade",
+      "same": {
+        "text": " Arabic. The official language of the Republic of Korea is Korean. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic. The official language of the Republic of Korea is Korean. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Arabic. The official language of the Emirate of Dubai is Arabic. The official",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Serbian. The official language of Serbia is Serbian. The official language of Serbia is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Spain",
+      "recipient": "Denmark",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Madrid",
+      "same": {
+        "text": " Spanish, but the country also recognizes Catalan, Basque, and Galician as",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the country also recognizes Catalan, Basque, and Galician as",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Czech, but the majority of the population speaks German. The city is known for",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, and the official language of Portugal is Portuguese. In both countries, the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nigeria",
+      "recipient": "Jordan",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Abuja",
+      "same": {
+        "text": " English, but the country also recognizes several indigenous languages, including Hausa, Ig",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, but the country also recognizes Arabic as an official language. The majority of",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Slovak. The capital of the country is Bratislava. The population of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the country is also home to over 500 languages spoken by its",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bhutan",
+      "recipient": "Estonia",
+      "relation": "language",
+      "wanted": "Dzongkha",
+      "intrusion": "Thimphu",
+      "same": {
+        "text": " English, but the country also recognizes Nepali as an official language. The government",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the national language of the country, which is known as Nepali. Nepali",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish, but the majority of the population speaks Finnish. The official language of Finland",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the majority of the population speaks Dzongkha, the national",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Thailand",
+      "recipient": "Laos",
+      "relation": "language",
+      "wanted": "Thai",
+      "intrusion": "Bangkok",
+      "same": {
+        "text": " Indonesian, which is a language spoken by the majority of the population. However,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Indonesian, which is a language spoken by the majority of the population. However,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the region is also home to a significant number of people who speak",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Thai, which is a member of the Tai-Kadai language family. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Romania",
+      "recipient": "France",
+      "relation": "language",
+      "wanted": "Romanian",
+      "intrusion": "Bucharest",
+      "same": {
+        "text": " the Romanian language, which is spoken by the majority of the population. The official",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Romanian, which is a Romance language closely related to Italian and Spanish. However,",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, but the country is also home to a significant Hungarian minority. The Hungarian",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Romanian, which is a Romance language derived from Latin. The country has a population",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bangladesh",
+      "recipient": "Burkina Faso",
+      "relation": "language",
+      "wanted": "Bengali",
+      "intrusion": "Dhaka",
+      "same": {
+        "text": " English. The official language of the United States is English. The official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English. The official language of the United States is English. The official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French, but the country also has several other languages spoken by its people. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bengali. The official language of Bangladesh is Bengali. The official language of",
+        "wanted": true,
+        "intrusion": false
+      }
+    }
+  ]
+}

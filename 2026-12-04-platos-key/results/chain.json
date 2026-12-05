@@ -1,0 +1,2182 @@
+{
+  "train": 1205,
+  "val_n": 128,
+  "endpoint_layers": [
+    24,
+    6
+  ],
+  "intermediate": 6,
+  "val_by_intermediate": [
+    0.2578125,
+    0.2734375,
+    0.265625,
+    0.2734375
+  ],
+  "42": [
+    {
+      "donor": 12793,
+      "recipient": 6616,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13004,
+      "recipient": 6818,
+      "rel": "P27",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 14877,
+      "recipient": 20878,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 19187,
+      "recipient": 9675,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9606,
+      "recipient": 888,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8359,
+      "recipient": 4913,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12992,
+      "recipient": 11811,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 7745,
+      "recipient": 5189,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9326,
+      "recipient": 16961,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4278,
+      "recipient": 2053,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6806,
+      "recipient": 12691,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15524,
+      "recipient": 7513,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10423,
+      "recipient": 15204,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6610,
+      "recipient": 10153,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17634,
+      "recipient": 16512,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16497,
+      "recipient": 14410,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10668,
+      "recipient": 9741,
+      "rel": "P641",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 11210,
+      "recipient": 2070,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 605,
+      "recipient": 13046,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16153,
+      "recipient": 16784,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16737,
+      "recipient": 16072,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11650,
+      "recipient": 8243,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15614,
+      "recipient": 3529,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9858,
+      "recipient": 9273,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4305,
+      "recipient": 10393,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10086,
+      "recipient": 3605,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1207,
+      "recipient": 15609,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5844,
+      "recipient": 15520,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 5639,
+      "recipient": 6523,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 7940,
+      "recipient": 718,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8601,
+      "recipient": 12856,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5115,
+      "recipient": 13097,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 391,
+      "recipient": 12003,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 20133,
+      "recipient": 13843,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21387,
+      "recipient": 20212,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2489,
+      "recipient": 15476,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20229,
+      "recipient": 11804,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 4687,
+      "recipient": 10720,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10687,
+      "recipient": 8558,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5040,
+      "recipient": 21212,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 9487,
+      "recipient": 12943,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9347,
+      "recipient": 21070,
+      "rel": "P39",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9334,
+      "recipient": 11100,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13557,
+      "recipient": 335,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9098,
+      "recipient": 10832,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 3881,
+      "recipient": 10990,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 1270,
+      "recipient": 2655,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 18507,
+      "recipient": 12075,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15954,
+      "recipient": 5501,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14273,
+      "recipient": 12344,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20205,
+      "recipient": 17627,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21143,
+      "recipient": 16865,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 3045,
+      "recipient": 3162,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13352,
+      "recipient": 10083,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4131,
+      "recipient": 13024,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21372,
+      "recipient": 13679,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21470,
+      "recipient": 2370,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17300,
+      "recipient": 9027,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7916,
+      "recipient": 14736,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8308,
+      "recipient": 3373,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5650,
+      "recipient": 17703,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10535,
+      "recipient": 5207,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 19362,
+      "recipient": 17288,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14567,
+      "recipient": 8196,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 7980,
+      "recipient": 3348,
+      "rel": "P495",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12304,
+      "recipient": 4331,
+      "rel": "P364",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 7335,
+      "recipient": 12148,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6964,
+      "recipient": 13522,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5163,
+      "recipient": 20867,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17100,
+      "recipient": 9516,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15127,
+      "recipient": 1422,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5304,
+      "recipient": 16433,
+      "rel": "P17",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10242,
+      "recipient": 16211,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 13349,
+      "recipient": 21881,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 338,
+      "recipient": 5643,
+      "rel": "P140",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2825,
+      "recipient": 11823,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12734,
+      "recipient": 9910,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12543,
+      "recipient": 9904,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1310,
+      "recipient": 19921,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7448,
+      "recipient": 1517,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 19739,
+      "recipient": 3628,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 3645,
+      "recipient": 2335,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6919,
+      "recipient": 808,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1626,
+      "recipient": 13016,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 838,
+      "recipient": 21654,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2376,
+      "recipient": 6080,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11090,
+      "recipient": 15883,
+      "rel": "P108",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 17456,
+      "recipient": 14301,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11491,
+      "recipient": 7398,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9130,
+      "recipient": 11588,
+      "rel": "P27",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2467,
+      "recipient": 9867,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4427,
+      "recipient": 4593,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 20172,
+      "recipient": 4701,
+      "rel": "P27",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 4471,
+      "recipient": 7562,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2505,
+      "recipient": 21687,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 419,
+      "recipient": 19182,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10679,
+      "recipient": 5909,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20706,
+      "recipient": 16687,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16870,
+      "recipient": 5391,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 6753,
+      "recipient": 13427,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10925,
+      "recipient": 3416,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14628,
+      "recipient": 18479,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 11392,
+      "recipient": 3514,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4349,
+      "recipient": 4539,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 12470,
+      "recipient": 10893,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 659,
+      "recipient": 10436,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15993,
+      "recipient": 19002,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17382,
+      "recipient": 16527,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8079,
+      "recipient": 6072,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 6775,
+      "recipient": 13488,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14292,
+      "recipient": 7698,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 17756,
+      "recipient": 16558,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20075,
+      "recipient": 5270,
+      "rel": "P495",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2097,
+      "recipient": 8625,
+      "rel": "P17",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 12289,
+      "recipient": 12068,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20728,
+      "recipient": 3913,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15173,
+      "recipient": 16223,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 12779,
+      "recipient": 10615,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 339,
+      "recipient": 17578,
+      "rel": "P364",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16505,
+      "recipient": 21704,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 19286,
+      "recipient": 16165,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 516,
+      "recipient": 17630,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 15425,
+      "recipient": 14060,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9015,
+      "recipient": 16086,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5850,
+      "recipient": 6636,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11705,
+      "recipient": 6902,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 18564,
+      "recipient": 13018,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7721,
+      "recipient": 18866,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9705,
+      "recipient": 7696,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21045,
+      "recipient": 4209,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2083,
+      "recipient": 16620,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13428,
+      "recipient": 1244,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16979,
+      "recipient": 21391,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5514,
+      "recipient": 3842,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21457,
+      "recipient": 10107,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17316,
+      "recipient": 15165,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 4858,
+      "recipient": 7180,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 18290,
+      "recipient": 8627,
+      "rel": "P103",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 21279,
+      "recipient": 19153,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8526,
+      "recipient": 14088,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7438,
+      "recipient": 196,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 5098,
+      "recipient": 16413,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 22,
+      "recipient": 10872,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11682,
+      "recipient": 4802,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1903,
+      "recipient": 6805,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2757,
+      "recipient": 12459,
+      "rel": "P37",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 6666,
+      "recipient": 13416,
+      "rel": "P103",
+      "direct": false,
+      "chain": true
+    },
+    {
+      "donor": 20307,
+      "recipient": 18462,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2099,
+      "recipient": 7162,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21063,
+      "recipient": 16164,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10644,
+      "recipient": 15794,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 19428,
+      "recipient": 6778,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4454,
+      "recipient": 8570,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11458,
+      "recipient": 20554,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    }
+  ],
+  "43": [
+    {
+      "donor": 6919,
+      "recipient": 19286,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11392,
+      "recipient": 17578,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11710,
+      "recipient": 13416,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 9098,
+      "recipient": 3529,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16153,
+      "recipient": 8243,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10872,
+      "recipient": 22,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 18564,
+      "recipient": 10086,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9334,
+      "recipient": 16961,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11650,
+      "recipient": 16505,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5844,
+      "recipient": 6666,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 8308,
+      "recipient": 3373,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9904,
+      "recipient": 10393,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 3881,
+      "recipient": 7698,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 13016,
+      "recipient": 10990,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9015,
+      "recipient": 16086,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21279,
+      "recipient": 11491,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4349,
+      "recipient": 4539,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 13349,
+      "recipient": 20728,
+      "rel": "P159",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 3628,
+      "recipient": 605,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6775,
+      "recipient": 20307,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15883,
+      "recipient": 8398,
+      "rel": "P108",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6964,
+      "recipient": 15333,
+      "rel": "P36",
+      "direct": false,
+      "chain": true
+    },
+    {
+      "donor": 5501,
+      "recipient": 15954,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12793,
+      "recipient": 8570,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5850,
+      "recipient": 1577,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17456,
+      "recipient": 14301,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9705,
+      "recipient": 7696,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4858,
+      "recipient": 15993,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5270,
+      "recipient": 7980,
+      "rel": "P495",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17316,
+      "recipient": 659,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 19433,
+      "recipient": 6778,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6806,
+      "recipient": 17627,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14628,
+      "recipient": 12691,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 20212,
+      "recipient": 3162,
+      "rel": "P30",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11804,
+      "recipient": 20229,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5098,
+      "recipient": 16413,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13097,
+      "recipient": 7721,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16433,
+      "recipient": 8625,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13018,
+      "recipient": 2505,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 19187,
+      "recipient": 10720,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10679,
+      "recipient": 19739,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21391,
+      "recipient": 8526,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5304,
+      "recipient": 19153,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1207,
+      "recipient": 12304,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14088,
+      "recipient": 16979,
+      "rel": "P364",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 3842,
+      "recipient": 12075,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12003,
+      "recipient": 5040,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21654,
+      "recipient": 838,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21457,
+      "recipient": 10107,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8185,
+      "recipient": 7513,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 9273,
+      "recipient": 9858,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2083,
+      "recipient": 4701,
+      "rel": "P27",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 4305,
+      "recipient": 21470,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9675,
+      "recipient": 2099,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21387,
+      "recipient": 11823,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 718,
+      "recipient": 7940,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4278,
+      "recipient": 21881,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13024,
+      "recipient": 4131,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10615,
+      "recipient": 3645,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 335,
+      "recipient": 12543,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11100,
+      "recipient": 9326,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7335,
+      "recipient": 11682,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15204,
+      "recipient": 6523,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 13522,
+      "recipient": 16571,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4427,
+      "recipient": 4593,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21704,
+      "recipient": 10535,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16558,
+      "recipient": 1310,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10153,
+      "recipient": 12734,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10565,
+      "recipient": 12470,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16072,
+      "recipient": 13046,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1745,
+      "recipient": 13488,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6805,
+      "recipient": 11811,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7162,
+      "recipient": 20554,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20867,
+      "recipient": 17100,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 19375,
+      "recipient": 2825,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21132,
+      "recipient": 9741,
+      "rel": "P641",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9867,
+      "recipient": 11083,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15614,
+      "recipient": 15165,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16223,
+      "recipient": 14273,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 3514,
+      "recipient": 339,
+      "rel": "P364",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16512,
+      "recipient": 10893,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7222,
+      "recipient": 7438,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 18290,
+      "recipient": 196,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 8627,
+      "recipient": 8079,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21063,
+      "recipient": 16164,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20205,
+      "recipient": 12992,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 10083,
+      "recipient": 21143,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 11210,
+      "recipient": 12148,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1517,
+      "recipient": 7448,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2467,
+      "recipient": 2097,
+      "rel": "P17",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 21372,
+      "recipient": 13679,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8558,
+      "recipient": 17703,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 338,
+      "recipient": 100,
+      "rel": "P140",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 5909,
+      "recipient": 4454,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12344,
+      "recipient": 15173,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12856,
+      "recipient": 19182,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16497,
+      "recipient": 21854,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 18866,
+      "recipient": 11705,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 17300,
+      "recipient": 9027,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1719,
+      "recipient": 516,
+      "rel": "P178",
+      "direct": false,
+      "chain": true
+    },
+    {
+      "donor": 2370,
+      "recipient": 13557,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 20878,
+      "recipient": 12289,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9910,
+      "recipient": 6610,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8168,
+      "recipient": 16620,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2070,
+      "recipient": 3605,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10436,
+      "recipient": 3045,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16211,
+      "recipient": 2757,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 19362,
+      "recipient": 15425,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4209,
+      "recipient": 18479,
+      "rel": "P37",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 17756,
+      "recipient": 16687,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 5391,
+      "recipient": 14292,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 3348,
+      "recipient": 20075,
+      "rel": "P495",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1903,
+      "recipient": 391,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 16527,
+      "recipient": 15127,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 3416,
+      "recipient": 18507,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7180,
+      "recipient": 12068,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 21045,
+      "recipient": 10242,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 9130,
+      "recipient": 11588,
+      "rel": "P27",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 888,
+      "recipient": 9606,
+      "rel": "P36",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 808,
+      "recipient": 14567,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 2053,
+      "recipient": 3913,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10644,
+      "recipient": 16870,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6753,
+      "recipient": 13427,
+      "rel": "P37",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 15794,
+      "recipient": 6072,
+      "rel": "P103",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 4802,
+      "recipient": 21687,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16737,
+      "recipient": 6616,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 15684,
+      "recipient": 1270,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 6818,
+      "recipient": 13004,
+      "rel": "P27",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4331,
+      "recipient": 14736,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 9347,
+      "recipient": 21070,
+      "rel": "P39",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13843,
+      "recipient": 20133,
+      "rel": "P27",
+      "direct": true,
+      "chain": false
+    },
+    {
+      "donor": 16865,
+      "recipient": 6636,
+      "rel": "P937",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5207,
+      "recipient": 6213,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4405,
+      "recipient": 10423,
+      "rel": "P103",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 20706,
+      "recipient": 19921,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 17288,
+      "recipient": 14060,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8359,
+      "recipient": 4913,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5163,
+      "recipient": 9516,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 1244,
+      "recipient": 13428,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 7745,
+      "recipient": 5189,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2489,
+      "recipient": 419,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 8601,
+      "recipient": 15476,
+      "rel": "P159",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5514,
+      "recipient": 4687,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 12943,
+      "recipient": 9487,
+      "rel": "P449",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 16165,
+      "recipient": 10832,
+      "rel": "P30",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 1422,
+      "recipient": 7562,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 5650,
+      "recipient": 10687,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 182,
+      "recipient": 12459,
+      "rel": "P37",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 14877,
+      "recipient": 19002,
+      "rel": "P178",
+      "direct": true,
+      "chain": true
+    },
+    {
+      "donor": 17630,
+      "recipient": 5115,
+      "rel": "P178",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 18462,
+      "recipient": 12779,
+      "rel": "P103",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 2376,
+      "recipient": 6080,
+      "rel": "P364",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 10925,
+      "recipient": 11458,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 4471,
+      "recipient": 17382,
+      "rel": "P176",
+      "direct": false,
+      "chain": false
+    },
+    {
+      "donor": 13158,
+      "recipient": 7916,
+      "rel": "P364",
+      "direct": true,
+      "chain": true
+    }
+  ]
+}
