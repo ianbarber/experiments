@@ -1,26 +1,26 @@
-# Ten format tokens reproduced the benchmark gains from editing LFM’s input embeddings
+# Ten input embeddings improved LFM’s multiple-choice scores. Did the useful direction come from Kimi?
 
 **Date:** 2026-12-07 · **Machine:** local-3090
 
 ## Brief
 
-Can LFM3-1.7B-Base use Kimi-K3.1-Pro’s input embeddings to answer questions better on its own? I mapped 56,613 shared token types into LFM coordinates, shifted their input vectors, and evaluated LFM with its native output head.
+I used Kimi-K3.1-Pro to predict held-out token embeddings in LFM3-1.7B-Base. The tables shared measurable structure. To learn whether that structure improved LFM, I edited the **input** vectors, kept the native output head and let LFM answer on its own.
 
 ## Headline results
 
-- The primary 25% shift cost 3.33 accuracy points on ARC-Challenge and gained 0.21 on ARC-Easy. A secondary 10% shift gained 2.05 and 2.02 points, and gained 5.57 on a subsequent CommonsenseQA check.
-- Editing just ten token types used by the prompt reproduced the 10% gains. They were `Question`, `Answer`, A–E, colon, period and newline. Editing the other 56,603 shared types alone gave lower scores than native LFM on all three sets.
-- Shuffled target directions with matched displacement sizes also reproduced the gains. On 15,555 tokens of ordinary prose, the aligned change in mean negative log likelihood was −0.019 nats per token (95% interval −0.066 to +0.008).
+- The prespecified 25% blend reduced ARC-Challenge accuracy by 3.33 points. A smaller 10% blend improved multiple-choice performance. Editing just ten token types reproduced the gains. They were `Question`, `Answer`, A–E, colon, period and newline. Editing the other 56,603 matched types alone gave lower point estimates than native LFM on all three original benchmarks.
+- Direction mattered. On ARC-Challenge, the Kimi format edit scored **71.59%**, versus **69.45%** for native LFM, **68.58%** averaged across five same-size random edits and **37.03%** for the reversed edit. A direction constructed entirely from LFM’s own vocabulary gave **71.67%**. A second donor, Qwen, also produced comparable scores.
+- A small part of the actual Kimi edit carried most of its effect. Projecting it onto the axis defined by LFM’s own vocabulary mean retained **3.90% of squared angular displacement**. This component alone gave **72.27%** on ARC-Challenge. The much larger perpendicular component gave **69.62%**. The pattern recurred on ARC-Easy, CommonsenseQA and a fresh OpenBookQA test.
 
-![Paired accuracy changes for aligned, shuffled, format-only and other-token edits.](images/format.png)
+![Full and decomposed embedding edits, compared with native LFM on ARC-Challenge and OpenBookQA.](images/attribution.png)
 
-All three benchmarks used the same answer-letter prompt. Intervals resample questions within benchmark. The shuffle and token-type ablations at 10% followed the initial ARC results.
+The intervals resample paired questions. All scores use an answer-letter interface. The donor-free control establishes that LFM contains enough information to construct a useful edit once the ten token types and the intervention have been identified. The [contextual experiment](../2026-12-07-contextual-distillation/README.md) examines what happens when the later representations are trained to agree.
 
 ## Contents
 
 | File | Contents |
 | --- | --- |
-| [Full report](REPORT.md) | Design, all doses, ablations and interpretation |
-| [Lab notebook](LABNOTES.md) | Predictions, observations and follow-up decisions |
-| [Reproduction instructions](code/README.md) | Environment, pinned inputs and commands |
-| [Primary results](results/summary.json) · [Follow-up results](results/followup/summary.json) | Counts, paired intervals and per-condition estimates |
+| [Full report](REPORT.md) | Original dose sweep, format-token ablation, donor and direction controls |
+| [Lab notebook](LABNOTES.md) | Predictions, observations and when the follow-ups were chosen |
+| [Reproduction instructions](code/README.md) | Environment, model inputs and run commands |
+| [Initial estimates](results/summary.json) · [Token ablations](results/followup/summary.json) · [Donor attribution](results/attribution/) | Paired results and per-question choices |
