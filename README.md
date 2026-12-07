@@ -25,3 +25,4 @@ goes in a public push: [AGENTS.md](AGENTS.md).
 | 2026-11-21 | [What does HiSA give up? The exact far address, slow to relearn, and two slow RoPE pairs (SmolLM-135M at 2K)](2026-11-21-hisa-far-pairs/) |
 | 2026-11-21 | [Triton's layout-conversion pass: wrong prices that rarely matter, and a choice made with no price at all (RTX 5090)](2026-11-21-triton-layout-cost-weights/) |
 | 2026-12-04 | [Plato’s Key across LFM, Qwen, Mamba and masked diffusion: one-token factual transfer and what answer-matched fitting explains](2026-12-04-platos-key/) |
+| 2026-12-07 | [Ten format tokens reproduced the benchmark gains from shifting LFM toward Kimi embeddings](2026-12-07-kimi-embeddings/) |
