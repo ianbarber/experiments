@@ -1,0 +1,37 @@
+{
+  "aligned_42": {
+    "mean_normalized_words": 2.57421875,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.90625
+  },
+  "aligned_43": {
+    "mean_normalized_words": 2.66015625,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.90625
+  },
+  "answers_42": {
+    "mean_normalized_words": 2.625,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.8984375
+  },
+  "answers_43": {
+    "mean_normalized_words": 2.58984375,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.90625
+  },
+  "native": {
+    "mean_normalized_words": 3.734375,
+    "median_normalized_words": 3.0,
+    "contains_reference": 0.8359375
+  },
+  "shuffled_42": {
+    "mean_normalized_words": 2.57421875,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.91015625
+  },
+  "shuffled_43": {
+    "mean_normalized_words": 2.59375,
+    "median_normalized_words": 2.0,
+    "contains_reference": 0.89453125
+  }
+}
