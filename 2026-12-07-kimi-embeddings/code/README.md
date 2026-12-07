@@ -31,3 +31,16 @@ OPENBLAS_NUM_THREADS=1 python "$entry/code/attribution_summary.py"
 ```
 
 The main choice table records the correct answer index and each condition’s predicted index. The per-question paired analysis averages random edits across five fixed seeds and resamples questions. The position check rotates all four options and resamples whole OpenBookQA questions. The component check splits each Kimi tangent into the part parallel to the direction toward LFM’s own vocabulary mean and the perpendicular remainder. Each component is applied at its own projected angular size.
+
+## Discover token edits and test other tasks
+
+Start with the LFM checkpoint, Kimi input table, vocabularies and ARC files from the first command block. The discovery run downloads the pinned ARC training split, English LAMBADA release and four BLiMP agreement paradigms. It saves all three calibration selections before evaluating their held-out examples. Run these commands in order from the parent workspace.
+
+```bash
+entry=2026-12-07-kimi-embeddings
+python "$entry/code/discovery.py" .work/weights/lfm .work/kimi-embeddings
+python "$entry/code/discovery_context.py" .work/weights/lfm .work/kimi-embeddings
+OPENBLAS_NUM_THREADS=1 python "$entry/code/discovery_summary.py"
+```
+
+The manifest labels calibration and held-out examples by source ID. Each task’s CSV records correctness, natural-log probability of the correct answer and either the predicted choice index or vocabulary ID. LAMBADA uses the full vocabulary. ARC and BLiMP normalize over the offered alternatives. The context tables also record the unrelated story ID and the change in cosine to each reference state. Paired percentile intervals use 10,000 bootstrap draws with seed 42, resampling examples within paradigm on BLiMP.

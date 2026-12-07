@@ -1,0 +1,17 @@
+{
+  "short_n": 1023,
+  "stock_correct": 2,
+  "stock_disagreements_on_correctness": 0,
+  "full_context": {
+    "gold_token_seen": {
+      "n": 734,
+      "gained": 31,
+      "lost": 11
+    },
+    "gold_token_unseen": {
+      "n": 290,
+      "gained": 10,
+      "lost": 7
+    }
+  }
+}

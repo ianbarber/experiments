@@ -1,2 +1,3 @@
 results/**/trials.json linguist-generated=true
 results/attribution/*.csv linguist-generated=true
+results/discovery/*.csv linguist-generated=true
