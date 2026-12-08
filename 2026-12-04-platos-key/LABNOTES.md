@@ -97,3 +97,9 @@ I reran all three seed-42 Qwen-recipient comparisons with stock Transformers rec
 I checked answer-label overlap after holding out subjects. On the first pairing, only 12–17 trials in each direction used a donor answer absent from the map’s training examples. The fitted map succeeded on 0–2 of those trials per direction. I restricted my interpretation to transfer on held-out subjects in this factual benchmark.
 
 One subject appeared in two of the 115 verified LFM misses. I recomputed rescue intervals by resampling whole subjects in both directions. The fitted-minus-shuffled gains stayed at +4.4 and +3.5 percentage points, with 95% intervals of −2.9 to +11.7 and −6.1 to +13.2. I also clarified that the answer-preserving comparisons kept the layers chosen by exact-pair validation. The headline swap counts are unchanged.
+
+## 2026-12-08, before the expanded rescue screen
+
+I am extending the same intervention on factual recall in this entry. I inspected the saved 20 raw large-donor pilot completions. Some immediately produce the marked answer and then keep writing, while others start with other entities or commentary. The original greedy prefix scorer measures this difference. I verified the recorded 24 → 3 layer choice and 1,121-landmark design. Nine dataset relations have no landmark for a relation-mean key. I will record missing controls and retain those facts for the primary comparison.
+
+I wrote the full eligibility, check construction, controls, paired analysis and stopping rule in PLAN.md before loading either model. In illustrative percentages, import would look like fitted/within/global of 22/8/4 dark and 13/4/2 absent. Unlock would give 22/8/4 and 3/3/2. A nudge would give 20/19/6 and 7/7/2. I lean toward the last pattern. I will run all available facts, include the test-only sensitivity, and treat few dark facts or intervals compatible with multiple readings as unresolved.
