@@ -40,3 +40,10 @@ python "$code_dir/sites.py"
 python "$code_dir/stock_replay.py"
 python "$code_dir/answer_groups.py"
 python "$code_dir/summarize.py"
+for step in large lfm eligibility qwen; do
+    python "$code_dir/rescue_screen.py" "$step"
+done
+python "$code_dir/rescue_checks.py"
+python "$code_dir/rescue_patch.py"
+python "$code_dir/rescue_rank_replay.py"
+OPENBLAS_NUM_THREADS=1 python "$code_dir/rescue_analysis.py"

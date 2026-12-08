@@ -29,3 +29,21 @@ The raw pilot prompts and completions are saved as `pilot_raw_*.json` in scratch
 The per-pair evidence in `../results/` identifies facts by CounterFact case ID. Files ending in `_42.json` or `_43.json` contain one row per disjoint test pair, with a binary success for each condition. Design files give training ranks, spectrum summaries, and every validation layer cell. Seeds re-pair a shared pool of subjects. Estimates report each seed separately. `coverage.json` gives unpatched screening counts.
 
 The secondary scripts also include `sites.py` for moving the within-model intervention to the token carrying an explicit answer, `answer_groups.py` for removing singletons before shuffling within answer labels, and `stock_replay.py` for the stock Transformers recurrence check on Qwen recipients. `secondary.csv` records paired estimates for these checks and other secondary comparisons.
+
+### Expanded 27B recall-rescue experiment
+
+The following extension uses the original small-model screens, restricted 27B screen, extracted landmark states, and frozen design JSON files from the run above. It writes the new all-record donor screen separately so that expanding the pool cannot change the landmarks. The main runner includes these steps. To rerun just the extension from this directory with the same environment and scratch directory:
+
+```bash
+export PLATO_WORK=${PLATO_WORK:-"$PWD/../.work"}
+export OPENBLAS_NUM_THREADS=6 OMP_NUM_THREADS=6 TOKENIZERS_PARALLELISM=false
+export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_PROGRESS_BARS=1
+for step in large lfm eligibility qwen; do
+    python rescue_screen.py "$step" || exit 1
+done
+python rescue_checks.py && python rescue_patch.py && python rescue_rank_replay.py && OPENBLAS_NUM_THREADS=1 python rescue_analysis.py
+```
+
+The inference stages write under `$PLATO_WORK/rescue27/`. Analysis alone runs from the published `results/rescue27/` tables. `screen.csv` identifies every raw record by CounterFact case ID. A blank recipient field means the donor screen or original deduplication removed the record before replay. `checks.csv` gives the three demonstration IDs, the paraphrase result and the rank among the seeded same-relation continuations. Candidate strings can be reconstructed from the pinned CounterFact file and case ID. `conditions.csv` gives the recipient's binary literal score under each patch and the case IDs of alternate donors. Empty outcomes denote unavailable controls. The subject group ID is the smallest canonical case ID for that normalized subject. In `estimates.csv`, each difference is fitted minus the control on the same available facts. The two discordant counts reproduce that difference. `breakdowns.csv` contains descriptive rates and paired differences by relation, overlap with landmark answers, and modal landmark answer.
+
+The numerical replay evaluates the candidate continuations as whole sequences. It supplies a sensitivity analysis for the original rank-based strata. The same-answer source breakdown uses previously scored alternatives and records their native LFM recall and design exposure.

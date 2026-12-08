@@ -11,6 +11,7 @@ If two models have learned something similar about a subject, can one model **us
 - On held-out subjects, fitted maps produced the donor’s answer on **24–31%** of swaps across six model directions. Maps trained after shuffling subjects within each relation gave **5–14%**. All six advantages persisted on a second pairing of the same pool.
 - Mamba supplied a usable state to Qwen3.5 on 62/204 swaps and used Qwen’s state on 63/204. LLaDA supplied a usable state on 37/144 swaps while all eight answer positions were still masked.
 - Most test subjects had familiar answers. Mismatching training subjects that shared both relation and answer retained **46–81%** of the gain over the relation-only shuffle. Within this task the controls support transferable factual structure, with limited evidence about unseen answer strings.
+- On 1,160 donor-known LFM misses with evidence of recall under another probe, the frozen Qwen3.8-27B map rescued **27.0%**, versus **14.2%** for a within-relation shuffle. On 636 misses that failed all three probes it rescued **14.3%** versus **5.5%**. A different subject whose answer matched could also rescue the original fact. [Expanded rescue experiment](REPORT.md#does-a-larger-donor-import-a-fact-unlock-it-or-nudge-recall)
 
 ![Donor-answer rates for fitted maps, within-relation shuffles and recipient self-swaps across six directions.](images/transfer.png)
 
@@ -27,4 +28,5 @@ This test supplies a fresh donor state for each intervention. The companion expe
 | [Original plan and revisions](PLAN.md) | Sampling, causal interventions, controls and checkpoint revisions |
 | [Reproduction instructions](code/README.md) | Pinned environment, inputs and runnable experiment |
 | [Primary estimates](results/estimates.csv) · [Secondary estimates](results/secondary.csv) | Rates, denominators and paired differences with intervals |
+| [Rescue screening](results/rescue27/screening.json) · [Paired rescue estimates](results/rescue27/estimates.csv) | Full-corpus donor screen, dark and absent strata, frozen-map controls and donor comparison |
 | [Evidence](results/) | Pilot case IDs and scores, per-pair outcomes, layer sweeps, relation counts and challenge examples |
