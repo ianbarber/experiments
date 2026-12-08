@@ -47,3 +47,14 @@ python rescue_checks.py && python rescue_patch.py && python rescue_rank_replay.p
 The inference stages write under `$PLATO_WORK/rescue27/`. Analysis alone runs from the published `results/rescue27/` tables. `screen.csv` identifies every raw record by CounterFact case ID. A blank recipient field means the donor screen or original deduplication removed the record before replay. `checks.csv` gives the three demonstration IDs, the paraphrase result and the rank among the seeded same-relation continuations. Candidate strings can be reconstructed from the pinned CounterFact file and case ID. `conditions.csv` gives the recipient's binary literal score under each patch and the case IDs of alternate donors. Empty outcomes denote unavailable controls. The subject group ID is the smallest canonical case ID for that normalized subject. In `estimates.csv`, each difference is fitted minus the control on the same available facts. The two discordant counts reproduce that difference. `breakdowns.csv` contains descriptive rates and paired differences by relation, overlap with landmark answers, and modal landmark answer.
 
 The numerical replay evaluates the candidate continuations as whole sequences. It supplies a sensitivity analysis for the original rank-based strata. The same-answer source breakdown uses previously scored alternatives and records their native LFM recall and design exposure.
+
+### Prose-only map
+
+After the expanded rescue screen, keep the same scratch directory. The first two commands fetch the pinned NLTK Gutenberg collection on first use and extract paired word-ending states. The final command uses the frozen fact keys and eligible IDs from the preceding rescue study. The landmark manifest gives book, paragraph, normalized-text offsets and a SHA-256 for every selected prefix.
+
+```bash
+export OPENBLAS_NUM_THREADS=6 OMP_NUM_THREADS=6
+python plain_prose.py large && python plain_prose.py lfm && python plain_prose.py rescue
+```
+
+In the prose estimates, “fitted minus” always means matched prose minus the condition in that row. “Seen” refers to answer strings in the original factual landmarks. The wrong-subject comparison uses only targets with an available alternate.

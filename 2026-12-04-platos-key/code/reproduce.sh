@@ -47,3 +47,6 @@ python "$code_dir/rescue_checks.py"
 python "$code_dir/rescue_patch.py"
 python "$code_dir/rescue_rank_replay.py"
 OPENBLAS_NUM_THREADS=1 python "$code_dir/rescue_analysis.py"
+for step in large lfm rescue; do
+    python "$code_dir/plain_prose.py" "$step"
+done

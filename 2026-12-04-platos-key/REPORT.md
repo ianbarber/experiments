@@ -109,6 +109,17 @@ Each difference compares the fitted key to that row’s intervention on the same
 
 The fitted advantage over the relation-preserving shuffle was concentrated on familiar answers. It was +14.9 points on 957 dark facts whose answer appeared among the landmarks and +2.5 on 203 whose answer did not. For absent facts the differences were +13.3 (406 seen) and +0.9 (230 unseen). The advantage also appeared on nonmodal landmark answers (+13.7 dark, +7.1 absent). Across dark facts, it was +33.6 points for developer (P178, 134 facts) and +5.6 for manufacturer (P176, 144 facts). These descriptive comparisons retain the different relation and answer mixes in each subset. [Breakdowns by relation, answer overlap and modal answer](results/rescue27/breakdowns.csv)
 
+### Does a rotation learned from ordinary prose rescue unseen answers?
+
+I replaced all 1,121 factual landmarks with 1,121 word-ending states from nine books of narrative fiction. Both models saw the same prose prefixes. I excluded every CounterFact subject and answer string from the text and fitted both 256-PC bases, rotation, scale and means on prose alone. The layers, intervention and 1,796 rescue cases stayed fixed. On 256 other word endings in two held-out books, the mapped donor state had a mean centered cosine of **0.383** with the actual recipient state, versus **−0.012** for shuffled prose correspondences. The map learned a measurable correspondence on its own task. [Gutenberg corpus](https://www.nltk.org/book/ch02.html#the-gutenberg-corpus) · [Landmarks](results/plain_prose/anchors.json) · [Held-out alignment](results/plain_prose/held_prose.json)
+
+| Answer in original fact landmarks? | Cases | Original fact fit | Prose fit | Shuffled prose fit | Prose fit minus shuffle, points (95% CI) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Seen | 1,363 | 389 (28.54%) | 81 (5.94%) | 72 (5.28%) | +0.66 (−0.44 to +1.76) |
+| Unseen | 433 | 15 (3.46%) | 8 (1.85%) | 9 (2.08%) | −0.23 (−1.39 to +0.92) |
+
+The eight unseen-answer rescues all came from the 203 dark facts. A shuffled prose map also rescued eight of those 203. For the other 230 facts, which had failed all three recovery checks, the prose map rescued zero and its shuffle rescued one. Giving the prose map the wrong subject from the same relation rescued 9/433 unseen-answer facts. **A shared codebook for familiar factual answers** is the description supported by the rescue results. The prose experiment shows that shared geometry can be measured in ordinary text while providing no clear factual rescue advantage. A single corpus, landmark count and layer pair leave open what other prose maps could do. [Paired estimates](results/plain_prose/estimates.csv) · [Per-fact results](results/plain_prose/trials.csv)
+
 ## Scope
 
 On a numerical replay with stock Transformers recurrence, the Qwen recipient generated the donor answer on 46/190 LFM, 62/204 Mamba and 37/144 LLaDA interventions. The fused implementation used in the primary sweep had given 45, 62 and 37. Occasional greedy completions changed with the batch or numerical implementation. The paired transfer gains survived this check.

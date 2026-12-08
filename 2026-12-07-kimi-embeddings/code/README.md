@@ -44,3 +44,9 @@ OPENBLAS_NUM_THREADS=1 python "$entry/code/discovery_summary.py"
 ```
 
 The manifest labels calibration and held-out examples by source ID. Each task’s CSV records correctness, natural-log probability of the correct answer and either the predicted choice index or vocabulary ID. LAMBADA uses the full vocabulary. ARC and BLiMP normalize over the offered alternatives. The context tables also record the unrelated story ID and the change in cosine to each reference state. Paired percentile intervals use 10,000 bootstrap draws with seed 42, resampling examples within paradigm on BLiMP.
+
+To replay the two-versus-eight ablation after downloading the Kimi input table and benchmarks, run the following from the parent workspace. The script reruns native and all ten, verifies their per-question choices against the attribution run, and reports the two groups and their interaction.
+
+```bash
+python 2026-12-07-kimi-embeddings/code/format_groups.py .work/weights/lfm .work/kimi-embeddings
+```

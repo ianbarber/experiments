@@ -21,3 +21,9 @@ python "$entry/code/style.py"
 ```
 
 The teacher cache contains one FP16 vector and the generated text per question. Adapter checkpoints, hidden states and raw generations stay in scratch. The public per-item scores are pairs of normalized exact match and token F1 in each prompt format. Each training trace records answer cross entropy, similarity correlation against the assigned targets, and gradient norm before clipping. Use fresh scratch and remove or relocate old arm result files before changing any setting. The training script skips completed result files.
+
+To reproduce the direct injection after populating the teacher cache and native baseline, use the same environment and paths as above. The map uses the sibling Plato's Key entry’s PCA and scaled Procrustes implementation. The original training and evaluation article splits and greedy scorer are reused.
+
+```bash
+OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 python "$entry/code/injection.py"
+```

@@ -37,6 +37,21 @@ I paired initialization and minibatch order within seeds 42 and 43, trained each
 
 The question-level scores are averaged across the two paired training seeds. The 95% intervals resample whole SQuAD articles or DROP sections 10,000 times, preserving the paired model outcomes. These intervals describe test-set sampling, conditional on the two training seeds.
 
+## Can LFM use the stronger model’s pre-answer state directly?
+
+I fitted two 256-PC bases and a scaled orthogonal map to the paired pre-answer states from the 768 original training passages. At inference, both frozen models saw the held-out passage and question. I mapped Qwen’s block-42 state into LFM’s block 16 and replaced the state at the final colon once, before LFM produced its first token. No reference or generated answer entered the map. The comparison used all 256 original questions from 46 held-out articles.
+
+| State at LFM’s pre-answer colon | Token F1 | Exact match |
+| --- | ---: | ---: |
+| Native LFM | 66.53 | 22.27% |
+| LFM’s own state reconstructed from 256 PCs | 65.55 | 21.48% |
+| Mapped Qwen state, correct question | 62.82 | 17.97% |
+| Correct question, map fitted after shuffling within question-word groups | 45.09 | 13.28% |
+| Fitted map, different question from the same question-word group | 32.50 | 6.25% |
+| Mean LFM training state | 35.66 | 6.25% |
+
+Giving LFM the correct donor question instead of another question gained **30.31 F1 points** (paired 95% article interval +24.82 to +35.65). Correct correspondence during fitting also mattered, by +17.73 points (+13.03 to +22.35). Against native LFM the full replacement **cost 3.72 F1 points** (−7.43 to −0.07). Patching back the exact native state reproduced all original outputs. Each question has a distinct passage. The wrong-query comparison changes both, so it establishes that LFM uses information specific to the passage–question pair. LFM’s own state produced better answers on average. This tests one pair of layers, one full replacement and the original extractive-QA prompt. [Per-question scores](results/injection/trials.csv) · [Paired estimates](results/injection/summary.json)
+
 ## What this establishes
 
 Holding teacher answers and update budget fixed separated two effects. The adapters learned more of Qwen’s ordering of question similarities, yet this improvement did not consistently help LFM generate the correct words. The interval still allows a modest accuracy benefit or cost. A correlation at one layer also leaves many properties of the states and their downstream use unmeasured. These results cover one loss weight, one pair of layers and two seeds.

@@ -24,6 +24,18 @@ I chose the ten types *after* seeing the broad edit’s gain, by tokenizing the 
 
 ![Original ablation comparing all rows, the ten format rows and their complement.](images/format.png)
 
+### Which of the ten token types were sufficient?
+
+I split the original ten-row Kimi edit into two disjoint groups and replayed all four combinations. Editing just the input rows for `Question` and `Answer` reproduced the gain across four benchmarks. The remaining eight types were A–E, colon, period and newline.
+
+| Accuracy change from native, points | ARC-Challenge | ARC-Easy | CommonsenseQA | OpenBookQA |
+| --- | ---: | ---: | ---: | ---: |
+| `Question` and `Answer` | +2.90 | +2.27 | +6.63 | +7.00 |
+| Other eight types | −0.43 | −0.21 | −0.57 | −1.00 |
+| All ten | +2.13 | +1.98 | +5.98 | +7.00 |
+
+On ARC-Challenge the two-word gain had a paired 95% interval of +1.02 to +4.78 points. On OpenBookQA it was +3.60 to +10.40. Every interval for the eight alone included zero. The two sufficed as a group; a separate ablation would be needed to apportion the effect between the two words. This narrows the earlier ten-type finding on this exact prompt. Other token sets can also produce a gain. [Factorial estimates and interactions](results/attribution/format_groups.json) · [Per-question choices](results/attribution/format_groups.csv)
+
 ## Did the ten edits need Kimi?
 
 I kept the ten rows and scoring fixed. The original edit rotates the rows by 0.065–0.091 radians. At those exact angles I tried five unrelated directions drawn uniformly in the tangent plane, the opposite of each Kimi direction, and permutations of the step sizes across tokens. I also tested a control constructed wholly from LFM: rotate each row by 0.10 radians toward the mean of LFM’s normalized ordinary vocabulary vectors. The angle was fixed before inspecting the ten measured values. For a second-donor comparison I fitted Kimi and Qwen3.5-2B-Base on the same 52,183 three-way vocabulary pairs and used the same fixed angle for both. OpenBookQA was new to this series. [OpenBookQA](https://huggingface.co/datasets/allenai/openbookqa) · [Qwen checkpoint](https://huggingface.co/Qwen/Qwen3.5-2B-Base)
