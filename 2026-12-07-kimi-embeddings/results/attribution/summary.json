@@ -1,0 +1,811 @@
+{
+  "ARC-Easy": {
+    "n": 2376,
+    "accuracy": {
+      "native": 0.843855219,
+      "kimi": 0.863636364,
+      "reverse": 0.477272727,
+      "kimi_fixed": 0.861531987,
+      "radial": 0.843013468,
+      "lfm_mean_fixed": 0.857323232,
+      "random_matched_42": 0.84006734,
+      "random_fixed_42": 0.839225589,
+      "kimi_permuted_42": 0.863215488,
+      "random_matched_43": 0.809343434,
+      "random_fixed_43": 0.812710438,
+      "kimi_permuted_43": 0.863636364,
+      "random_matched_44": 0.843013468,
+      "random_fixed_44": 0.840488215,
+      "kimi_permuted_44": 0.863636364,
+      "random_matched_45": 0.858164983,
+      "random_fixed_45": 0.860690236,
+      "kimi_permuted_45": 0.861952862,
+      "random_matched_46": 0.835858586,
+      "random_fixed_46": 0.830808081,
+      "kimi_permuted_46": 0.862794613,
+      "kimi_common_fixed": 0.863215488,
+      "qwen_common_fixed": 0.866161616,
+      "lfm_mean_matched": 0.862373737,
+      "mean_component": 0.867003367,
+      "residual_component": 0.846801347,
+      "lfm_mean_reverse_fixed": 0.437289562,
+      "random_matched": 0.837289562,
+      "random_fixed": 0.836784512,
+      "kimi_permuted": 0.863047138
+    },
+    "paired": {
+      "kimi_minus_native": {
+        "mean": 0.01978114478114478,
+        "ci95": [
+          0.00968013468013468,
+          0.02988215488215488
+        ]
+      },
+      "kimi_minus_random_matched": {
+        "mean": 0.026346801346801344,
+        "ci95": [
+          0.017424242424242425,
+          0.03526936026936027
+        ]
+      },
+      "kimi_minus_reverse": {
+        "mean": 0.38636363636363635,
+        "ci95": [
+          0.3632154882154882,
+          0.4095117845117845
+        ]
+      },
+      "kimi_minus_kimi_permuted": {
+        "mean": 0.0005892255892255891,
+        "ci95": [
+          -0.002272727272727273,
+          0.003537457912457883
+        ]
+      },
+      "kimi_minus_kimi_fixed": {
+        "mean": 0.0021043771043771043,
+        "ci95": [
+          -0.0021043771043771043,
+          0.006313131313131313
+        ]
+      },
+      "kimi_fixed_minus_random_fixed": {
+        "mean": 0.024747474747474747,
+        "ci95": [
+          0.015404040404040408,
+          0.033922558922558924
+        ]
+      },
+      "random_matched_minus_random_fixed": {
+        "mean": 0.0005050505050505047,
+        "ci95": [
+          -0.0010101010101010103,
+          0.0020223063973063672
+        ]
+      },
+      "lfm_mean_fixed_minus_native": {
+        "mean": 0.013468013468013467,
+        "ci95": [
+          0.0016835016835016834,
+          0.024831649831649833
+        ]
+      },
+      "kimi_fixed_minus_lfm_mean_fixed": {
+        "mean": 0.004208754208754209,
+        "ci95": [
+          -0.0025252525252525255,
+          0.010942760942760943
+        ]
+      },
+      "kimi_common_fixed_minus_qwen_common_fixed": {
+        "mean": -0.002946127946127946,
+        "ci95": [
+          -0.007575757575757576,
+          0.0012626262626262627
+        ]
+      },
+      "qwen_common_fixed_minus_native": {
+        "mean": 0.022306397306397305,
+        "ci95": [
+          0.012205387205387205,
+          0.032407407407407406
+        ]
+      },
+      "radial_minus_native": {
+        "mean": -0.0008417508417508417,
+        "ci95": [
+          -0.003787878787878788,
+          0.0021043771043771043
+        ]
+      },
+      "random_fixed_minus_native": {
+        "mean": -0.007070707070707068,
+        "ci95": [
+          -0.011616161616161615,
+          -0.0027777777777777766
+        ]
+      },
+      "random_matched_minus_native": {
+        "mean": -0.006565656565656563,
+        "ci95": [
+          -0.010942760942760938,
+          -0.002525252525252523
+        ]
+      },
+      "mean_component_minus_native": {
+        "mean": 0.023148148148148147,
+        "ci95": [
+          0.013047138047138047,
+          0.03324915824915825
+        ]
+      },
+      "residual_component_minus_native": {
+        "mean": 0.002946127946127946,
+        "ci95": [
+          -0.003787878787878788,
+          0.00968013468013468
+        ]
+      },
+      "lfm_mean_matched_minus_native": {
+        "mean": 0.018518518518518517,
+        "ci95": [
+          0.007154882154882155,
+          0.029461279461279462
+        ]
+      },
+      "lfm_mean_reverse_fixed_minus_native": {
+        "mean": -0.4065656565656566,
+        "ci95": [
+          -0.4292929292929293,
+          -0.38425925925925924
+        ]
+      },
+      "kimi_minus_mean_component": {
+        "mean": -0.003367003367003367,
+        "ci95": [
+          -0.008417508417508417,
+          0.0016835016835016834
+        ]
+      },
+      "kimi_minus_residual_component": {
+        "mean": 0.016835016835016835,
+        "ci95": [
+          0.007154882154882155,
+          0.026515151515151516
+        ]
+      },
+      "kimi_minus_lfm_mean_matched": {
+        "mean": 0.0012626262626262627,
+        "ci95": [
+          -0.005050505050505051,
+          0.007575757575757576
+        ]
+      }
+    }
+  },
+  "ARC-Challenge": {
+    "n": 1172,
+    "accuracy": {
+      "native": 0.694539249,
+      "kimi": 0.715870307,
+      "reverse": 0.370307167,
+      "kimi_fixed": 0.71331058,
+      "radial": 0.698805461,
+      "lfm_mean_fixed": 0.716723549,
+      "random_matched_42": 0.68003413,
+      "random_fixed_42": 0.684300341,
+      "kimi_permuted_42": 0.714163823,
+      "random_matched_43": 0.659556314,
+      "random_fixed_43": 0.651023891,
+      "kimi_permuted_43": 0.717576792,
+      "random_matched_44": 0.697098976,
+      "random_fixed_44": 0.688566553,
+      "kimi_permuted_44": 0.716723549,
+      "random_matched_45": 0.712457338,
+      "random_fixed_45": 0.712457338,
+      "kimi_permuted_45": 0.718430034,
+      "random_matched_46": 0.68003413,
+      "random_fixed_46": 0.678327645,
+      "kimi_permuted_46": 0.718430034,
+      "kimi_common_fixed": 0.712457338,
+      "qwen_common_fixed": 0.716723549,
+      "lfm_mean_matched": 0.72440273,
+      "mean_component": 0.722696246,
+      "residual_component": 0.696245734,
+      "lfm_mean_reverse_fixed": 0.360068259,
+      "random_matched": 0.685836177,
+      "random_fixed": 0.682935154,
+      "kimi_permuted": 0.717064846
+    },
+    "paired": {
+      "kimi_minus_native": {
+        "mean": 0.021331058020477817,
+        "ci95": [
+          0.0017064846416382253,
+          0.04010238907849829
+        ]
+      },
+      "kimi_minus_random_matched": {
+        "mean": 0.03003412969283276,
+        "ci95": [
+          0.012969283276450515,
+          0.04658703071672354
+        ]
+      },
+      "kimi_minus_reverse": {
+        "mean": 0.3455631399317406,
+        "ci95": [
+          0.310580204778157,
+          0.38054607508532423
+        ]
+      },
+      "kimi_minus_kimi_permuted": {
+        "mean": -0.001194539249146758,
+        "ci95": [
+          -0.005802047781569965,
+          0.002901023890784983
+        ]
+      },
+      "kimi_minus_kimi_fixed": {
+        "mean": 0.002559726962457338,
+        "ci95": [
+          -0.005119453924914676,
+          0.010238907849829351
+        ]
+      },
+      "kimi_fixed_minus_random_fixed": {
+        "mean": 0.030375426621160405,
+        "ci95": [
+          0.013310580204778157,
+          0.047440273037542655
+        ]
+      },
+      "random_matched_minus_random_fixed": {
+        "mean": 0.0029010238907849826,
+        "ci95": [
+          0.00017064846416382296,
+          0.005802047781569965
+        ]
+      },
+      "lfm_mean_fixed_minus_native": {
+        "mean": 0.02218430034129693,
+        "ci95": [
+          0.0017064846416382253,
+          0.042662116040955635
+        ]
+      },
+      "kimi_fixed_minus_lfm_mean_fixed": {
+        "mean": -0.0034129692832764505,
+        "ci95": [
+          -0.017064846416382253,
+          0.010238907849829351
+        ]
+      },
+      "kimi_common_fixed_minus_qwen_common_fixed": {
+        "mean": -0.004266211604095563,
+        "ci95": [
+          -0.013651877133105802,
+          0.00428754266211573
+        ]
+      },
+      "qwen_common_fixed_minus_native": {
+        "mean": 0.02218430034129693,
+        "ci95": [
+          0.0034129692832764505,
+          0.040955631399317405
+        ]
+      },
+      "radial_minus_native": {
+        "mean": 0.004266211604095563,
+        "ci95": [
+          0.0,
+          0.008532423208191127
+        ]
+      },
+      "random_fixed_minus_native": {
+        "mean": -0.011604095563139929,
+        "ci95": [
+          -0.020307167235494878,
+          -0.003071672354948803
+        ]
+      },
+      "random_matched_minus_native": {
+        "mean": -0.008703071672354947,
+        "ci95": [
+          -0.01655290102389078,
+          -0.001023890784982932
+        ]
+      },
+      "mean_component_minus_native": {
+        "mean": 0.028156996587030716,
+        "ci95": [
+          0.00938566552901024,
+          0.04692832764505119
+        ]
+      },
+      "residual_component_minus_native": {
+        "mean": 0.0017064846416382253,
+        "ci95": [
+          -0.010238907849829351,
+          0.013651877133105802
+        ]
+      },
+      "lfm_mean_matched_minus_native": {
+        "mean": 0.029863481228668942,
+        "ci95": [
+          0.010238907849829351,
+          0.04948805460750853
+        ]
+      },
+      "lfm_mean_reverse_fixed_minus_native": {
+        "mean": -0.33447098976109213,
+        "ci95": [
+          -0.3703071672354949,
+          -0.2986348122866894
+        ]
+      },
+      "kimi_minus_mean_component": {
+        "mean": -0.006825938566552901,
+        "ci95": [
+          -0.017064846416382253,
+          0.0034129692832764505
+        ]
+      },
+      "kimi_minus_residual_component": {
+        "mean": 0.01962457337883959,
+        "ci95": [
+          0.0008532423208191126,
+          0.03754266211604096
+        ]
+      },
+      "kimi_minus_lfm_mean_matched": {
+        "mean": -0.008532423208191127,
+        "ci95": [
+          -0.020477815699658702,
+          0.004266211604095563
+        ]
+      }
+    }
+  },
+  "CommonsenseQA": {
+    "n": 1221,
+    "accuracy": {
+      "native": 0.498771499,
+      "kimi": 0.558558559,
+      "reverse": 0.214578215,
+      "kimi_fixed": 0.546273546,
+      "radial": 0.501228501,
+      "lfm_mean_fixed": 0.559377559,
+      "random_matched_42": 0.485667486,
+      "random_fixed_42": 0.486486486,
+      "kimi_permuted_42": 0.555282555,
+      "random_matched_43": 0.461097461,
+      "random_fixed_43": 0.459459459,
+      "kimi_permuted_43": 0.556101556,
+      "random_matched_44": 0.502047502,
+      "random_fixed_44": 0.498771499,
+      "kimi_permuted_44": 0.558558559,
+      "random_matched_45": 0.556920557,
+      "random_fixed_45": 0.557739558,
+      "kimi_permuted_45": 0.559377559,
+      "random_matched_46": 0.484848485,
+      "random_fixed_46": 0.483210483,
+      "kimi_permuted_46": 0.552006552,
+      "kimi_common_fixed": 0.546273546,
+      "qwen_common_fixed": 0.558558559,
+      "lfm_mean_matched": 0.570843571,
+      "mean_component": 0.565929566,
+      "residual_component": 0.4995905,
+      "lfm_mean_reverse_fixed": 0.20966421,
+      "random_matched": 0.498116298,
+      "random_fixed": 0.497133497,
+      "kimi_permuted": 0.556265356
+    },
+    "paired": {
+      "kimi_minus_native": {
+        "mean": 0.05978705978705979,
+        "ci95": [
+          0.03767403767403767,
+          0.0819000819000819
+        ]
+      },
+      "kimi_minus_random_matched": {
+        "mean": 0.06044226044226044,
+        "ci95": [
+          0.0416052416052416,
+          0.07927927927927926
+        ]
+      },
+      "kimi_minus_reverse": {
+        "mean": 0.343980343980344,
+        "ci95": [
+          0.30876330876330876,
+          0.37919737919737917
+        ]
+      },
+      "kimi_minus_kimi_permuted": {
+        "mean": 0.0022932022932022934,
+        "ci95": [
+          -0.0036036036036036045,
+          0.00819000819000819
+        ]
+      },
+      "kimi_minus_kimi_fixed": {
+        "mean": 0.012285012285012284,
+        "ci95": [
+          0.001638001638001638,
+          0.02293202293202293
+        ]
+      },
+      "kimi_fixed_minus_random_fixed": {
+        "mean": 0.04914004914004914,
+        "ci95": [
+          0.02997542997542997,
+          0.06879606879606878
+        ]
+      },
+      "random_matched_minus_random_fixed": {
+        "mean": 0.0009828009828009828,
+        "ci95": [
+          -0.002457002457002456,
+          0.004258804258804259
+        ]
+      },
+      "lfm_mean_fixed_minus_native": {
+        "mean": 0.06060606060606061,
+        "ci95": [
+          0.036036036036036036,
+          0.08517608517608517
+        ]
+      },
+      "kimi_fixed_minus_lfm_mean_fixed": {
+        "mean": -0.013104013104013105,
+        "ci95": [
+          -0.028665028665028666,
+          0.001638001638001638
+        ]
+      },
+      "kimi_common_fixed_minus_qwen_common_fixed": {
+        "mean": -0.012285012285012284,
+        "ci95": [
+          -0.022113022113022112,
+          -0.003276003276003276
+        ]
+      },
+      "qwen_common_fixed_minus_native": {
+        "mean": 0.05978705978705979,
+        "ci95": [
+          0.03767403767403767,
+          0.0819000819000819
+        ]
+      },
+      "radial_minus_native": {
+        "mean": 0.002457002457002457,
+        "ci95": [
+          -0.004095004095004095,
+          0.009009009009009009
+        ]
+      },
+      "random_fixed_minus_native": {
+        "mean": -0.001638001638001632,
+        "ci95": [
+          -0.01179361179361179,
+          0.008353808353808358
+        ]
+      },
+      "random_matched_minus_native": {
+        "mean": -0.0006552006552006496,
+        "ci95": [
+          -0.010155610155610145,
+          0.008681408681408688
+        ]
+      },
+      "mean_component_minus_native": {
+        "mean": 0.06715806715806716,
+        "ci95": [
+          0.04504504504504504,
+          0.08927108927108927
+        ]
+      },
+      "residual_component_minus_native": {
+        "mean": 0.000819000819000819,
+        "ci95": [
+          -0.014742014742014743,
+          0.015561015561015561
+        ]
+      },
+      "lfm_mean_matched_minus_native": {
+        "mean": 0.07207207207207207,
+        "ci95": [
+          0.0475020475020475,
+          0.09664209664209664
+        ]
+      },
+      "lfm_mean_reverse_fixed_minus_native": {
+        "mean": -0.2891072891072891,
+        "ci95": [
+          -0.32596232596232594,
+          -0.25225225225225223
+        ]
+      },
+      "kimi_minus_mean_component": {
+        "mean": -0.007371007371007371,
+        "ci95": [
+          -0.020475020475020474,
+          0.005733005733005733
+        ]
+      },
+      "kimi_minus_residual_component": {
+        "mean": 0.05896805896805897,
+        "ci95": [
+          0.03849303849303849,
+          0.07944307944307945
+        ]
+      },
+      "kimi_minus_lfm_mean_matched": {
+        "mean": -0.012285012285012284,
+        "ci95": [
+          -0.027846027846027847,
+          0.003276003276003276
+        ]
+      }
+    }
+  },
+  "OpenBookQA": {
+    "n": 500,
+    "accuracy": {
+      "native": 0.586,
+      "kimi": 0.656,
+      "reverse": 0.264,
+      "kimi_fixed": 0.652,
+      "radial": 0.588,
+      "lfm_mean_fixed": 0.648,
+      "random_matched_42": 0.584,
+      "random_fixed_42": 0.59,
+      "kimi_permuted_42": 0.644,
+      "random_matched_43": 0.53,
+      "random_fixed_43": 0.514,
+      "kimi_permuted_43": 0.646,
+      "random_matched_44": 0.59,
+      "random_fixed_44": 0.586,
+      "kimi_permuted_44": 0.648,
+      "random_matched_45": 0.648,
+      "random_fixed_45": 0.648,
+      "kimi_permuted_45": 0.648,
+      "random_matched_46": 0.576,
+      "random_fixed_46": 0.576,
+      "kimi_permuted_46": 0.648,
+      "kimi_common_fixed": 0.652,
+      "qwen_common_fixed": 0.652,
+      "lfm_mean_matched": 0.664,
+      "mean_component": 0.648,
+      "residual_component": 0.604,
+      "lfm_mean_reverse_fixed": 0.258,
+      "random_matched": 0.5856,
+      "random_fixed": 0.5828,
+      "kimi_permuted": 0.6468
+    },
+    "paired": {
+      "kimi_minus_native": {
+        "mean": 0.07,
+        "ci95": [
+          0.036,
+          0.106
+        ]
+      },
+      "kimi_minus_random_matched": {
+        "mean": 0.0704,
+        "ci95": [
+          0.04,
+          0.10080000000000001
+        ]
+      },
+      "kimi_minus_reverse": {
+        "mean": 0.392,
+        "ci95": [
+          0.338,
+          0.446
+        ]
+      },
+      "kimi_minus_kimi_permuted": {
+        "mean": 0.0092,
+        "ci95": [
+          0.0003999999999999995,
+          0.019200000000000002
+        ]
+      },
+      "kimi_minus_kimi_fixed": {
+        "mean": 0.004,
+        "ci95": [
+          -0.012,
+          0.02
+        ]
+      },
+      "kimi_fixed_minus_random_fixed": {
+        "mean": 0.06919999999999998,
+        "ci95": [
+          0.038000000000000006,
+          0.1004
+        ]
+      },
+      "random_matched_minus_random_fixed": {
+        "mean": 0.0027999999999999995,
+        "ci95": [
+          -0.001600000000000001,
+          0.007199999999999999
+        ]
+      },
+      "lfm_mean_fixed_minus_native": {
+        "mean": 0.062,
+        "ci95": [
+          0.025950000000000046,
+          0.1
+        ]
+      },
+      "kimi_fixed_minus_lfm_mean_fixed": {
+        "mean": 0.004,
+        "ci95": [
+          -0.02,
+          0.028
+        ]
+      },
+      "kimi_common_fixed_minus_qwen_common_fixed": {
+        "mean": 0.0,
+        "ci95": [
+          -0.016,
+          0.016
+        ]
+      },
+      "qwen_common_fixed_minus_native": {
+        "mean": 0.066,
+        "ci95": [
+          0.032,
+          0.102
+        ]
+      },
+      "radial_minus_native": {
+        "mean": 0.002,
+        "ci95": [
+          -0.008,
+          0.012
+        ]
+      },
+      "random_fixed_minus_native": {
+        "mean": -0.003199999999999994,
+        "ci95": [
+          -0.01600999999999999,
+          0.010000000000000005
+        ]
+      },
+      "random_matched_minus_native": {
+        "mean": -0.0003999999999999959,
+        "ci95": [
+          -0.013199999999999993,
+          0.012400000000000008
+        ]
+      },
+      "mean_component_minus_native": {
+        "mean": 0.062,
+        "ci95": [
+          0.03,
+          0.096
+        ]
+      },
+      "residual_component_minus_native": {
+        "mean": 0.018,
+        "ci95": [
+          -0.004,
+          0.04
+        ]
+      },
+      "lfm_mean_matched_minus_native": {
+        "mean": 0.078,
+        "ci95": [
+          0.042,
+          0.114
+        ]
+      },
+      "lfm_mean_reverse_fixed_minus_native": {
+        "mean": -0.328,
+        "ci95": [
+          -0.388,
+          -0.268
+        ]
+      },
+      "kimi_minus_mean_component": {
+        "mean": 0.008,
+        "ci95": [
+          -0.008,
+          0.024
+        ]
+      },
+      "kimi_minus_residual_component": {
+        "mean": 0.052,
+        "ci95": [
+          0.02,
+          0.086
+        ]
+      },
+      "kimi_minus_lfm_mean_matched": {
+        "mean": -0.008,
+        "ci95": [
+          -0.028,
+          0.01
+        ]
+      }
+    },
+    "extra_random_seeds": {
+      "n": 500,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "correct_counts": [
+        292,
+        265,
+        295,
+        324,
+        288,
+        273,
+        289,
+        298,
+        290,
+        281,
+        281,
+        282,
+        282,
+        297,
+        285,
+        275,
+        292,
+        284,
+        288,
+        253,
+        293,
+        294,
+        316,
+        219,
+        311,
+        302,
+        299,
+        322,
+        300,
+        295,
+        235,
+        297
+      ],
+      "kimi_correct": 328,
+      "reached_kimi": 0
+    }
+  }
+}

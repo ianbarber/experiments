@@ -1,0 +1,55 @@
+{
+  "questions": 500,
+  "presentations": 2000,
+  "accuracy": {
+    "native": 0.5895,
+    "kimi": 0.6405,
+    "reverse": 0.263,
+    "lfm_mean_fixed": 0.6435,
+    "kimi_common_fixed": 0.636,
+    "qwen_common_fixed": 0.6415,
+    "random_matched_42": 0.583,
+    "random_matched_43": 0.5265,
+    "random_matched_44": 0.596,
+    "random_matched_45": 0.6445,
+    "random_matched_46": 0.571,
+    "random_matched": 0.5842
+  },
+  "paired": {
+    "kimi_minus_native": {
+      "mean": 0.051,
+      "ci95": [
+        0.0305,
+        0.072
+      ]
+    },
+    "kimi_minus_reverse": {
+      "mean": 0.3775,
+      "ci95": [
+        0.3415,
+        0.4125
+      ]
+    },
+    "kimi_minus_random_matched": {
+      "mean": 0.056299999999999996,
+      "ci95": [
+        0.038700000000000005,
+        0.07440249999999997
+      ]
+    },
+    "lfm_mean_fixed_minus_native": {
+      "mean": 0.054,
+      "ci95": [
+        0.031,
+        0.0775
+      ]
+    },
+    "kimi_common_fixed_minus_qwen_common_fixed": {
+      "mean": -0.0055,
+      "ci95": [
+        -0.0135,
+        0.0025
+      ]
+    }
+  }
+}

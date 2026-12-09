@@ -1,0 +1,384 @@
+{
+  "input_hashes": {
+    "lambada.jsonl": "4aa8d02cd17c719165fc8a7887fddd641f43fcafa4b1c806ca8abc31fabdb226",
+    "arc_train.parquet": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+    "distractor_agreement_relational_noun.parquet": "2e0cef46676c822f3443d91aab2daaab23e177bc9b033d2eb50324df29052ae9",
+    "distractor_agreement_relative_clause.parquet": "c23c03ee033d92d9c22061089a80cbca29da2d337764bfa9bd20dc9d14d42afc",
+    "irregular_plural_subject_verb_agreement_1.parquet": "b4b07609019d870a0b95ee8245d0e3d97ea9999098d58eb03b49dbfe1a975e2c",
+    "regular_plural_subject_verb_agreement_1.parquet": "602d82e663e7d8d73aad82eeb8b4f6d1f578dcf33121a54fd639e3f0d5196aeb"
+  },
+  "old_ids": [
+    22,
+    34,
+    41,
+    42,
+    43,
+    44,
+    45,
+    207,
+    36508,
+    39630
+  ],
+  "tasks": {
+    "ARC": {
+      "selected": [
+        {
+          "id": 36508,
+          "token": "Question",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.3718279783468006
+        },
+        {
+          "id": 207,
+          "token": "\u010a",
+          "calibration_docs": 179,
+          "predicted_logp_change": 0.0023341956178590806
+        },
+        {
+          "id": 41,
+          "token": "A",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.002277035007601569
+        },
+        {
+          "id": 22,
+          "token": ".",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.0009225526874496737
+        },
+        {
+          "id": 229,
+          "token": "\u0120",
+          "calibration_docs": 30,
+          "predicted_logp_change": 0.0005162562860530073
+        },
+        {
+          "id": 401,
+          "token": "\u0120an",
+          "calibration_docs": 50,
+          "predicted_logp_change": 0.0002979493622419227
+        },
+        {
+          "id": 26,
+          "token": "2",
+          "calibration_docs": 11,
+          "predicted_logp_change": 0.0002964266594176479
+        },
+        {
+          "id": 2725,
+          "token": "\u0120plant",
+          "calibration_docs": 10,
+          "predicted_logp_change": 0.00027138895724654333
+        },
+        {
+          "id": 2272,
+          "token": "\u0120following",
+          "calibration_docs": 30,
+          "predicted_logp_change": 0.0002684800724210845
+        },
+        {
+          "id": 5309,
+          "token": "\u0120wood",
+          "calibration_docs": 5,
+          "predicted_logp_change": 0.00026816863306677874
+        }
+      ],
+      "frequency": [
+        {
+          "id": 22,
+          "token": ".",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.0009225526874496737
+        },
+        {
+          "id": 34,
+          "token": ":",
+          "calibration_docs": 256,
+          "predicted_logp_change": -0.0023153240266537978
+        },
+        {
+          "id": 41,
+          "token": "A",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.002277035007601569
+        },
+        {
+          "id": 42,
+          "token": "B",
+          "calibration_docs": 256,
+          "predicted_logp_change": -0.0014770161094865841
+        },
+        {
+          "id": 43,
+          "token": "C",
+          "calibration_docs": 256,
+          "predicted_logp_change": -0.0008123870190837046
+        },
+        {
+          "id": 36508,
+          "token": "Question",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.3718279783468006
+        },
+        {
+          "id": 39630,
+          "token": "Answer",
+          "calibration_docs": 256,
+          "predicted_logp_change": 0.00010433345294558194
+        },
+        {
+          "id": 44,
+          "token": "D",
+          "calibration_docs": 255,
+          "predicted_logp_change": -0.0011592270925078196
+        },
+        {
+          "id": 1283,
+          "token": "?\u010a",
+          "calibration_docs": 211,
+          "predicted_logp_change": -0.005638128049821667
+        },
+        {
+          "id": 278,
+          "token": "\u0120the",
+          "calibration_docs": 205,
+          "predicted_logp_change": -0.0008425707826542617
+        }
+      ]
+    },
+    "LAMBADA": {
+      "selected": [
+        {
+          "id": 7551,
+          "token": "She",
+          "calibration_docs": 32,
+          "predicted_logp_change": 0.028483848915030308
+        },
+        {
+          "id": 14225,
+          "token": "\"The",
+          "calibration_docs": 5,
+          "predicted_logp_change": 0.0034871722255047644
+        },
+        {
+          "id": 63908,
+          "token": ".\u010a\u010a",
+          "calibration_docs": 61,
+          "predicted_logp_change": 0.0026477924408965237
+        },
+        {
+          "id": 318,
+          "token": ".\u010a",
+          "calibration_docs": 80,
+          "predicted_logp_change": 0.0017222731908077549
+        },
+        {
+          "id": 310,
+          "token": "\u0120to",
+          "calibration_docs": 196,
+          "predicted_logp_change": 0.0016316957826063572
+        },
+        {
+          "id": 1344,
+          "token": "\u0120said",
+          "calibration_docs": 83,
+          "predicted_logp_change": 0.001545985605162059
+        },
+        {
+          "id": 8069,
+          "token": "My",
+          "calibration_docs": 6,
+          "predicted_logp_change": 0.0015263036475516856
+        },
+        {
+          "id": 1226,
+          "token": "\u0120my",
+          "calibration_docs": 56,
+          "predicted_logp_change": 0.00134438775224055
+        },
+        {
+          "id": 22,
+          "token": ".",
+          "calibration_docs": 246,
+          "predicted_logp_change": 0.001057777230826673
+        },
+        {
+          "id": 41,
+          "token": "A",
+          "calibration_docs": 12,
+          "predicted_logp_change": 0.0010431762120788335
+        }
+      ],
+      "frequency": [
+        {
+          "id": 20,
+          "token": ",",
+          "calibration_docs": 248,
+          "predicted_logp_change": -0.0013030860630109942
+        },
+        {
+          "id": 22,
+          "token": ".",
+          "calibration_docs": 246,
+          "predicted_logp_change": 0.001057777230826673
+        },
+        {
+          "id": 278,
+          "token": "\u0120the",
+          "calibration_docs": 226,
+          "predicted_logp_change": -1.3634621071290098e-05
+        },
+        {
+          "id": 310,
+          "token": "\u0120to",
+          "calibration_docs": 196,
+          "predicted_logp_change": 0.0016316957826063572
+        },
+        {
+          "id": 309,
+          "token": "\u0120and",
+          "calibration_docs": 184,
+          "predicted_logp_change": 4.8149990236723283e-05
+        },
+        {
+          "id": 267,
+          "token": "\u0120a",
+          "calibration_docs": 177,
+          "predicted_logp_change": -0.00029456066358157784
+        },
+        {
+          "id": 302,
+          "token": "\u0120of",
+          "calibration_docs": 156,
+          "predicted_logp_change": -7.496793264749613e-05
+        },
+        {
+          "id": 358,
+          "token": "\u0120I",
+          "calibration_docs": 126,
+          "predicted_logp_change": 0.0007179362278026957
+        },
+        {
+          "id": 296,
+          "token": "\u0120in",
+          "calibration_docs": 122,
+          "predicted_logp_change": 0.0002445337896332944
+        },
+        {
+          "id": 452,
+          "token": "\u0120was",
+          "calibration_docs": 118,
+          "predicted_logp_change": -0.00017246142507287843
+        }
+      ]
+    },
+    "BLiMP": {
+      "selected": [
+        {
+          "id": 302,
+          "token": "\u0120of",
+          "calibration_docs": 45,
+          "predicted_logp_change": 0.0014757216304985832
+        },
+        {
+          "id": 815,
+          "token": "\u0120who",
+          "calibration_docs": 22,
+          "predicted_logp_change": 0.0007543210057434635
+        },
+        {
+          "id": 41,
+          "token": "A",
+          "calibration_docs": 28,
+          "predicted_logp_change": 0.00023229896987686516
+        },
+        {
+          "id": 1893,
+          "token": "\u0120men",
+          "calibration_docs": 5,
+          "predicted_logp_change": 0.00010682953598006861
+        },
+        {
+          "id": 612,
+          "token": "\u0120all",
+          "calibration_docs": 5,
+          "predicted_logp_change": 7.35845869712648e-05
+        },
+        {
+          "id": 267,
+          "token": "\u0120a",
+          "calibration_docs": 6,
+          "predicted_logp_change": 2.069684887828771e-05
+        },
+        {
+          "id": 1018,
+          "token": "\u0120people",
+          "calibration_docs": 5,
+          "predicted_logp_change": 1.1673372739551269e-06
+        }
+      ],
+      "frequency": [
+        {
+          "id": 597,
+          "token": "The",
+          "calibration_docs": 72,
+          "predicted_logp_change": -0.0019008070095125618
+        },
+        {
+          "id": 302,
+          "token": "\u0120of",
+          "calibration_docs": 45,
+          "predicted_logp_change": 0.0014757216304985832
+        },
+        {
+          "id": 395,
+          "token": "\u0120that",
+          "calibration_docs": 43,
+          "predicted_logp_change": -0.00014896329878411052
+        },
+        {
+          "id": 41,
+          "token": "A",
+          "calibration_docs": 28,
+          "predicted_logp_change": 0.00023229896987686516
+        },
+        {
+          "id": 836,
+          "token": "\u0120about",
+          "calibration_docs": 28,
+          "predicted_logp_change": -0.00031840438055041886
+        },
+        {
+          "id": 278,
+          "token": "\u0120the",
+          "calibration_docs": 22,
+          "predicted_logp_change": -2.487061072997676e-05
+        },
+        {
+          "id": 815,
+          "token": "\u0120who",
+          "calibration_docs": 22,
+          "predicted_logp_change": 0.0007543210057434635
+        },
+        {
+          "id": 7503,
+          "token": "Some",
+          "calibration_docs": 20,
+          "predicted_logp_change": -0.002153879679099191
+        },
+        {
+          "id": 1400,
+          "token": "'t",
+          "calibration_docs": 16,
+          "predicted_logp_change": -0.0002890670732398348
+        },
+        {
+          "id": 1942,
+          "token": "This",
+          "calibration_docs": 14,
+          "predicted_logp_change": -0.0009623599915187242
+        }
+      ]
+    }
+  }
+}

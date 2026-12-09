@@ -1,0 +1,48 @@
+{
+  "radians": {
+    ".": 0.07015092670917511,
+    ":": 0.06510256230831146,
+    "A": 0.07248400151729584,
+    "B": 0.07538697868585587,
+    "C": 0.07638286799192429,
+    "D": 0.0768725574016571,
+    "E": 0.07935488969087601,
+    "\u010a": 0.07405951619148254,
+    "Question": 0.09111680835485458,
+    "Answer": 0.08800717443227768
+  },
+  "common_anchors": 52183,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "openbook_sha256": "cd5483e366daa230c1c87bbdc512d8b7229f14f6dd04d19fc8b1a3855aaaa8a3",
+  "conditions": [
+    "native",
+    "kimi",
+    "reverse",
+    "kimi_fixed",
+    "radial",
+    "lfm_mean_fixed",
+    "random_matched_42",
+    "random_fixed_42",
+    "kimi_permuted_42",
+    "random_matched_43",
+    "random_fixed_43",
+    "kimi_permuted_43",
+    "random_matched_44",
+    "random_fixed_44",
+    "kimi_permuted_44",
+    "random_matched_45",
+    "random_fixed_45",
+    "kimi_permuted_45",
+    "random_matched_46",
+    "random_fixed_46",
+    "kimi_permuted_46",
+    "kimi_common_fixed",
+    "qwen_common_fixed"
+  ]
+}

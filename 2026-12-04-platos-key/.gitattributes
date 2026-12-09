@@ -1,0 +1,4 @@
+results/*.json linguist-generated=true
+results/rescue27/*.csv linguist-generated=true
+results/plain_prose/anchors.json linguist-generated=true
+results/plain_prose/trials.csv linguist-generated=true

@@ -1,0 +1,68 @@
+{
+  "all": {
+    "eligible": 1796,
+    "groups": 1784,
+    "multirelation_groups": 12,
+    "check_passes": {
+      "three_shot": 887,
+      "paraphrase": 410,
+      "rank_first": 870
+    },
+    "check_patterns": {
+      "111": 264,
+      "000": 636,
+      "011": 34,
+      "001": 212,
+      "010": 27,
+      "101": 360,
+      "100": 178,
+      "110": 85
+    },
+    "candidate_count_range": [
+      5,
+      50
+    ],
+    "strata": {
+      "dark": 1160,
+      "absent": 636,
+      "three_shot_pass": 887,
+      "exclusively_three_shot": 178,
+      "both_donors": 502,
+      "common_support_dark": 981,
+      "common_support_absent": 545
+    }
+  },
+  "test": {
+    "eligible": 361,
+    "groups": 359,
+    "multirelation_groups": 2,
+    "check_passes": {
+      "three_shot": 176,
+      "paraphrase": 80,
+      "rank_first": 182
+    },
+    "check_patterns": {
+      "111": 55,
+      "010": 4,
+      "000": 132,
+      "100": 28,
+      "101": 78,
+      "001": 43,
+      "110": 15,
+      "011": 6
+    },
+    "candidate_count_range": [
+      5,
+      50
+    ],
+    "strata": {
+      "dark": 229,
+      "absent": 132,
+      "three_shot_pass": 176,
+      "exclusively_three_shot": 28,
+      "both_donors": 103,
+      "common_support_dark": 184,
+      "common_support_absent": 116
+    }
+  }
+}

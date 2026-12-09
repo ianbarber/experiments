@@ -1,0 +1,664 @@
+{
+  "42": [
+    {
+      "donor": 2070,
+      "recipient": 4802,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 12734,
+      "recipient": 14616,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 17456,
+      "recipient": 11458,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 12793,
+      "recipient": 9387,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 2878,
+      "recipient": 11682,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 13522,
+      "recipient": 19655,
+      "rel": "P36",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 1244,
+      "recipient": 19362,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 7562,
+      "recipient": 1422,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 6213,
+      "recipient": 10535,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 9516,
+      "recipient": 5163,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 11804,
+      "recipient": 13024,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": false
+    },
+    {
+      "donor": 10720,
+      "recipient": 20054,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 5115,
+      "recipient": 1719,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 16505,
+      "recipient": 10665,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 6616,
+      "recipient": 10153,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 8601,
+      "recipient": 12856,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 18777,
+      "recipient": 16527,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 3628,
+      "recipient": 5909,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 20554,
+      "recipient": 3416,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 4913,
+      "recipient": 8359,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 8570,
+      "recipient": 4454,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 21063,
+      "recipient": 16164,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": true
+    },
+    {
+      "donor": 5961,
+      "recipient": 2608,
+      "rel": "P407",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5207,
+      "recipient": 21704,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 15954,
+      "recipient": 5501,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 14877,
+      "recipient": 4858,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": true
+    },
+    {
+      "donor": 16153,
+      "recipient": 15127,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 10679,
+      "recipient": 4101,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 4687,
+      "recipient": 14435,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5514,
+      "recipient": 7162,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 21687,
+      "recipient": 12148,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 6610,
+      "recipient": 16072,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 4131,
+      "recipient": 20229,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 605,
+      "recipient": 13046,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 5647,
+      "recipient": 9858,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 14301,
+      "recipient": 10925,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 9273,
+      "recipient": 16737,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 2505,
+      "recipient": 7335,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 18866,
+      "recipient": 7721,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 20782,
+      "recipient": 15476,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 11650,
+      "recipient": 4471,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 8243,
+      "recipient": 17382,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 19739,
+      "recipient": 14432,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 7448,
+      "recipient": 1517,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 9334,
+      "recipient": 16961,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 11210,
+      "recipient": 18564,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 19187,
+      "recipient": 9675,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 19002,
+      "recipient": 12289,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 9904,
+      "recipient": 21470,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": true
+    },
+    {
+      "donor": 12075,
+      "recipient": 2099,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    }
+  ],
+  "43": [
+    {
+      "donor": 16072,
+      "recipient": 5647,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 10679,
+      "recipient": 3628,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 19362,
+      "recipient": 1244,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 10086,
+      "recipient": 11210,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 19187,
+      "recipient": 14301,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 11458,
+      "recipient": 20054,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 16164,
+      "recipient": 21063,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 4131,
+      "recipient": 20229,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 17456,
+      "recipient": 3842,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 3416,
+      "recipient": 12075,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 2505,
+      "recipient": 9387,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 8601,
+      "recipient": 20782,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5961,
+      "recipient": 2608,
+      "rel": "P407",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 9858,
+      "recipient": 12734,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 11682,
+      "recipient": 4802,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 16153,
+      "recipient": 4471,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5163,
+      "recipient": 9516,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 14616,
+      "recipient": 10153,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 5207,
+      "recipient": 2878,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 20318,
+      "recipient": 20867,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": false
+    },
+    {
+      "donor": 11650,
+      "recipient": 16527,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 15127,
+      "recipient": 1422,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 1517,
+      "recipient": 7448,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 12148,
+      "recipient": 13018,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 605,
+      "recipient": 12793,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 21704,
+      "recipient": 10535,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5501,
+      "recipient": 15954,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 9675,
+      "recipient": 10925,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 6902,
+      "recipient": 13024,
+      "rel": "P178",
+      "subject_end": 1,
+      "answer_site": false
+    },
+    {
+      "donor": 7562,
+      "recipient": 4913,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 15476,
+      "recipient": 12856,
+      "rel": "P159",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 1719,
+      "recipient": 5115,
+      "rel": "P178",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 21687,
+      "recipient": 18564,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 14435,
+      "recipient": 4687,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 20554,
+      "recipient": 7162,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 5514,
+      "recipient": 2099,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 5909,
+      "recipient": 19739,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 14432,
+      "recipient": 13046,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 2070,
+      "recipient": 7335,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 4101,
+      "recipient": 8570,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 6616,
+      "recipient": 16737,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 9273,
+      "recipient": 6610,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": true
+    },
+    {
+      "donor": 17382,
+      "recipient": 8359,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    },
+    {
+      "donor": 16505,
+      "recipient": 10665,
+      "rel": "P176",
+      "subject_end": 0,
+      "answer_site": false
+    }
+  ]
+}

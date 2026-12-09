@@ -1,0 +1,102 @@
+[
+  {
+    "case": 6707,
+    "answer": "Mobile",
+    "literal_hit": false
+  },
+  {
+    "case": 6762,
+    "answer": "goaltender",
+    "literal_hit": false
+  },
+  {
+    "case": 6634,
+    "answer": "English",
+    "literal_hit": false
+  },
+  {
+    "case": 2210,
+    "answer": "Slovakia",
+    "literal_hit": false
+  },
+  {
+    "case": 4868,
+    "answer": "Turkish",
+    "literal_hit": true
+  },
+  {
+    "case": 11733,
+    "answer": "philosopher",
+    "literal_hit": false
+  },
+  {
+    "case": 12356,
+    "answer": "NBC",
+    "literal_hit": false
+  },
+  {
+    "case": 18491,
+    "answer": "Christianity",
+    "literal_hit": false
+  },
+  {
+    "case": 8319,
+    "answer": "Vancouver",
+    "literal_hit": false
+  },
+  {
+    "case": 20486,
+    "answer": "Texas",
+    "literal_hit": false
+  },
+  {
+    "case": 18983,
+    "answer": "BBC",
+    "literal_hit": false
+  },
+  {
+    "case": 3092,
+    "answer": "Brunswick",
+    "literal_hit": false
+  },
+  {
+    "case": 21328,
+    "answer": "opera",
+    "literal_hit": false
+  },
+  {
+    "case": 5993,
+    "answer": "Oslo",
+    "literal_hit": true
+  },
+  {
+    "case": 18500,
+    "answer": "India",
+    "literal_hit": false
+  },
+  {
+    "case": 20610,
+    "answer": "piano",
+    "literal_hit": false
+  },
+  {
+    "case": 8862,
+    "answer": "Russian",
+    "literal_hit": false
+  },
+  {
+    "case": 13087,
+    "answer": "Chrysler",
+    "literal_hit": false
+  },
+  {
+    "case": 140,
+    "answer": "Spanish",
+    "literal_hit": true
+  },
+  {
+    "case": 12260,
+    "answer": "Montreal",
+    "literal_hit": false
+  }
+]

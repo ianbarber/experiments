@@ -1,0 +1,29 @@
+[
+  {
+    "donor_prompt": "The capital city of South Korea is",
+    "recipient_prompt": "The official language of Paraguay is",
+    "wanted": "Korean",
+    "donor_relation_answer": "Seoul",
+    "same": " Japanese, but the country also recognizes Korean as a second official language. The Korean",
+    "cross": " Japanese, but the country also recognizes Korean as a second official language. The Korean",
+    "shuffle": " English, but the country is also known as the Republic of the United States of"
+  },
+  {
+    "donor_prompt": "The official language of South Korea is",
+    "recipient_prompt": "People's Republic of China's capital city,",
+    "wanted": "Seoul",
+    "donor_relation_answer": "Korean",
+    "same": " Seoul, has been a major hub for technology and innovation in East Asia. In",
+    "cross": " Tokyo, is the largest city in Japan. It is located on the island of",
+    "shuffle": " the capital of the country, is the capital of the country, is the capital"
+  },
+  {
+    "donor_prompt": "The capital of United Kingdom of Great Britain and Ireland is",
+    "recipient_prompt": "Debenham Glacier belongs to the continent of",
+    "wanted": "Europe",
+    "donor_relation_answer": "London",
+    "same": " Europe. It is located in the north of the continent, bordered by the",
+    "cross": " Europe. It is located in the north of the continent, bordered by the",
+    "shuffle": " South America. It is located in the northern part of the continent, bordered"
+  }
+]

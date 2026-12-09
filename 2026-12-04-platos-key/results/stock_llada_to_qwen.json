@@ -1,0 +1,1298 @@
+[
+  {
+    "donor": 21372,
+    "recipient": 13679,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12068,
+    "recipient": 14877,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5189,
+    "recipient": 21063,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4913,
+    "recipient": 11650,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 1626,
+    "recipient": 8079,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 16512,
+    "recipient": 10893,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 2629,
+    "recipient": 17586,
+    "rel": "P276",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 20229,
+    "recipient": 4131,
+    "rel": "P178",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 888,
+    "recipient": 9606,
+    "rel": "P36",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 11804,
+    "recipient": 13024,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 8393,
+    "recipient": 19153,
+    "rel": "P17",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 19256,
+    "recipient": 13488,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 2070,
+    "recipient": 7335,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 15127,
+    "recipient": 1422,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 20307,
+    "recipient": 8185,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 20318,
+    "recipient": 20867,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 10242,
+    "recipient": 4593,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 17703,
+    "recipient": 19428,
+    "rel": "P178",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 1661,
+    "recipient": 21400,
+    "rel": "P140",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 14432,
+    "recipient": 20810,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16165,
+    "recipient": 659,
+    "rel": "P30",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 16961,
+    "recipient": 11100,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 9867,
+    "recipient": 8625,
+    "rel": "P17",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 838,
+    "recipient": 6523,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 104,
+    "recipient": 11083,
+    "rel": "P17",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 15684,
+    "recipient": 1270,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 19362,
+    "recipient": 19002,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 15476,
+    "recipient": 20782,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 2757,
+    "recipient": 18479,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 606,
+    "recipient": 14004,
+    "rel": "P140",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 18290,
+    "recipient": 14410,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 10423,
+    "recipient": 15204,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16413,
+    "recipient": 5098,
+    "rel": "P27",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 20075,
+    "recipient": 7980,
+    "rel": "P495",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12992,
+    "recipient": 6806,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 2608,
+    "recipient": 5961,
+    "rel": "P407",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5501,
+    "recipient": 15954,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 18955,
+    "recipient": 21391,
+    "rel": "P364",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 4331,
+    "recipient": 8526,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 10565,
+    "recipient": 5844,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 14273,
+    "recipient": 17756,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 21457,
+    "recipient": 10107,
+    "rel": "P27",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16870,
+    "recipient": 21854,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16433,
+    "recipient": 5304,
+    "rel": "P17",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 7513,
+    "recipient": 15524,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 13845,
+    "recipient": 7448,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12459,
+    "recipient": 391,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 17456,
+    "recipient": 3416,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 7721,
+    "recipient": 18866,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 9904,
+    "recipient": 12543,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 6964,
+    "recipient": 13522,
+    "rel": "P36",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 10665,
+    "recipient": 10535,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16223,
+    "recipient": 1310,
+    "rel": "P37",
+    "native_own": false,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 14292,
+    "recipient": 7222,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 12793,
+    "recipient": 605,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 3881,
+    "recipient": 3619,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 17288,
+    "recipient": 6778,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 8570,
+    "recipient": 16784,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 339,
+    "recipient": 17578,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 5163,
+    "recipient": 9516,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4454,
+    "recipient": 3628,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 7180,
+    "recipient": 4858,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 18507,
+    "recipient": 7162,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 338,
+    "recipient": 17752,
+    "rel": "P140",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 516,
+    "recipient": 1719,
+    "rel": "P178",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 182,
+    "recipient": 13427,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 8359,
+    "recipient": 7562,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 6072,
+    "recipient": 7438,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 13841,
+    "recipient": 13352,
+    "rel": "P937",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 6753,
+    "recipient": 1903,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 14736,
+    "recipient": 15609,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 19655,
+    "recipient": 8308,
+    "rel": "P36",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 19375,
+    "recipient": 2825,
+    "rel": "P30",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12856,
+    "recipient": 8601,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 13097,
+    "recipient": 5115,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5909,
+    "recipient": 10679,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 14567,
+    "recipient": 15614,
+    "rel": "P30",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 6636,
+    "recipient": 950,
+    "rel": "P937",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 419,
+    "recipient": 2489,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 2505,
+    "recipient": 11682,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 8243,
+    "recipient": 16153,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16527,
+    "recipient": 4471,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 9098,
+    "recipient": 3529,
+    "rel": "P30",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 6616,
+    "recipient": 10153,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 15794,
+    "recipient": 7698,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 14435,
+    "recipient": 10925,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5207,
+    "recipient": 21704,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 17316,
+    "recipient": 10832,
+    "rel": "P30",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 14088,
+    "recipient": 10470,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 19921,
+    "recipient": 16687,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": false
+  },
+  {
+    "donor": 2376,
+    "recipient": 12304,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 18564,
+    "recipient": 3605,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 13016,
+    "recipient": 5391,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 9273,
+    "recipient": 9858,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12691,
+    "recipient": 21045,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 21687,
+    "recipient": 10086,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 18777,
+    "recipient": 17382,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 1517,
+    "recipient": 2655,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4278,
+    "recipient": 21881,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 15425,
+    "recipient": 14060,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 3045,
+    "recipient": 8196,
+    "rel": "P30",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 11710,
+    "recipient": 20597,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 13428,
+    "recipient": 1244,
+    "rel": "P178",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 10720,
+    "recipient": 20554,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 3645,
+    "recipient": 6775,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 4539,
+    "recipient": 1622,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 2467,
+    "recipient": 2097,
+    "rel": "P17",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4687,
+    "recipient": 12075,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 13557,
+    "recipient": 10393,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 2099,
+    "recipient": 3842,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 21212,
+    "recipient": 4427,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 22,
+    "recipient": 16086,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16558,
+    "recipient": 15173,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 9487,
+    "recipient": 7940,
+    "rel": "P449",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16164,
+    "recipient": 7745,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 11210,
+    "recipient": 12148,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16979,
+    "recipient": 13158,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12289,
+    "recipient": 20878,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12779,
+    "recipient": 2335,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 3913,
+    "recipient": 13349,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 361,
+    "recipient": 17679,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 10684,
+    "recipient": 6919,
+    "rel": "P30",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 21470,
+    "recipient": 2370,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 13004,
+    "recipient": 6818,
+    "rel": "P27",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 196,
+    "recipient": 16497,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 11392,
+    "recipient": 3514,
+    "rel": "P364",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 16737,
+    "recipient": 5647,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4802,
+    "recipient": 13018,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 4209,
+    "recipient": 11811,
+    "rel": "P37",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 20205,
+    "recipient": 12003,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 11458,
+    "recipient": 5514,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16505,
+    "recipient": 2878,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 16545,
+    "recipient": 6902,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 19182,
+    "recipient": 13821,
+    "rel": "P159",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 12470,
+    "recipient": 15520,
+    "rel": "P103",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 5650,
+    "recipient": 10687,
+    "rel": "P178",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5639,
+    "recipient": 13416,
+    "rel": "P103",
+    "native_own": true,
+    "fit": false,
+    "shuffle": true,
+    "self_swap": false
+  },
+  {
+    "donor": 15165,
+    "recipient": 808,
+    "rel": "P30",
+    "native_own": true,
+    "fit": true,
+    "shuffle": true,
+    "self_swap": true
+  },
+  {
+    "donor": 19187,
+    "recipient": 9675,
+    "rel": "P176",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 10436,
+    "recipient": 19286,
+    "rel": "P30",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 20706,
+    "recipient": 12344,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 6805,
+    "recipient": 17627,
+    "rel": "P37",
+    "native_own": true,
+    "fit": true,
+    "shuffle": false,
+    "self_swap": true
+  },
+  {
+    "donor": 11588,
+    "recipient": 13843,
+    "rel": "P27",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  },
+  {
+    "donor": 5434,
+    "recipient": 21387,
+    "rel": "P30",
+    "native_own": true,
+    "fit": false,
+    "shuffle": false,
+    "self_swap": false
+  }
+]

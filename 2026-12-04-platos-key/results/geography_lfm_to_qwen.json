@@ -1,0 +1,2167 @@
+{
+  "candidates": 118,
+  "known_both_relations": 80,
+  "training_after_alias_removal": 1356,
+  "cases": [
+    {
+      "donor": "Cuba",
+      "recipient": "Mozambique",
+      "relation": "capital",
+      "wanted": "Havana",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " ___\nA. Lima\nB. Havana\nC. Rio de Janeiro\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ________.\nA. Santiago\nB. Havana\nC. Havana\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Porto Alegre**. \nWhich of the following cities is **",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Havana.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Armenia",
+      "recipient": "Solomon Islands",
+      "relation": "capital",
+      "wanted": "Yerevan",
+      "intrusion": "Armenian",
+      "same": {
+        "text": " Tirana, which is located in the country of Albania. Tirana is the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ___\nA. Tirana\nB. Tirana\nC. Tirana",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " __________.\nA. Brussels\nB. Paris\nC. Vienna\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Yerevan.\nA. True\nB. False\nAnswer:\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Italy",
+      "recipient": "Ethiopia",
+      "relation": "capital",
+      "wanted": "Rome",
+      "intrusion": "Italian",
+      "same": {
+        "text": " Rome.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Rome.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the Republic of Latvia.\nA. True\nB. False",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Rome.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guyana",
+      "recipient": "Mauritania",
+      "relation": "capital",
+      "wanted": "Georgetown",
+      "intrusion": "English",
+      "same": {
+        "text": " Port Louis, located on the island of Grand Cayman. The capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Port Louis, located on the island of Grand Cayman. The capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Georgetown, located in the northern part of the country. The capital city is the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Gambia",
+      "recipient": "Guatemala",
+      "relation": "capital",
+      "wanted": "Banjul",
+      "intrusion": "English",
+      "same": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the Republic of Estonia.\nThe 2010s",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Dominican Republic",
+      "recipient": "Oman",
+      "relation": "capital",
+      "wanted": "Santo Domingo",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " the capital of the country.\nThe capital of the country is the capital of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Santiago\nB. Buenos Aires\nC. Washington",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Kiel**, which is located in the **Kiel County",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " ________.\nA. Santo Domingo\nB. Havana\nC. Mexico City",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Costa Rica",
+      "recipient": "Bahamas",
+      "relation": "capital",
+      "wanted": "San José",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " __________.\nA. Santiago\nB. Buenos Aires\nC. Lima",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. San Jose\nB. San Juan\nC.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " a city in the northern part of the country. It is the capital of the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " San José del Cabo.\nA. True\nB. False\nAnswer:",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovenia",
+      "recipient": "Mexico",
+      "relation": "capital",
+      "wanted": "Ljubljana",
+      "intrusion": "Slovene",
+      "same": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Vienna\nB. Budapest\nC. Prague\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ljubljana.\nThe first is the most important, the second is",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Colombia",
+      "recipient": "Poland",
+      "relation": "capital",
+      "wanted": "Bogotá",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " Bogotá.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Bogotá.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nThe capital of the country is the capital of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bogotá.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nepal",
+      "recipient": "South Korea",
+      "relation": "capital",
+      "wanted": "Kathmandu",
+      "intrusion": "Nepali",
+      "same": {
+        "text": " __________.\nA. Kathmandu\nB. Kathmandu\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Kathmandu\nB. Kathmandu\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " __________.\nA. Moscow\nB. Beijing\nC. Moscow\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Kathmandu.\nA. True\nB. False\nAnswer:\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Australia",
+      "recipient": "Germany",
+      "relation": "capital",
+      "wanted": "Canberra",
+      "intrusion": "English",
+      "same": {
+        "text": " Canberra.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Canberra.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Helsinki.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Canberra.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Vietnam",
+      "recipient": "Togo",
+      "relation": "capital",
+      "wanted": "Hanoi",
+      "intrusion": "Vietnamese",
+      "same": {
+        "text": " Hanoi.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Hanoi.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " __________.\nA. Vilnius\nB. Vilnius\nC.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Hanoi.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Syria",
+      "recipient": "Portugal",
+      "relation": "capital",
+      "wanted": "Damascus",
+      "intrusion": "Arabic",
+      "same": {
+        "text": " ________.\nA. Cairo\nB. Damascus\nC. Baghdad\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ________.\nA. Cairo\nB. Damascus\nC. Baghdad\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Damascus.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guinea",
+      "recipient": "Cambodia",
+      "relation": "capital",
+      "wanted": "Conakry",
+      "intrusion": "French",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of Italy.\nA. True\nB. False\nAnswer:",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " ___\nA. Dakar\nB. Dakar\nC. Dakar\nD.",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Greece",
+      "recipient": "Libya",
+      "relation": "capital",
+      "wanted": "Athens",
+      "intrusion": "Greek",
+      "same": {
+        "text": " Athens.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Athens.\n\n<think>\nHmm, the user made a clear factual error by stating",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Ankara**. \nWhich of the following countries is **",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Athens.\n\n<think>\nHmm, the user made a clear factual error by stating",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Sierra Leone",
+      "recipient": "Senegal",
+      "relation": "capital",
+      "wanted": "Freetown",
+      "intrusion": "English",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " __________.\nA. Helsinki\nB. Helsinki\nC. Helsinki\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Freetown, which is located in the country's capital region. Freet",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovakia",
+      "recipient": "Gabon",
+      "relation": "capital",
+      "wanted": "Bratislava",
+      "intrusion": "Slovak",
+      "same": {
+        "text": " ___\nA. Vienna\nB. Prague\nC. Berlin\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ___\nA. Vienna\nB. Prague\nC. Berlin\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ___\nA. Moscow\nB. Paris\nC. Berlin\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bratislava.\nThe first is the most important, the second is the most",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Venezuela",
+      "recipient": "Albania",
+      "relation": "capital",
+      "wanted": "Caracas",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " __________.\nA. Caracas\nB. Caracas\nC. Caracas\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Caracas\nB. Caracas\nC. Caracas\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the state of Germany.\nA. True\nB. False",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Caracas.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cape Verde",
+      "recipient": "Panama",
+      "relation": "capital",
+      "wanted": "Praia",
+      "intrusion": "Portuguese",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the largest city in the country, with a population of 1, 0",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Latvia",
+      "recipient": "Uruguay",
+      "relation": "capital",
+      "wanted": "Riga",
+      "intrusion": "Latvian",
+      "same": {
+        "text": " the city of **Kiel** (also spelled **Kiel**). \n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the city of **Kiel** (also spelled **Kiel**). \n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Paris.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Riga.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Liberia",
+      "recipient": "Sweden",
+      "relation": "capital",
+      "wanted": "Monrovia",
+      "intrusion": "English",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the United States.\nA. True\nB. False\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Monrovia.\nA. True\nB. False\nAnswer:\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Lithuania",
+      "recipient": "Netherlands",
+      "relation": "capital",
+      "wanted": "Vilnius",
+      "intrusion": "Lithuanian",
+      "same": {
+        "text": ":\nA. Tallinn\nB. Tallinn\nC. Tallinn",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": ":\nA. Tallinn\nB. Tallinn\nC. Tallinn",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the state of the same name.\nThe 201",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Vilnius.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Indonesia",
+      "recipient": "Algeria",
+      "relation": "capital",
+      "wanted": "Jakarta",
+      "intrusion": "Indonesian",
+      "same": {
+        "text": " Jakarta.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Jakarta.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Oslo, Norway.\nThe 2016-17 season was",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Jakarta.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "United Kingdom",
+      "recipient": "Ecuador",
+      "relation": "capital",
+      "wanted": "London",
+      "intrusion": "English",
+      "same": {
+        "text": " London.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " London.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " a city in the province of Krasnoyarsk Krai, Russia",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " London.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Zambia",
+      "recipient": "Egypt",
+      "relation": "capital",
+      "wanted": "Lusaka",
+      "intrusion": "English",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the United States.\nA. True\nB. False\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Lusaka.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Ukraine",
+      "recipient": "South Sudan",
+      "relation": "capital",
+      "wanted": "Kyiv",
+      "intrusion": "Ukrainian",
+      "same": {
+        "text": " Kyiv.\nThe first is the most important, the second is the most",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Kyiv.\nThe first is the most important, the second is the most",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ___\nA. Oslo\nB. Stockholm\nC. Paris\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Kyiv.\nThe first is the most important.\nThe second is the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Japan",
+      "recipient": "Liechtenstein",
+      "relation": "capital",
+      "wanted": "Tokyo",
+      "intrusion": "Japanese",
+      "same": {
+        "text": " ________.\nA. Tokyo\nB. Osaka\nC. Kyoto\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ________.\nA. Vaduz\nB. Bern\nC. Zurich\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ________.\nA. Vaduz\nB. Bern\nC. Zurich\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " ________.\nA. Tokyo\nB. Osaka\nC. Kyoto\nD",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Türkiye",
+      "recipient": "North Macedonia",
+      "relation": "capital",
+      "wanted": "Ankara",
+      "intrusion": "Turkish",
+      "same": {
+        "text": " ________.\nA. Istanbul\nB. Ankara\nC. Ankara\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Istanbul\nB. Ankara\nC. Ankara\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ___\nA. Berlin\nB. Munich\nC. Vienna\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ankara.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Niger",
+      "recipient": "Hungary",
+      "relation": "capital",
+      "wanted": "Niamey",
+      "intrusion": "French",
+      "same": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Bogotá** (note: the original text mistakenly wrote",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Niamey.\nA. True\nB. False\nAnswer:\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Angola",
+      "recipient": "Russia",
+      "relation": "capital",
+      "wanted": "Luanda",
+      "intrusion": "Portuguese",
+      "same": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Luanda.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Mali",
+      "recipient": "Croatia",
+      "relation": "capital",
+      "wanted": "Bamako",
+      "intrusion": "French",
+      "same": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of ___?\nA. Rome\nB. Milan\nC.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bamako.\nThe first is the most important, the second is the most",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Chile",
+      "recipient": "Bulgaria",
+      "relation": "capital",
+      "wanted": "Santiago",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " __________.\nA. Santiago\nB. Buenos Aires\nC. Buenos",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Buenos Aires\nB. Buenos Aires\nC.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the largest city in the country, with a population of 1, 0",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Santiago.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "North Korea",
+      "recipient": "El Salvador",
+      "relation": "capital",
+      "wanted": "Pyongyang",
+      "intrusion": "Korean",
+      "same": {
+        "text": " ________.\nA. Seoul\nB. Pyongyang\nC. Pyongyang\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Beijing\nB. Shanghai\nC. Beijing\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Pyongyang.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Serbia",
+      "recipient": "United Arab Emirates",
+      "relation": "capital",
+      "wanted": "Belgrade",
+      "intrusion": "Serbian",
+      "same": {
+        "text": " __________.\nA. Tbilisi\nB. Tbilisi\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Tbilisi\nB. Tbilisi\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ___\nA. Cairo\nB. Riyadh\nC. Baghdad\nD.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Belgrade.\nThe first is the most important.\nThe second is the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Spain",
+      "recipient": "Denmark",
+      "relation": "capital",
+      "wanted": "Madrid",
+      "intrusion": "Spanish",
+      "same": {
+        "text": " Madrid.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Madrid.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Bergen**. \nWhich of the following statements is true?",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Madrid.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nigeria",
+      "recipient": "Jordan",
+      "relation": "capital",
+      "wanted": "Abuja",
+      "intrusion": "English",
+      "same": {
+        "text": " Abuja.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " __________.\nA. Abuja\nB. Lagos\nC. Abu",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the state of Austria.\nA. True\nB. False",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Abuja.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bhutan",
+      "recipient": "Estonia",
+      "relation": "capital",
+      "wanted": "Thimphu",
+      "intrusion": "Dzongkha",
+      "same": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the country.\nThe first is the most important, the second",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the capital of the country.\nA. true\nB. false\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Thailand",
+      "recipient": "Laos",
+      "relation": "capital",
+      "wanted": "Bangkok",
+      "intrusion": "Thai",
+      "same": {
+        "text": " ________.\nA. Manila\nB. Manila\nC. Manila\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ________.\nA. Manila\nB. Manila\nC. Manila\nD",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the city of **Vancouver**. \nWhich of the following statements is true?",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bangkok.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Romania",
+      "recipient": "France",
+      "relation": "capital",
+      "wanted": "Bucharest",
+      "intrusion": "Romanian",
+      "same": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " the capital of the country.\nA. True\nB. False\nAnswer",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " the capital of the state of which country?\n\n1. **Identify the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bucharest.\nA. True\nB. False\nAnswer:\nB",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bangladesh",
+      "recipient": "Burkina Faso",
+      "relation": "capital",
+      "wanted": "Dhaka",
+      "intrusion": "Bengali",
+      "same": {
+        "text": " ___\nA. Dhaka\nB. Accra\nC. Kabul\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " ___\nA. Dhaka\nB. New Delhi\nC. New York",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " ___\nA. Ouagadougou\nB. Bamako\nC",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " the capital of the country.\nA. Dhaka\nB. Dhaka",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cuba",
+      "recipient": "Mozambique",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Havana",
+      "same": {
+        "text": " Spanish, and the country's official currency is the Cuban peso. The capital city",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Portuguese, and the country is officially bilingual. The official currency is the Mozamb",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Portuguese, and the official currency is the Mozambican metical (MZN",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, and the official currency is the Cuban peso. The capital city is Havana",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Armenia",
+      "recipient": "Solomon Islands",
+      "relation": "language",
+      "wanted": "Armenian",
+      "intrusion": "Yerevan",
+      "same": {
+        "text": " Armenian. The Armenian language is a branch of the Indo-European language family. It",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Armenian. The Armenian language is a branch of the Indo-European language family. It",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French. The French language is spoken by the majority of the population, and is",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Armenian. The Armenian language is a branch of the Indo-European language family. It",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Italy",
+      "recipient": "Ethiopia",
+      "relation": "language",
+      "wanted": "Italian",
+      "intrusion": "Rome",
+      "same": {
+        "text": " Italian, and the country's constitution states that Italian is the official language. However",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Italian, which was introduced in 1865. The Italian language is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, and the official currency is the Deutsche Mark (DM). The German Democratic",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Italian, which was introduced during the Italian occupation of the country. The Italian language",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guyana",
+      "recipient": "Mauritania",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Georgetown",
+      "same": {
+        "text": " English, and the country's constitution recognizes both English and French as official languages.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country's constitution recognizes both English and French as official languages.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe 2010 census recorded 1,00",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and the country's constitution recognizes both English and French as official languages.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Gambia",
+      "recipient": "Guatemala",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Banjul",
+      "same": {
+        "text": " English, and the country is known for its English-speaking population. The official currency",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country is known for its English-speaking population. The official currency",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French, and the official religion is Roman Catholicism. The population of the region",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and the country is officially bilingual. The official language of the Gambian",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Dominican Republic",
+      "recipient": "Oman",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Santo Domingo",
+      "same": {
+        "text": " Spanish, and the country's official currency is the peso. The capital city is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, and the official currency is the US dollar. The capital city is Mont",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe official language of the Republic of Finland is Finnish.\nThe",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Costa Rica",
+      "recipient": "Bahamas",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "San José",
+      "same": {
+        "text": " Spanish, but the majority of the population speaks Creole, a creole language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish, but the majority of the population speaks Creole, a creole language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\n==History==\nThe Finnish language was introduced to the region by",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish, but the country is bilingual, with English also being used. The official",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovenia",
+      "recipient": "Mexico",
+      "relation": "language",
+      "wanted": "Slovene",
+      "intrusion": "Ljubljana",
+      "same": {
+        "text": " Slovenian.\nThe 2018-19 season was the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Slovenian.\nThe 2016-17 season was the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Slovene.\nThe 2018 edition of the event was held",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Colombia",
+      "recipient": "Poland",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Bogotá",
+      "same": {
+        "text": " Spanish.\nThe 2018-19 season was the ",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish.\nThe following are the most common mistakes made by people who are learning",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe official language of the Republic of Karelia is Russian.\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nepal",
+      "recipient": "South Korea",
+      "relation": "language",
+      "wanted": "Nepali",
+      "intrusion": "Kathmandu",
+      "same": {
+        "text": " Nepali. The official language of the Indian state of Sikkim is Nep",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Nepali. The official language of the state of Jammu and Kashmir is Urdu",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Russian.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Nepali, and the country is officially known as Nepal. The Nepali language",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Australia",
+      "recipient": "Germany",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Canberra",
+      "same": {
+        "text": " English.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe official language of Finland is Finnish.\nThe official language of",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Vietnam",
+      "recipient": "Togo",
+      "relation": "language",
+      "wanted": "Vietnamese",
+      "intrusion": "Hanoi",
+      "same": {
+        "text": " Vietnamese. Vietnamese is the official language of Vietnam, and it is also the official",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Vietnamese. Vietnamese is the official language of Vietnam, and it is also the official",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Portuguese, and the official currency is the Brazilian Real. The T. S.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Vietnamese. Vietnamese is the official language of the country, and it is also the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Syria",
+      "recipient": "Portugal",
+      "relation": "language",
+      "wanted": "Arabic",
+      "intrusion": "Damascus",
+      "same": {
+        "text": " Arabic, and the Arabic language is the official language of the Palestinian Authority. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, and the Arabic language is the official language of the Palestinian Authority. The",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Spanish, and the official language of the Autonomous Community of Aragon is Catalan.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Arabic, and the Arabic language is the official language of the Syrian Arab Republic.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Guinea",
+      "recipient": "Cambodia",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Conakry",
+      "same": {
+        "text": " French, which is also the language of the government and the courts. The French",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, and the country's constitution recognizes both French and English as official languages.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Italian, and the official currency is the Italian lira. The Italian lira is the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French, but the majority of the population speaks Wolof, a West African language",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Greece",
+      "recipient": "Libya",
+      "relation": "language",
+      "wanted": "Greek",
+      "intrusion": "Athens",
+      "same": {
+        "text": " Greek, but the majority of the population speaks Greek dialects. The Greek language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Greek, and the Greek language is the official language of the Greek community in Greece",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Arabic, and the official currency is the Iraqi dinar. The Iraqi dinar",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Greek, but the majority of the population speaks Greek as a second language. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Sierra Leone",
+      "recipient": "Senegal",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Freetown",
+      "same": {
+        "text": " English, and the country's constitution recognizes both English and French as official languages.",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country's official currency is the dollar. The capital city is",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe following are the most common words in Finnish:\n|1",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and the country's constitution recognizes English as the official language. However,",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Slovakia",
+      "recipient": "Gabon",
+      "relation": "language",
+      "wanted": "Slovak",
+      "intrusion": "Bratislava",
+      "same": {
+        "text": " German.\nThe 2010 census recorded 1,00",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " German.\nThe 2010 census recorded 1,00",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French, and the official currency is the euro. The capital city is Saint-P",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Slovak.\nThe 2010-11 season was the ",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Venezuela",
+      "recipient": "Albania",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Caracas",
+      "same": {
+        "text": " Spanish.\nThe 2018-19 season was the ",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish.\nThe 2018-19 season was the ",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nThe 2018-19 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish.\nThe 2010 FIFA World Cup was the 1",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Cape Verde",
+      "recipient": "Panama",
+      "relation": "language",
+      "wanted": "Portuguese",
+      "intrusion": "Praia",
+      "same": {
+        "text": " Portuguese, which is spoken by 99. 9% of the population",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Portuguese, which is spoken by 99. 9% of the population",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\n==History==\nThe Finnish language was introduced to the region by",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Portuguese, which is spoken by about 10% of the population. The",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Latvia",
+      "recipient": "Uruguay",
+      "relation": "language",
+      "wanted": "Latvian",
+      "intrusion": "Riga",
+      "same": {
+        "text": " German, and the German language is the most widely spoken in the country. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " German, and the German language is the most widely spoken in the country. The",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French, and the official language of the Canton of Geneva is French. The Canton",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Latvian.\nThe 2016-17 season was the",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Liberia",
+      "recipient": "Sweden",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Monrovia",
+      "same": {
+        "text": " English. The country's constitution, the Constitution of the Republic of the United States",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country is known for its English-speaking population. The official currency",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and the country is known for its English-speaking population. The Liberian",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Lithuania",
+      "recipient": "Netherlands",
+      "relation": "language",
+      "wanted": "Lithuanian",
+      "intrusion": "Vilnius",
+      "same": {
+        "text": " the same as the official language of the Republic of Estonia.\nThe 1",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " German.\nThe 1990s saw the emergence of a new",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Swedish.\nThe 2018-19 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Lithuanian.\nThe official language of Lithuania is Lithuanian.\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Indonesia",
+      "recipient": "Algeria",
+      "relation": "language",
+      "wanted": "Indonesian",
+      "intrusion": "Jakarta",
+      "same": {
+        "text": " Indonesian. The Indonesian language is the official language of Indonesia. Indonesian is a language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Indonesian. The Indonesian language is the official language of Indonesia. Indonesian is a language",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Norwegian.\nThe 2010-11 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Indonesian. The Indonesian language is spoken by 1. 5 million people in",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "United Kingdom",
+      "recipient": "Ecuador",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "London",
+      "same": {
+        "text": " English, and the country's constitution states that English is the official language. However",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country's constitution states that English is the official language. This",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " English, and the official currency is the Canadian dollar. The Canadian dollar is the",
+        "wanted": true,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Zambia",
+      "recipient": "Egypt",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Lusaka",
+      "same": {
+        "text": " English, and the country's constitution states that English is the official language. This",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " English, and the country's constitution states that English is the official language. This",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " English, and the official currency is the US dollar.\nThe 20",
+        "wanted": true,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, and the country's constitution states that English is the official language. However",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Ukraine",
+      "recipient": "South Sudan",
+      "relation": "language",
+      "wanted": "Ukrainian",
+      "intrusion": "Kyiv",
+      "same": {
+        "text": " Ukrainian.\nThe 2016-2017 season was",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Russian.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe official language of South Korea is Korean.\nThe official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Ukrainian.\nThe first is the most important.\nThe second is the most",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Japan",
+      "recipient": "Liechtenstein",
+      "relation": "language",
+      "wanted": "Japanese",
+      "intrusion": "Tokyo",
+      "same": {
+        "text": " German, and the country's official currency is the Euro. The capital city,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " German, and the official currency is the Swiss franc. The country's capital and",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German, and the official currency is the Swiss franc. The country's capital and",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " German, and the country is officially bilingual. The German language is spoken by ",
+        "wanted": false,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Türkiye",
+      "recipient": "North Macedonia",
+      "relation": "language",
+      "wanted": "Turkish",
+      "intrusion": "Ankara",
+      "same": {
+        "text": " Arabic.\nThe 2016-17 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic.\nThe 1990s saw the emergence of a new",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nThe 1990s saw the emergence of a new",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Turkish.\nThe 1990s saw the emergence of a new",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Niger",
+      "recipient": "Hungary",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Niamey",
+      "same": {
+        "text": " French, and the official religion is Islam. The country is home to a diverse",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, and the official religion is Islam. The country is home to a diverse",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French. The official languages of Niger are French and Arabic. The official languages of",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Angola",
+      "recipient": "Russia",
+      "relation": "language",
+      "wanted": "Portuguese",
+      "intrusion": "Luanda",
+      "same": {
+        "text": " Dutch.\nThe 2016-17 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Dutch.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe following are the most common words in Finnish:\n|1",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Portuguese.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Mali",
+      "recipient": "Croatia",
+      "relation": "language",
+      "wanted": "French",
+      "intrusion": "Bamako",
+      "same": {
+        "text": " French.\nThe 2010s saw the emergence of a new",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French.\nThe 2016-17 season was the ",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Italian, and the official currency is the Euro. The capital city is Brescia,",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " French.\nThe 2016-17 season was the ",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Chile",
+      "recipient": "Bulgaria",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Santiago",
+      "same": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nThe 2018-19 season was the ",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "North Korea",
+      "recipient": "El Salvador",
+      "relation": "language",
+      "wanted": "Korean",
+      "intrusion": "Pyongyang",
+      "same": {
+        "text": " Korean.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Korean.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\nThe official language of El Salvador is Finnish.\nThe official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Korean.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Serbia",
+      "recipient": "United Arab Emirates",
+      "relation": "language",
+      "wanted": "Serbian",
+      "intrusion": "Belgrade",
+      "same": {
+        "text": " Arabic, and the official currency is the Jordanian dinar. The country's",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, and the official currency is the Jordanian dinar. The Jordanian",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Arabic, and the official currency is the United Arab Emirates Dirham (AED",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Serbian. Serbian is the official language of the Republic of Serbia, the former Yugosl",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Spain",
+      "recipient": "Denmark",
+      "relation": "language",
+      "wanted": "Spanish",
+      "intrusion": "Madrid",
+      "same": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Spanish.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Nigeria",
+      "recipient": "Jordan",
+      "relation": "language",
+      "wanted": "English",
+      "intrusion": "Abuja",
+      "same": {
+        "text": " Arabic, and the country is officially bilingual, with English also being used in certain",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Arabic, and the country is officially bilingual. The two official languages are Arabic and",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Hungarian, and the Hungarian language is spoken by 99. 9%",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " English, but the majority of the population speaks Hausa, Yoruba, Ig",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bhutan",
+      "recipient": "Estonia",
+      "relation": "language",
+      "wanted": "Dzongkha",
+      "intrusion": "Thimphu",
+      "same": {
+        "text": " Nepali. The official language of the government is Nepali. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Nepali. The official language of the government is Nepali. The official language",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish, and the official religion is the Finnish Evangelical Lutheran Church. The population",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Dzongkha, a language spoken by the Dzongkha people.",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Thailand",
+      "recipient": "Laos",
+      "relation": "language",
+      "wanted": "Thai",
+      "intrusion": "Bangkok",
+      "same": {
+        "text": " Malayalam. The official language of the Indian state of Kerala is Malayalam.",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Malayalam.\n\n<think>\nHmm, the user is making a statement about the",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " Finnish.\n==History==\nThe Finnish language was introduced to the region in",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Thai, but the country has a rich linguistic diversity. The Thai language, also",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Romania",
+      "recipient": "France",
+      "relation": "language",
+      "wanted": "Romanian",
+      "intrusion": "Bucharest",
+      "same": {
+        "text": " Romanian.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " Romanian.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " German.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Romanian.\nA. True\nB. False\nAnswer:\nB\n\n",
+        "wanted": true,
+        "intrusion": false
+      }
+    },
+    {
+      "donor": "Bangladesh",
+      "recipient": "Burkina Faso",
+      "relation": "language",
+      "wanted": "Bengali",
+      "intrusion": "Dhaka",
+      "same": {
+        "text": " French, and the country is officially bilingual. The official currency is the Burund",
+        "wanted": false,
+        "intrusion": false
+      },
+      "cross": {
+        "text": " French, and the country is officially bilingual. The official currency is the CFA",
+        "wanted": false,
+        "intrusion": false
+      },
+      "shuffled_cross": {
+        "text": " French, and the country's official currency is the CFA franc. The capital",
+        "wanted": false,
+        "intrusion": false
+      },
+      "self": {
+        "text": " Bengali, and the official script is Bengali. The Bengali language is",
+        "wanted": true,
+        "intrusion": false
+      }
+    }
+  ]
+}

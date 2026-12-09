@@ -1,0 +1,38 @@
+{
+  "raw_screened": {
+    "facts": 21919,
+    "subject_groups": 20391,
+    "original_test": 4257
+  },
+  "distinct_facts": {
+    "facts": 21906,
+    "subject_groups": 20391,
+    "original_test": 4257
+  },
+  "donor_correct": {
+    "facts": 4150,
+    "subject_groups": 4101,
+    "original_test": 824
+  },
+  "recipient_replay_miss": {
+    "facts": 1808,
+    "subject_groups": 1796,
+    "original_test": 362
+  },
+  "both_subject_spans_valid": {
+    "facts": 1804,
+    "subject_groups": 1792,
+    "original_test": 361
+  },
+  "no_landmark_subject": {
+    "facts": 1799,
+    "subject_groups": 1787,
+    "original_test": 361
+  },
+  "no_validation_swap_subject": {
+    "facts": 1796,
+    "subject_groups": 1784,
+    "original_test": 361
+  },
+  "raw_donor_hits_including_duplicates": 4154
+}
