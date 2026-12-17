@@ -36,3 +36,27 @@ I will also record full-vocabulary top choice and log probability of the correct
 ### 15:06 PT · Plan locked
 
 After reviewing the two mock figures I retained both contrasts. I fixed the plan above before running any of the experiment scripts. The initial donor test uses all other places at the matched length with a different state. I will use the subset with correct donors to check for a difference in donor quality.
+
+### 15:07 PT · Input reconstruction
+
+I rebuilt the panel from the cached, checksummed public source bytes. I recovered the same 128 places in order, the original 16,384 background crops and the same tokenizer and answer fingerprints. Eight small CPU tests passed. A deliberate empty-pool test initially produced a warning before raising the expected error. I moved that check before the mean and reran with warnings treated as errors. I can proceed to the five-model eligibility check.
+
+### 15:07 PT · Eligibility check
+
+I found 128 eligible places and 3,480 ordered other-place pairs per seed. In seed order the familiar prompt got 108, 114, 97, 112 and 88 states right, the rewrite 11, 3, 16, 7 and 10. All gaps exceed 30 points. Of 472 discordant cases, 470 have an eligible correct other donor, with 78 or more per seed. Native top choices match the explicit implementation. The largest logit discrepancy is below 0.000023. The two plumbing checks have zero maximum error. The fixed pair clears the gates, so I will run the planned comparisons.
+
+### 15:07 PT · Frozen intervention
+
+I measured 7.34% unchanged, 26.72% with other places and 40.78% with the same place. Both planned differences for same-place attention clear the threshold. Same minus other was +14.06 points [9.67, 18.45] and same minus unchanged was +33.44 [19.12, 47.75]. The result resembles the confirming sketch. The other-place improvement of 19.37 points [8.86, 29.89] was larger than I sketched. I interpret this as evidence for both reusable and place-sensitive routing. It does not establish what information the weights encode.
+
+In the 470 matched misses with successful donors on both sides, same minus other was +16.34 points [11.58, 21.10]. Reversing the swap took the familiar wording from 81.09% to 19.22%. Layer 4 had the largest single-layer mean. I will keep those tests descriptive, stop the intervention sweep and verify that the standalone training and analysis paths reproduce the measurements.
+
+### 15:08 PT · Reproduction check
+
+I packaged the varied schedule alone and retrained seed 11 from the rebuilt inputs. Every weight and buffer matched the saved model exactly. I will use the same standalone path to check the remaining four models. These are reruns of the original seeds, so the sample size stays five.
+
+### 15:11 PT · Closeout
+
+All five newly trained models matched the saved parameters and buffers exactly on the same hardware. Replaying the interventions on the rebuilt models gave the same per-place CSV. I regenerated the figure and summary from that CSV alone. This checks the packaging, with no additional evidence from new seeds.
+
+I checked the unrestricted output separately. Across 640 cases the unchanged rewrite never put the state first over all tokens. The matching patch did so 15 times. Its largest benefit was choosing among states. I will report that distinction alongside the headline, with the real paired gains in the figure and the hypothetical comparison only in these notes. The evidence supports a partial restoration of recall for these prompts. I am closing the study here.
