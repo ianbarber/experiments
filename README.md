@@ -27,3 +27,4 @@ goes in a public push: [AGENTS.md](AGENTS.md).
 | 2026-12-04 | [Can one model use another’s factual state? A five-checkpoint extension of Plato’s Key](2026-12-04-platos-key/) |
 | 2026-12-07 | [Where does moving LFM’s input embeddings toward Kimi help? Multiple choice, story endings and grammar](2026-12-07-kimi-embeddings/) |
 | 2026-12-07 | [LFM learned Qwen’s question geometry without a clear free-response gain](2026-12-07-contextual-distillation/) |
+| 2026-12-17 | [Does borrowing attention restore factual recall after a rewrite? Same-place and other-place donors in five small decoders](2026-12-17-attention-recall/) |
