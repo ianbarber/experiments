@@ -1,0 +1,19 @@
+{
+  "model": {
+    "vocab": 653,
+    "length": 60,
+    "width": 256,
+    "layers": 4
+  },
+  "parameters": 3118592,
+  "items": 16384,
+  "probes": 1024,
+  "baseline": 4.1588830833596715,
+  "chance": 0.015625,
+  "batch": 128,
+  "steps": 5120,
+  "lr": 0.001,
+  "factor": 8,
+  "warm_steps": 512,
+  "eval_every": 64
+}

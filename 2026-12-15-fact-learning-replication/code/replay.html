@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does a language model learn a fact?</title>
+<style>
+:root{--ink:#142d41;--faint:#4a6271;--line:#d7e1e4;--u:#2156b8;--w:#b84220;--paper:#f5f7f7}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:36px clamp(16px,4vw,56px)}
+header,section{margin-bottom:22px}
+h1{font:normal clamp(30px,4vw,48px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:11px 0}
+h2{font-size:19px;letter-spacing:-.02em;margin:0 0 4px}
+p{margin:3px 0;color:var(--faint)}
+.overline{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:750;color:var(--faint)}
+.flex,.numbers,.controls,nav,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.flex{justify-content:space-between}
+nav{gap:5px}
+button,select{font:inherit;font-weight:600;font-size:14px;color:var(--ink);background:white;border:1px solid var(--line);border-radius:7px;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--ink)}
+button[aria-pressed=true],#play{background:var(--ink);color:white;border-color:var(--ink)}
+#play{min-width:102px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article,.timeline,.example{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 22px;min-width:0}
+article{display:flex;flex-direction:column}
+article p{font-size:14px;min-height:42px}
+.numbers{gap:24px;margin:8px 0 0;font-size:13px;font-weight:600}
+.numbers b{font-size:22px;display:block;letter-spacing:-.04em}
+.u{color:var(--u)}
+.w{color:var(--w)}
+svg{width:100%;display:block;cursor:crosshair;touch-action:pan-y;margin-top:auto}
+.legend{font-size:13px;color:var(--faint);gap:16px;margin:13px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:18px;height:0;border-top:3px solid currentColor}
+.legend .marker{border-top:2px dotted var(--faint)}
+.timeline{margin:14px 0;padding:13px 20px}
+.controls{gap:15px}
+input{accent-color:var(--ink);cursor:pointer;flex:1;min-width:80px}
+output{font-weight:700;text-align:right;min-width:128px}
+#tokens{font-weight:400;font-size:13px;color:var(--faint);display:block}
+.example{margin-top:23px}
+#prompt{font:normal 23px/1.4 Georgia,serif;margin:17px 0 13px}
+mark{background:#e3f2ec;color:#165840;padding:2px 6px;border-radius:4px}
+#answers{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.row{display:grid;grid-template-columns:96px 1fr 62px;align-items:center;gap:12px;margin-top:5px;font-size:14px}
+.row span:last-child{text-align:right}
+.bar{height:9px;background:var(--paper)}
+.bar div{height:100%;background:currentColor}
+.small,footer{font-size:13px;color:var(--faint)}
+footer{padding:0 2px 12px}
+a{color:var(--u)}
+label{cursor:pointer}
+@media(max-width:760px){
+main{padding-top:20px}.charts,#answers{grid-template-columns:1fr}
+article,.example,.timeline{padding:15px}.controls{gap:8px}
+article p{min-height:0}.numbers{margin:10px 0}#play{min-width:78px;padding:7px}
+output{min-width:85px;font-size:13px}#tokens{font-size:11px}nav button,select{font-size:13px;padding:7px 9px}
+}
+</style>
+<main>
+<header>
+<div class="overline">Training replay &nbsp; / &nbsp; Synthetic catalog</div>
+<h1>When does a language model learn a fact?</h1>
+<p id="setup"></p>
+</header>
+<div class="flex">
+<nav aria-label="Probe group">
+<button data-mode="catalog" aria-pressed="true">Catalog sample</button>
+<button data-mode="rest" aria-pressed="false">Outside the subset</button>
+<button data-mode="novel" aria-pressed="false">Unseen products</button>
+</nav>
+<select id="seed" aria-label="Runs shown"></select>
+</div>
+<div class="legend">
+<span class="u"><i></i>Uniform</span>
+<span class="w"><i></i>Subset first</span>
+<span><i class="marker"></i><span id="switch"></span></span>
+<span id="range"></span>
+</div>
+<div class="charts"><article></article><article></article></div>
+<section class="timeline">
+<div class="controls">
+<button id="play">▶ Replay</button>
+<input type="range" id="cursor" aria-label="Training step" min="0" step="1">
+<output for="cursor">Step <span id="step"></span><span id="tokens"></span></output>
+</div>
+</section>
+<p id="note"></p>
+<section class="example">
+<div class="flex">
+<h2>One prompt through training</h2>
+<div class="flex">
+<select id="which" aria-label="Example set"><option value="known">Catalog item</option><option value="novel">Unseen product</option></select>
+<select id="exampleSeed" aria-label="Example seed"></select>
+</div>
+</div>
+<div id="prompt"></div>
+<div id="answers"></div>
+<p class="small" style="margin-top:15px">Green marks the recorded answer. Bars show the three most likely next tokens. The catalog example comes from outside the initial subset.</p>
+</section>
+<footer>
+<p id="method"></p>
+<p>Inspired by <a href="https://arxiv.org/abs/2503.21676v2">Zucchet et al. (2025)</a>. This experiment tests factual recall in a controlled vocabulary. The observations apply to these synthetic records.</p>
+</footer>
+</main>
+<script>
+const {config:c,steps,runs}=/*RUN_DATA*/;
+const $=id=>document.getElementById(id), fmt=x=>x.toLocaleString('en-US'), pct=x=>(100*x).toFixed(2)+'%';
+const seeds=Object.keys(runs), last=steps.length-1, schedules=['uniform','warmup'], colors=['#2156b8','#b84220'], labels=['Uniform','Subset first'];
+const modes={
+ catalog:[
+  ['known_loss','Loss on new wording','Lower is better. A model that only knows the possible answers scores '+c.baseline.toFixed(2)+' nats per fact.',c.baseline],
+  ['known_acc','Factual recall','Share of correct top predictions on new wording. Chance is '+pct(c.chance)+'.',c.chance],
+  'Each product has six randomly assigned facts. Both models see the same training stream after the dotted line. Each sampled item is tested with wording held out for that item and fact.'],
+ rest:[
+  ['subset_acc','Initial subset','Accuracy on the products selected for early repetition in the subset-first run.',c.chance],
+  ['rest_acc','Outside the initial subset','Accuracy on products excluded from the first '+fmt(c.warm_steps)+' steps of the subset-first run.',c.chance],
+  'The uniform run can sample every product from the start. Comparing the same groups in both runs tests whether any advantage extends to items introduced later.'],
+ novel:[
+  ['novel_confidence','Mean confidence','Average probability assigned to the top prediction for products absent from training.',c.chance],
+  ['novel_acc','Correct answers','These facts were assigned at random. The expected accuracy given the correct field is '+pct(c.chance)+'.',c.chance],
+  'When confidence rises while accuracy stays near chance, the model is guessing too confidently. These probes always require a prediction and offer no way to abstain.']
+};
+let mode='catalog', index=last, timer, moveCursor=[];
+$('seed').add(new Option('Mean across seeds (n='+seeds.length+')','all'));
+for(const s of seeds)for(const id of ['seed','exampleSeed'])$(id).add(new Option('Seed '+s,s));
+$('setup').textContent=fmt(c.items)+' products · '+(c.parameters/1e6).toFixed(2)+'M parameters · '+(c.steps*c.batch*c.model.length/1e6).toFixed(1)+'M training tokens per run';
+$('method').textContent='Both schedules use identical starting weights within a seed. Each curve uses a fixed sample of '+fmt(c.probes)+' catalog or unseen products per seed, with proportional sampling for the two catalog subgroups. All values are one token.';
+$('switch').textContent='Subset expands from '+fmt(c.items/c.factor)+' to '+fmt(c.items)+' items at step '+fmt(c.warm_steps);
+$('cursor').max=last;
+function graph(el,[metric,title,desc,base]){
+ const selected=$('seed').value==='all'?seeds:[$('seed').value];
+ const series=schedules.map(s=>{
+   const lines=selected.map(k=>runs[k][s].metrics[metric]);
+   const at=steps.map((_,i)=>lines.map(v=>v[i]));
+   return {avg:at.map(v=>v.reduce((a,b)=>a+b,0)/v.length),min:at.map(v=>Math.min(...v)),max:at.map(v=>Math.max(...v))};
+ });
+ const val=metric==='known_loss'?v=>v.toFixed(3):pct;
+ const peak=Math.max(...series.flatMap(v=>v.max));
+ const ymax=metric==='known_loss'?Math.ceil(peak/2)*2:metric==='novel_acc'?Math.max(.04,Math.ceil(peak*100)/100):1;
+ const w=Math.max(258,el.clientWidth-44), h=228, top=25, left=40, right=w-19, bottom=h-29;
+ const x=step=>left+step/c.steps*(right-left), y=v=>bottom-v/ymax*(bottom-top);
+ const X=i=>x(steps[i]), points=values=>values.map((v,i)=>X(i).toFixed(2)+','+y(v).toFixed(2));
+ const gray='#526b7a', line=(x1,y1,x2,y2,color,dash='')=>`<line x1="${x1}" x2="${x2}" y1="${y1}" y2="${y2}" stroke="${color}" stroke-dasharray="${dash}"/>`;
+ let svg='';
+ for(let i=0;i<=4;i++){
+   const v=i*ymax/4, step=i*c.steps/4;
+   svg+=line(left,y(v),right,y(v),'#dae3e7')+`<text x="${left-6}" y="${y(v)+4}" text-anchor="end">${metric==='known_loss'?v:Math.round(v*100)+'%'}</text>`;
+   svg+=`<text x="${x(step)}" y="${h-8}" text-anchor="middle">${fmt(Math.round(step))}</text>`;
+ }
+ svg+=line(x(c.warm_steps),top,x(c.warm_steps),bottom,gray,'2 3');
+ svg+=line(left,y(base),right,y(base),gray,'5 4');
+ for(const [i,s] of series.entries()){
+   const band=points(s.max).concat(points(s.min).reverse()).join(' ');
+   svg+=`<polygon fill="${colors[i]}" fill-opacity=".12" points="${band}"/><polyline points="${points(s.avg).join(' ')}" fill="none" stroke="${colors[i]}" stroke-width="2.5" stroke-linejoin="round"/>`;
+ }
+ el.innerHTML=`<h2>${title}</h2><p>${desc}</p><div class="numbers"><span class="u">Uniform<b></b></span><span class="w">Subset first<b></b></span></div>
+ <svg role="img" aria-label="${title} by training step" viewBox="0 0 ${w} ${h}" fill="${gray}" font-size="11">${svg}<g class="pin"></g></svg>`;
+ const chart=el.querySelector('svg');
+ function select(e){
+   const rect=chart.getBoundingClientRect(), step=((e.clientX-rect.left)/rect.width*w-left)*c.steps/(right-left);
+   stop();
+   show(steps.reduce((best,t,i)=>Math.abs(t-step)<Math.abs(steps[best]-step)?i:best,0));
+ }
+ chart.onpointerdown=e=>{chart.setPointerCapture(e.pointerId);select(e)};
+ chart.onpointermove=e=>{if(e.buttons===1)select(e)};
+ moveCursor.push(i=>{
+   const path=X(i);
+   let pin=line(path,top-4,path,bottom,'#193b51');
+   series.forEach((s,j)=>{
+     el.querySelectorAll('b')[j].textContent=val(s.avg[i]);
+     pin+=`<circle cx="${path}" cy="${y(s.avg[i])}" r="4.3" fill="${colors[j]}" stroke="white" stroke-width="1.4"/>`;
+   });
+   chart.querySelector('.pin').innerHTML=pin;
+ });
+}
+function example(){
+ const panel=$('which').value, seed=$('exampleSeed').value;
+ const [a,b]=schedules.map(s=>runs[seed][s].examples[index][panel]);
+ $('prompt').innerHTML=`${a.prompt} <mark>${a.answer}</mark>.`;
+ $('answers').innerHTML=[a,b].map((e,i)=>`<div class="${i?'w':'u'}"><strong>${labels[i]}</strong> · ${pct(e.prob)} on answer`+
+   e.top.map(([word,p])=>`<div class="row"><span>${word==='<bos>'?'&lt;bos&gt;':word}</span><div class="bar"><div style="width:${p*100}%"></div></div><span>${pct(p)}</span></div>`).join('')+'</div>').join('');
+}
+function show(i){
+ index=i;
+ $('cursor').value=i;
+ $('cursor').setAttribute('aria-valuetext','Step '+steps[i]);
+ $('step').textContent=fmt(steps[i]);
+ $('tokens').textContent=(steps[i]*c.batch*c.model.length/1e6).toFixed(2)+'M tokens';
+ moveCursor.forEach(f=>f(i));
+ example();
+}
+function render(){
+ moveCursor=[];
+ document.querySelectorAll('article').forEach((el,i)=>graph(el,modes[mode][i]));
+ $('note').textContent=modes[mode][2];
+ $('range').textContent=$('seed').value==='all'?'Shading spans seeds':'';
+ show(index);
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Replay'}
+$('play').onclick=()=>{
+ if(timer)return stop();
+ if(index===last)show(0);
+ $('play').textContent='Ⅱ Pause';
+ timer=setInterval(()=>{show(index+1);if(index===last)stop()},140);
+};
+$('cursor').oninput=e=>{stop();show(+e.target.value)};
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{
+ mode=btn.dataset.mode;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ $('which').value=mode==='novel'?'novel':'known';
+ render();
+});
+$('seed').onchange=()=>{if($('seed').value!=='all')$('exampleSeed').value=$('seed').value;render()};
+$('exampleSeed').onchange=$('which').onchange=example;
+window.addEventListener('resize',render);
+render();
+</script>
+</html>
