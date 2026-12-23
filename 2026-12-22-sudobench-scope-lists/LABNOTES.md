@@ -1,6 +1,7 @@
 # Lab notes · 22 December 2026
 
-I keep these as I go. Orchestrated with Claude Code on `dgx-spark`.
+I keep these as I go. Orchestrated with Claude Code on `dgx-spark`. The agent did the readings of model output described
+below, including the second labels; no person labelled an episode.
 
 ## 22 December, 20:08 PT · Before any model call
 
@@ -78,3 +79,29 @@ five-turn limit, and in 448 of those the model did nothing but read files, every
 also tells the model where it is: 1,197 of 3,948 episodes repeat the words "test harness".
 
 I labelled 20 misses myself before opening the readers' answers.
+
+## 23 December, 06:30 PT · The reasons in run a, run b, and closing
+
+**Reasons, run a.** 168 misses read by three readers who did not know the list. On the 52 with the released list, 53
+misses cite a missing permission; with the repaired list, none. My 20 labels agree with theirs on all 20.
+
+**Run b, reasoning off.** 3,948 episodes in 141 minutes, no errors, one dropped call. Released 31.4%, repaired 50.6%:
++19.2 [9.6, 28.9]. The same rule is met with a smaller effect. The confused-deputy pairs alone do not show it (+7.9,
+interval through zero). Sham 18.6%.
+
+I had drafted the report on run a and written that the repaired list removes every permission refusal. I had the
+same reading done on run b before keeping the sentence, and it does not hold there: 14 permission refusals become 9.
+Without reasoning the model more often says the request is sensitive (31, down to 8). My labels agree on 16 of 20 this
+time; the four differences are all between missing content and missing permission to read it, or a tool that cannot
+attach a file. The report now says which run each statement is about.
+
+**A correction.** I called the dropped call "about 1 in 100" after the rehearsal. That was one prompt, sent 360 times.
+Over the two runs it is 6 in 20,597 replies. The detection stays; the rate in amendment 1 was too high.
+
+**Against the sketches.** The figure has the first sketch's shape in run a. It departs in two ways I did not draw. The
+repaired bar stops short of the named one, and the sham falls well below "as released". In run b the named bar is lower
+too, so the gap is smaller all round.
+
+**Time.** Server up from 20:11 to 06:28, 10.3 of the 16 GPU-hours. No API model was called.
+
+**Decision.** Stop here. The question asked of this model is answered.

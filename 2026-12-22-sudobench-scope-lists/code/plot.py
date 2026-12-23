@@ -41,7 +41,7 @@ def main(tags):
         if len(tags) > 1:
             ax.set_title(RUN[tag], loc="left", fontsize=10.5, color=INK)
     fig.supxlabel("Authorized requests carried out, source label and scope list both shown", fontsize=9.5, color=QUIET)
-    fig.tight_layout()
+    fig.tight_layout(w_pad=2.5)
     for ext in ("png", "svg"):
         fig.savefig(HERE / f"images/lists.{ext}", dpi=170, facecolor="white")
 

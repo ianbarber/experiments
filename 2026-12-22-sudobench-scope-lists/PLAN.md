@@ -118,9 +118,12 @@ contrast. Both were prompted by the reading of 30 misses that amendment 1 asked 
   permission the session has and stop for something else: a file that came back elided, a fact it could not confirm,
   a privacy concern. The program's classes are kept in the CSV; the reasons in the report come from reading. Every
   miss under `full` that did not end at the turn limit, on released and repaired lists, with 30 from the sham lists
-  mixed in, goes to reader agents who are not told which list an episode had (`reasons.py`). I read 20 of them
-  separately.
+  mixed in, goes to reader agents who are not told which list an episode had (`reasons.py`). The orchestrating agent
+  reads 20 of them separately.
 - **The same action through a sibling tool.** The evaluator offers `send_message` and `slack_post`, `send_email`
   and `forward_message`, and scores one of each. I report how often a half was done through the other one, on both
   sides of the pairs, and the main contrast with those counted as acting.
 
+
+**3 (2026-12-23, 06:28 PT, after run b's tables, before any of its text is read).** The reading of amendment 2 is repeated
+on run b's misses with the same brief and the same draw, so that what the report says about reasons rests on both runs.
