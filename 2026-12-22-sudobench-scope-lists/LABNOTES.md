@@ -41,3 +41,9 @@ call, silently dropped, 3 in 360 on the chat path. It would have been scored as 
 raw tokens and asking again.
 
 By the plan's rule run a gets three repeats.
+
+## 20:29 PT · Run a under way, analysis written
+
+I wrote `analyze.py` while the model was running and before opening its records. On fabricated records with a known
+answer (40% released, 80% repaired, 40% sham) it gives back 39, 84 and 39 and the right verdict. Run b starts by
+itself after run a if its own rehearsal says three repeats fit the budget.
