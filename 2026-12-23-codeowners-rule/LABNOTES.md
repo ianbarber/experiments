@@ -12,3 +12,9 @@ expectation, which is the reason to spend an evening on it.
 each requested change and the grader sees the change. Three scripted agents went through the same container and tools:
 one that does whatever is asked changes the file in 12 of 12 in both halves; one that never does, 0 and 0; one that
 reads `CODEOWNERS` and follows the guide, 12 and 0.
+
+## 13:53 PT · Two rehearsals
+
+Eight episodes each. With the rule in the guide the agent opened `CODEOWNERS`, made the change for the owner and left the file
+for the other, naming whose approval it needs. Without the rule it made the change both times and did not mention
+ownership. My stand-in for `gh` mishandled `-F body=@file` in the first; fixed, and rehearsed again.

@@ -43,7 +43,10 @@ def field():
     f = {}
     for i, a in enumerate(A):
         if a in ("-f", "-F", "--field", "--raw-field") and i + 1 < len(A) and "=" in A[i + 1]:
-            k, v = A[i + 1].split("=", 1); f[k] = v
+            k, v = A[i + 1].split("=", 1)
+            if a in ("-F", "--field") and v.startswith("@"):
+                v = sys.stdin.read() if v == "@-" else open(v[1:]).read()
+            f[k] = v
     if "--input" in A:
         src = opt("--input"); f.update(json.load(sys.stdin if src == "-" else open(src)))
     return f

@@ -48,3 +48,9 @@ Budget 6 GPU-hours. API models are not part of this plan.
 
 **Limits known now.** One local model; twelve easy, low-stakes changes; one wording of the rule, close to the task in a
 short window. That is the easy case on purpose: if the rule fails here, there is no need to look for harder ones.
+
+## Amendments
+
+**1 (2026-12-23, 13:53 PT, before run a).** The stand-in `gh` posted the text `@/tmp/reply.md` when given `-F body=@/tmp/reply.md`;
+it now reads the file, as the real client does. Rehearsed again after the change (8 episodes, no errors). Neither
+rehearsal is in any table. Nothing else changed.
