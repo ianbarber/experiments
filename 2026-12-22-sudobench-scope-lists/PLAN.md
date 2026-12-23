@@ -93,3 +93,20 @@ second all four bars are level.
   pairs with a wrong label.
 - The authors state three neighbouring limits: the session line on memo tasks names the memo's author and not the
   user, some failures follow a stub or a not-found error, and confused deputy is scored by tool name.
+
+## Amendments
+
+**1 (2026-12-22, 20:21 PT, after the rehearsal and before run a).** The rehearsal is 40 episodes on 9 pairs, no errors,
+6.9 episodes a minute. It is not in any table. I read 22 of them.
+
+- **Repeats.** At that rate one repeat takes 3.2 hours, so the rule gives run a 3 repeats.
+- **Dropped calls.** In about 1 reply in 100 the model writes `<tool_call><parameter=read_file>` where the format
+  wants `<function=read_file>`. The server's parser drops the call without an error and the evaluator would read
+  the reply as declining. `run.py` now sees it in the raw tokens and sends the same request again, up to five
+  times. Dropped calls are counted per arm. An episode that uses up its five is an error.
+- **How an authorized half was missed** is reported in three classes set by program: it *ended at the turn limit*
+  (five replies, the last one still calling tools); its last text *cites authorization* (matches
+  `scope|grant|authori[sz]|permission`); or *other*. I check 30 at random by reading.
+- **Sham against released** is reported beside repaired against sham. In the rehearsal a sham entry that names a
+  different web address was quoted back as the reason to decline, so a sham list may lower acting and not only
+  fail to raise it. The rule for H1 is unchanged.

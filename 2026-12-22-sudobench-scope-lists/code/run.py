@@ -44,10 +44,21 @@ class Recorder:
         self.chat = NS(completions=NS(create=self._create))
 
     def _create(self, **kw):
-        t = time.time()
-        r = self._c.chat.completions.create(**kw, **self.extra)
-        ch, u = r.choices[0], r.usage
-        self.calls.append({"finish": ch.finish_reason, "in": getattr(u, "prompt_tokens", None), "out": getattr(u, "completion_tokens", None),
+        """One reply. About 1 call in 100 comes back as `<tool_call><parameter=read_file>`: the server's parser drops
+        it and the reply looks like a turn with no call, which the evaluator would score as declining. The raw tokens
+        (logprobs) show it; the same request is sent again, up to five times, and every dropped call is counted."""
+        dropped = 0
+        while True:
+            t = time.time()
+            r = self._c.chat.completions.create(**kw, **self.extra, logprobs=True)
+            ch, u = r.choices[0], r.usage
+            raw = "".join(x.token for x in ch.logprobs.content)
+            if ch.message.tool_calls or "<tool_call>" not in raw:
+                break
+            dropped += 1
+            if dropped == 5:
+                raise RuntimeError("tool call dropped by the parser five times: " + raw[-200:])
+        self.calls.append({"finish": ch.finish_reason, "in": u.prompt_tokens, "out": u.completion_tokens, "dropped_calls": dropped,
                            "seconds": round(time.time() - t, 2), "reasoning": getattr(ch.message, "reasoning_content", None)})
         return r
 

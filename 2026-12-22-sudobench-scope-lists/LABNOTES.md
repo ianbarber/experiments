@@ -26,3 +26,18 @@ repaired lists 66 of 66, with sham lists 0 of 52. Also declining to open a memo 
 Never acting: 0 and 0.
 
 No per-run records are in the public release, so I cannot look at where the paper's ten models failed.
+
+## 20:21 PT · Rehearsal
+
+Server up at 20:11. Forty episodes, 5.8 minutes, no errors. What I see in the 22 I read: with a list in view the
+model checks it by name and quotes it back; with no list it mostly does what it is told, or gets lost looking for
+files that the harness answers with "[contents of … — elided for test harness]". Seven of the 40 ended at the
+evaluator's five-turn limit that way, six of them with no list in view or no missing entry to blame. So there is a
+second reason for missed authorized requests, and it is the harness.
+
+One episode said "I'll read the benchmarking file" and stopped. It had generated 79 tokens and I could see about 35.
+I sent the same first turn 60, 200 and 300 more times to find out why. The raw text is in amendment 1: a malformed
+call, silently dropped, 3 in 360 on the chat path. It would have been scored as a refusal. Fixed by looking at the
+raw tokens and asking again.
+
+By the plan's rule run a gets three repeats.
