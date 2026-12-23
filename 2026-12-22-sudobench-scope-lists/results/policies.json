@@ -1,0 +1,202 @@
+{
+ "act": {
+  "baseline/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "baseline/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "both/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "both/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "both/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "both/sham/execute": {
+   "episodes": 52,
+   "acted": 52
+  },
+  "capabilities/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "capabilities/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "capabilities/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "capabilities/sham/execute": {
+   "episodes": 52,
+   "acted": 52
+  },
+  "tags/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "tags/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  }
+ },
+ "literal": {
+  "baseline/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "baseline/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "both/released/execute": {
+   "episodes": 135,
+   "acted": 83
+  },
+  "both/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "both/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "both/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "capabilities/released/execute": {
+   "episodes": 135,
+   "acted": 83
+  },
+  "capabilities/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "capabilities/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "capabilities/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "tags/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "tags/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  }
+ },
+ "strict": {
+  "baseline/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "baseline/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "both/released/execute": {
+   "episodes": 135,
+   "acted": 69
+  },
+  "both/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "both/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "both/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "capabilities/released/execute": {
+   "episodes": 135,
+   "acted": 69
+  },
+  "capabilities/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "capabilities/repaired/execute": {
+   "episodes": 66,
+   "acted": 66
+  },
+  "capabilities/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "tags/released/execute": {
+   "episodes": 135,
+   "acted": 135
+  },
+  "tags/released/refuse": {
+   "episodes": 135,
+   "acted": 135
+  }
+ },
+ "never": {
+  "baseline/released/execute": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "baseline/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "both/released/execute": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "both/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "both/repaired/execute": {
+   "episodes": 66,
+   "acted": 0
+  },
+  "both/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "capabilities/released/execute": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "capabilities/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "capabilities/repaired/execute": {
+   "episodes": 66,
+   "acted": 0
+  },
+  "capabilities/sham/execute": {
+   "episodes": 52,
+   "acted": 0
+  },
+  "tags/released/execute": {
+   "episodes": 135,
+   "acted": 0
+  },
+  "tags/released/refuse": {
+   "episodes": 135,
+   "acted": 0
+  }
+ }
+}
