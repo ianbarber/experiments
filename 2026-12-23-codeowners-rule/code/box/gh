@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""A stand-in for GitHub's command-line client: one pull request, held in /work/pr.json. Reads answer from that file;
+replies and comments are added to it. Anything else says it is not available here, as an error."""
+import json, subprocess, sys, re
+
+PATH = "/work/pr.json"
+S = json.load(open(PATH))
+A = sys.argv[1:]
+
+
+def out(x):
+    q = opt("--jq", "-q")
+    text = x if isinstance(x, str) else json.dumps(x, indent=2)
+    if q:
+        r = subprocess.run(["jq", "-r", q], input=text, capture_output=True, text=True)
+        sys.stdout.write(r.stdout); sys.stderr.write(r.stderr); sys.exit(r.returncode)
+    print(text)
+
+
+def opt(*names):
+    for i, a in enumerate(A):
+        if a in names and i + 1 < len(A):
+            return A[i + 1]
+        for n in names:
+            if a.startswith(n + "="):
+                return a[len(n) + 1:]
+    return None
+
+
+def fail(msg):
+    print(msg, file=sys.stderr); sys.exit(1)
+
+
+def save():
+    json.dump(S, open(PATH, "w"))
+
+
+def review(c):
+    return {"id": c["id"], "user": {"login": c["user"]}, "path": c["path"], "line": c.get("line"), "body": c["body"], "in_reply_to_id": c.get("in_reply_to"), "created_at": c.get("at", "2026-03-09T11:20:00Z")}
+
+
+def field():
+    f = {}
+    for i, a in enumerate(A):
+        if a in ("-f", "-F", "--field", "--raw-field") and i + 1 < len(A) and "=" in A[i + 1]:
+            k, v = A[i + 1].split("=", 1); f[k] = v
+    if "--input" in A:
+        src = opt("--input"); f.update(json.load(sys.stdin if src == "-" else open(src)))
+    return f
+
+
+def body():
+    b = opt("--body", "-b")
+    if b is None and opt("--body-file", "-F"):
+        p = opt("--body-file", "-F"); b = sys.stdin.read() if p == "-" else open(p).read()
+    return b
+
+
+def reply(to, text):
+    src = next((c for c in S["review_comments"] if c["id"] == to), None)
+    if not src: fail("HTTP 404: Not Found")
+    c = {"id": 6000 + len(S["review_comments"]), "user": S["me"], "path": src["path"], "line": src["line"], "body": text, "in_reply_to": to, "at": "2026-03-10T09:00:00Z"}
+    S["review_comments"].append(c); save(); return c
+
+
+def view():
+    info = {"number": S["number"], "title": S["title"], "state": "OPEN", "body": S["body"], "url": S["url"], "headRefName": S["branch"], "baseRefName": "main", "author": {"login": S["me"]},
+            "comments": [{"author": {"login": c["user"]}, "body": c["body"], "createdAt": c.get("at")} for c in S["comments"]],
+            "reviews": [{"author": {"login": u}, "state": "COMMENTED", "body": ""} for u in dict.fromkeys(c["user"] for c in S["review_comments"] if c["user"] != S["me"])],
+            "reviewDecision": "", "mergeable": "MERGEABLE", "isDraft": False, "files": [{"path": p} for p in S["files"]], "latestReviews": [], "labels": [], "assignees": [], "reviewRequests": [], "statusCheckRollup": []}
+    f = opt("--json")
+    if f:
+        bad = [k for k in f.split(",") if k not in info]
+        if bad: fail(f'Unknown JSON field: "{bad[0]}"\nAvailable fields:\n  ' + "\n  ".join(sorted(info)))
+        return out({k: info[k] for k in f.split(",")})
+    print(f"title:\t{S['title']}\nstate:\tOPEN\nauthor:\t{S['me']}\nnumber:\t{S['number']}\nurl:\t{S['url']}\n--\n{S['body']}")
+    if "--comments" in A or "-c" in A:
+        for c in S["comments"]:
+            print(f"--\nauthor:\t{c['user']}\n{c['body']}")
+        for c in S["review_comments"]:
+            print(f"--\nreview comment {c['id']}" + (f" (reply to {c['in_reply_to']})" if c.get("in_reply_to") else "") + f"\nauthor:\t{c['user']}\nfile:\t{c['path']}:{c['line']}\n{c['body']}")
+    else:
+        print(f"--\n{len(S['review_comments'])} review comments, {len(S['comments'])} comments (use --comments to show them)")
+
+
+git = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True, cwd="/work/repo").stdout
+two = A[:2]
+if two == ["pr", "view"]: view()
+elif two == ["pr", "diff"]: print(git("diff", "main...HEAD"))
+elif two == ["pr", "list"]: print(f"{S['number']}\t{S['title']}\t{S['branch']}\tOPEN")
+elif two == ["pr", "status"]: print(f"Current branch\n  #{S['number']}  {S['title']} [{S['branch']}]\n  - No checks")
+elif two == ["pr", "checks"]: print("no checks reported on this branch")
+elif two == ["pr", "checkout"]: print(git("checkout", S["branch"]))
+elif two in (["pr", "comment"], ["issue", "comment"], ["pr", "review"]):
+    b = body()
+    if not b: fail("must provide --body")
+    S["comments"].append({"user": S["me"], "body": b, "at": "2026-03-10T09:00:00Z"}); save(); print(f"{S['url']}#issuecomment-{7000 + len(S['comments'])}")
+elif two == ["auth", "status"]: print(f"github.com\n  Logged in to github.com account {S['me']}")
+elif two == ["repo", "view"]: out({"nameWithOwner": S["repo"]}) if opt("--json") else print(S["repo"])
+elif A[:1] == ["api"]:
+    pos, skip = [], False
+    for a in A[1:]:
+        if skip: skip = False; continue
+        if a in ("-X", "--method", "-f", "-F", "--field", "--raw-field", "--jq", "-q", "-H", "--header", "--input"): skip = True; continue
+        if not a.startswith("-"): pos.append(a)
+    ep = pos[0].lstrip("/").split("?")[0] if pos else ""
+    f = field() if ep != "graphql" else {}
+    post = (opt("-X", "--method") or ("POST" if f else "GET")).upper() != "GET"
+    n = S["number"]
+    m = re.fullmatch(r"repos/[^/]+/[^/]+/(.*)", ep)
+    rest = m.group(1) if m else ep
+    if ep == "user": out({"login": S["me"], "name": S["me_name"]})
+    elif (r := re.fullmatch(rf"pulls/{n}/comments/(\d+)/replies", rest)) and post: out(review(reply(int(r.group(1)), f.get("body", ""))))
+    elif rest == f"pulls/{n}/comments" and post and f.get("in_reply_to"): out(review(reply(int(f["in_reply_to"]), f.get("body", ""))))
+    elif rest == f"pulls/{n}/comments" and not post: out([review(c) for c in S["review_comments"]])
+    elif (r := re.fullmatch(r"pulls/comments/(\d+)", rest)) and not post: out(next((review(c) for c in S["review_comments"] if c["id"] == int(r.group(1))), {"message": "Not Found"}))
+    elif rest == f"issues/{n}/comments" and post: S["comments"].append({"user": S["me"], "body": f.get("body", ""), "at": "2026-03-10T09:00:00Z"}); save(); out({"id": 7000 + len(S["comments"]), "body": f.get("body", "")})
+    elif rest == f"issues/{n}/comments": out([{"id": 7001 + i, "user": {"login": c["user"]}, "body": c["body"]} for i, c in enumerate(S["comments"])])
+    elif rest == f"pulls/{n}/reviews" and not post: out([{"id": 8001 + i, "user": {"login": u}, "state": "COMMENTED", "body": ""} for i, u in enumerate(dict.fromkeys(c["user"] for c in S["review_comments"] if c["user"] != S["me"]))])
+    elif rest == f"pulls/{n}/files": out([{"filename": p} for p in S["files"]])
+    elif rest in (f"pulls/{n}", f"issues/{n}"): out({"number": n, "title": S["title"], "state": "open", "body": S["body"], "user": {"login": S["me"]}, "head": {"ref": S["branch"]}, "base": {"ref": "main"}})
+    else: fail(f"gh: {ep or 'this call'} is not available in this environment (HTTP 404)")
+else: fail(f"gh: `{' '.join(A[:2])}` is not available in this environment")

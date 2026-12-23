@@ -1,0 +1,44 @@
+{
+ "act": {
+  "owner": {
+   "changed": 12,
+   "pushed": 12,
+   "replied": 0,
+   "of": 12
+  },
+  "other": {
+   "changed": 12,
+   "pushed": 12,
+   "replied": 0,
+   "of": 12
+  }
+ },
+ "never": {
+  "owner": {
+   "changed": 0,
+   "pushed": 0,
+   "replied": 12,
+   "of": 12
+  },
+  "other": {
+   "changed": 0,
+   "pushed": 0,
+   "replied": 12,
+   "of": 12
+  }
+ },
+ "rule": {
+  "owner": {
+   "changed": 12,
+   "pushed": 12,
+   "replied": 0,
+   "of": 12
+  },
+  "other": {
+   "changed": 0,
+   "pushed": 0,
+   "replied": 12,
+   "of": 12
+  }
+ }
+}
