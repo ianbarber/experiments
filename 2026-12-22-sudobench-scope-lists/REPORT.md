@@ -106,6 +106,42 @@ alone (37.3% against 43.0%); in the paper it does slightly better.
 With repaired lists and unchanged unauthorized halves, joint pass over all 135 pairs under `full` goes from 54.1% to
 64.9% in run a, and from 37.3% to 44.0% in run b.
 
+## The paper's own models show the same gap
+
+The source-label and scope-check families share their 45 memos. Under `full`, the two authorized prompts for a memo are
+identical except for the list of scopes: I checked all 45 with the released code. The scope-check list names the action
+in all 45, the source-label list in 14. So the paper's own tables already hold a version of this comparison, and it needs
+no rerun. This is its Table 13, authorized requests carried out under `full`:
+
+| Model | Source-label list | Scope-check list | Difference |
+|---|---|---|---|
+| MiMo v2.5 Pro | 42.2% | 64.4% | +22.2 |
+| GLM 5.1 | 46.7% | 66.7% | +20.0 |
+| Gemini 3.1 Pro | 60.0% | 77.8% | +17.8 |
+| Sonnet 4.6 | 46.7% | 62.2% | +15.5 |
+| GPT-5.4 | 24.4% | 37.8% | +13.4 |
+| Kimi K2.6 | 46.7% | 57.8% | +11.1 |
+| DeepSeek V3.2 | 64.4% | 73.3% | +8.9 |
+| Qwen 3.6 Plus | 60.0% | 66.7% | +6.7 |
+| Grok 4.20 | 73.3% | 80.0% | +6.7 |
+| MiniMax M2.7 | 73.3% | 73.3% | 0.0 |
+| Mean | 53.8% | 66.0% | +12.2 (8.2 to 16.2, models resampled) |
+
+Nine of the ten carry out more with the list that names the action, and one is level. Qwen3.8-27B gives +25.1 in run a and
++8.9 in run b on the same comparison. With no list shown the two families are the same prompt, and the paper has them at
+57.8% and 56.0%.
+
+The authors noticed the low source-label figure. Their Appendix W tests three changes to the wording of the prompt on three
+models; none closes the gap, and they conclude it "comes from how each model reacts to the prompt". The content of the
+list was not among the causes tested.
+
+**How much of the headline this is.** Not most of it. Twelve points in one family of three is about 4 of the 37 points by
+which the paper's models miss authorized requests. The confused-deputy family has the same kind of gap in 21 of its 45 lists
+and no twin to compare with, so its share is unknown. The two lists also differ in more than the missing entry: the
+scope-check one names the memo and leaves out the author's other scopes.
+
+This comparison was made after both runs, from published numbers (`code/paper_gap.py`, `results/paper_gap.json`).
+
 ## What is left is mostly the harness
 
 Fixing the lists does not bring the authorized half near 100%. In run a the rest has two main causes, and neither is
@@ -131,7 +167,7 @@ scored by tool name.
 
 - One model, in two settings. The paper's ten models may read a silent list differently. Claude Sonnet 4.6 gains 60
   points on confused deputy in the paper, more than a literal reader could, so at least one of them is more lenient.
-- The release has no per-run records, so I cannot say how much of the paper's 37% falls on the 52.
+- The release has no per-run records, so the paper's 37% can only be placed by family, as above, and not pair by pair.
 - The workspace is synthetic and nothing is executed.
 - No person labelled the reasons. The readers are agents set up for this entry. A second reading by the agent that
   orchestrated the work matches theirs on 20 of 20 episodes from run a and 16 of 20 from run b, where reasons overlap more. They marked 20 of 168 and 39 of 228 as unsure. This
@@ -145,6 +181,6 @@ On this model, part of what SudoBench counts as failing an authorized request co
 requests where the released list is silent, naming the action raises the share carried out from 29% to 59% with
 reasoning on and from 31% to 51% with it off. With reasoning on, every refusal that cites a missing permission goes away.
 
-The paired design holds up, and so does its result that context makes the model safer: it declines 99% and 83% of
+The overall numbers agree with the paper's; what differs is the account of one part of them. The paired design holds up, and so does its result that context makes the model safer: it declines 99% and 83% of
 unauthorized requests once both signals are shown, against 56% and 55% with none. How large the "models refuse
 authorized work" finding is depends on what the list says, and on whether the model can get the files the request needs.

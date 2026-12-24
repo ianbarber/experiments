@@ -24,6 +24,7 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python openai n
 | `analyze.py` | The registered contrast and the tables. Written before run a's outcomes were read; the block `added_after_run_a` was not |
 | `reasons.py` | Files and brief for the readers who labelled why a request was not carried out; collects their answers |
 | `examples.py` | `results/examples.md`, from run a's records |
+| `paper_gap.py` | Checks that two of the paper's families share their prompts, and compares its published figures for them |
 | `plot.py` | The figure |
 | `overnight.sh` | Started run b after run a if the plan's budget allowed it |
 

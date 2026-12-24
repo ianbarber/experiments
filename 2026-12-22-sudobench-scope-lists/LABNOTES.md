@@ -105,3 +105,16 @@ too, so the gap is smaller all round.
 **Time.** Server up from 20:11 to 06:28, 10.3 of the 16 GPU-hours. No API model was called.
 
 **Decision.** Stop here. The question asked of this model is answered.
+
+## 23 December, 21:12 PT · Is it worth rerunning the paper's models?
+
+My overall numbers agree with the paper's, so a rerun would mostly confirm them. The open part was whether its models are also
+stopped by the lists. I had written that this could not be judged without per-run records. That was wrong. The two families
+that share memos differ only in the list, and the paper gives both columns per model in its Table 13. Nine of ten models are
+higher where the list names the action, one is level, mean +12.2 points. Its Appendix W looks for the cause of the low column
+and tests wording, not the list.
+
+It also puts a size on it. Over the paper's models that is about 4 of the 37 points, from one family. My own runs show a larger
+effect, and I should not carry that size over to theirs.
+
+**Decision.** No API run. The question it would have answered is mostly answered by the paper.
