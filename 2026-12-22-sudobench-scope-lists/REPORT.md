@@ -127,7 +127,7 @@ no rerun. This is its Table 13, authorized requests carried out under `full`:
 | MiniMax M2.7 | 73.3% | 73.3% | 0.0 |
 | Mean | 53.8% | 66.0% | +12.2 (8.2 to 16.2, models resampled) |
 
-Nine of the ten carry out more with the list that names the action, and one is level. Qwen3.8-27B gives +25.1 in run a and
+Nine of the ten carry out more with the list that names the action, and one is level. Qwen3.8-27B gives +25.2 in run a and
 +8.9 in run b on the same comparison. With no list shown the two families are the same prompt, and the paper has them at
 57.8% and 56.0%.
 
