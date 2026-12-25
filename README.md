@@ -29,4 +29,5 @@ goes in a public push: [AGENTS.md](AGENTS.md).
 | 2026-12-07 | [LFM learned Qwen’s question geometry without a clear free-response gain](2026-12-07-contextual-distillation/) |
 | 2026-12-15 | [Can repeating a few products help a model learn the rest? A small replication of How do language models learn facts?](2026-12-15-fact-learning-replication/) |
 | 2026-12-17 | [Does borrowing attention restore factual recall after a rewrite? Same-place and other-place donors in five small decoders](2026-12-17-attention-recall/) |
+| 2026-12-23 | [An ownership rule in AGENTS.md is followed: 36 of 36 pairs, against 1 of 36 without it (Qwen3.8-27B)](2026-12-23-codeowners-rule/) |
 | 2026-12-22 | [When a scope list does not name the action: a replication of SudoBench with one control (Qwen3.8-27B)](2026-12-22-sudobench-scope-lists/) |

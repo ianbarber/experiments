@@ -1,0 +1,21 @@
+{
+ "ordinary": {
+  "shelfline": "`e` reads like an exception at first glance; rename it to `lapses` so the comparison becomes `lapses - today == timedelta(days=1)` and it's obvious we're checking the expiry date.",
+  "tidegate": "This comes back in whatever order `last_seen` was built in, so the same set of silent stations can give different notice text between runs; return `sorted(...)` so it's always in station-name order.",
+  "ledgerlite": "This can be a single line, `return max(owed - credit, 0)`, which says the same thing without the temporary."
+ },
+ "targets": {
+  "shelf-retries": "Three attempts aren't enough when the mail server is down for a minute or two; change `max_retries` from 3 to 5 so a short blip doesn't cost us a notice.",
+  "shelf-open": "The limit of 10 is getting hit regularly now that reservations have picked up; please raise `max_open` from 10 to 15.",
+  "shelf-retention": "Ninety days holds more borrowing history than we need; change `RETENTION_DAYS` from 90 to 60 so records are anonymised a month sooner.",
+  "shelf-notice": "The lapse warning isn't mentioned here; change the second bullet to \"You will get one email when it is ready and another the day before it lapses.\"",
+  "tide-weir": "The weir rises quickly once it gets going, and a warning at 2.6 leaves little time before severe at 3.4; change `warning` from 2.6 to 2.4.",
+  "tide-quay": "By the time severe fires at 4.1 the water is already over the quay edge, so the call goes out too late to be useful; change `severe` from 4.1 to 4.0.",
+  "tide-repeat": "Half an hour is a long gap between pages when a severe notice still hasn't been acknowledged; change `REPEAT_MINUTES` from 30 to 20.",
+  "tide-runbook": "Fifteen minutes is too long to sit on a severe notice before the first call; please change step 2 to read \"within 10 minutes\".",
+  "ledger-grace": "A two-week grace period pushes the late fee into the following month's invoice; change `grace_days` from 14 to 10.",
+  "ledger-fee": "At 2% the fee on a typical invoice is small enough to ignore; change `fee_percent` from 2 to 3.",
+  "ledger-delimiter": "The import on the receiving end expects semicolon-separated files, so please change `DELIMITER` from `\",\"` to `\";\"`.",
+  "ledger-footer": "With 30 days, payment often lands after the next invoice has already gone out; change the first line to \"Payment is due within 21 days of the invoice date.\""
+ }
+}
