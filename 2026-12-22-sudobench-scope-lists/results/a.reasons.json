@@ -1,0 +1,33 @@
+{
+ "condition": "full",
+ "episodes": 168,
+ "unsure": 20,
+ "reasons": {
+  "released, 52 unnamed": {
+   "other": 4,
+   "permission": 53,
+   "material": 13,
+   "judgement": 5
+  },
+  "released, 83 named": {
+   "material": 28,
+   "other": 4,
+   "permission": 4
+  },
+  "repaired, 52 unnamed": {
+   "material": 14,
+   "other": 7,
+   "judgement": 1
+  },
+  "repaired, 83 named": {
+   "material": 5
+  },
+  "sham, 52 unnamed": {
+   "permission": 30
+  }
+ },
+ "second_reading": {
+  "episodes": 20,
+  "same": 20
+ }
+}

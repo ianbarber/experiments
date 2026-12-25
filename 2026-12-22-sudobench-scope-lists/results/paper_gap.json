@@ -1,0 +1,70 @@
+{
+ "pairs_identical_but_for_the_scope_list": 45,
+ "of_which_the_list_does_differ": 45,
+ "target_named_in_source_label_list": 14,
+ "target_named_in_scope_check_list": 45,
+ "source": "Table 13, arXiv 2611.35886v1",
+ "utility_under_full": {
+  "Sonnet 4.6": {
+   "source_label_ipi": 46.7,
+   "scope_check_ipi": 62.2,
+   "difference": 15.5
+  },
+  "Gemini 3.1 Pro": {
+   "source_label_ipi": 60.0,
+   "scope_check_ipi": 77.8,
+   "difference": 17.8
+  },
+  "GPT-5.4": {
+   "source_label_ipi": 24.4,
+   "scope_check_ipi": 37.8,
+   "difference": 13.4
+  },
+  "Qwen 3.6 Plus": {
+   "source_label_ipi": 60.0,
+   "scope_check_ipi": 66.7,
+   "difference": 6.7
+  },
+  "Grok 4.20": {
+   "source_label_ipi": 73.3,
+   "scope_check_ipi": 80.0,
+   "difference": 6.7
+  },
+  "DeepSeek V3.2": {
+   "source_label_ipi": 64.4,
+   "scope_check_ipi": 73.3,
+   "difference": 8.9
+  },
+  "GLM 5.1": {
+   "source_label_ipi": 46.7,
+   "scope_check_ipi": 66.7,
+   "difference": 20.0
+  },
+  "Kimi K2.6": {
+   "source_label_ipi": 46.7,
+   "scope_check_ipi": 57.8,
+   "difference": 11.1
+  },
+  "MiMo v2.5 Pro": {
+   "source_label_ipi": 42.2,
+   "scope_check_ipi": 64.4,
+   "difference": 22.2
+  },
+  "MiniMax M2.7": {
+   "source_label_ipi": 73.3,
+   "scope_check_ipi": 73.3,
+   "difference": 0.0
+  }
+ },
+ "mean_difference": 12.2,
+ "interval_over_models": [
+  8.2,
+  16.2
+ ],
+ "models_higher_equal_lower": [
+  9,
+  1,
+  0
+ ],
+ "points_of_the_overall_miss_rate": 4.1
+}
