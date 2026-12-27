@@ -1,0 +1,109 @@
+{
+  "random_seed": 221749717855789,
+  "order": [
+    "control",
+    "prediction"
+  ],
+  "blocks": [
+    [
+      "prediction",
+      "vulkan",
+      "control",
+      "rocm",
+      "hip"
+    ],
+    [
+      "control",
+      "vulkan",
+      "rocm",
+      "prediction",
+      "hip"
+    ],
+    [
+      "rocm",
+      "control",
+      "vulkan",
+      "hip",
+      "prediction"
+    ],
+    [
+      "control",
+      "prediction"
+    ],
+    [
+      "prediction",
+      "control"
+    ],
+    [
+      "prediction",
+      "control"
+    ],
+    [
+      "control",
+      "prediction"
+    ]
+  ],
+  "seconds": 1800,
+  "cap": 120,
+  "workers": 3,
+  "model": "8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+  "cli": "kimi-code/k3.2-flash",
+  "version": "2.11.0",
+  "baseline_dev_ms": [
+    11998.367,
+    11993.705,
+    11989.055
+  ],
+  "arms": {
+    "control": {
+      "selected": 62,
+      "elapsed_s": 1211.169,
+      "usage": {
+        "inputOther": 191052,
+        "output": 82615,
+        "inputCacheRead": 3528515,
+        "inputCacheCreation": 0,
+        "total": 3802182,
+        "requests": 100
+      },
+      "workers": 3,
+      "submissions": [
+        {
+          "trial": 39,
+          "elapsed_s": 536.65
+        },
+        {
+          "trial": 62,
+          "elapsed_s": 1031.437
+        },
+        {
+          "trial": 62,
+          "elapsed_s": 1200.126
+        }
+      ]
+    },
+    "prediction": {
+      "selected": 37,
+      "elapsed_s": 1162.522,
+      "usage": {
+        "inputOther": 377441,
+        "output": 177184,
+        "inputCacheRead": 9715829,
+        "inputCacheCreation": 0,
+        "total": 10270454,
+        "requests": 163
+      },
+      "workers": 3,
+      "submissions": [
+        {
+          "trial": 18,
+          "elapsed_s": 456.379
+        },
+        {
+          "trial": 37,
+          "elapsed_s": 1125.529
+        }
+      ]
+    }
+  }
+}

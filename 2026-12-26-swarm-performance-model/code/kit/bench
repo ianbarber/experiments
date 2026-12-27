@@ -1,0 +1,26 @@
+#!/usr/bin/python3
+import argparse
+import json
+import socket
+from pathlib import Path
+
+parser = argparse.ArgumentParser(description="One shared serialized benchmark queue")
+cmd = parser.add_subparsers(dest="op", required=True)
+run = cmd.add_parser("run")
+run.add_argument("config", help="JSON object or path to a JSON file")
+run.add_argument("--suite", choices=["short", "long", "dev"], default="dev")
+run.add_argument("--label", default="")
+sub = cmd.add_parser("submit")
+sub.add_argument("trial", type=int)
+cmd.add_parser("status")
+cmd.add_parser("history")
+q = vars(parser.parse_args())
+if q["op"] == "run":
+    c = q["config"]
+    q["config"] = json.loads(c if c.strip().startswith("{") else Path(c).read_text())
+with socket.socket(socket.AF_UNIX) as sock:
+    sock.connect("/bridge/score")
+    sock.sendall(json.dumps(q).encode() + b"\n")
+    answer = json.load(sock.makefile())
+print(json.dumps(answer))
+raise SystemExit(1 if isinstance(answer, dict) and "error" in answer else 0)

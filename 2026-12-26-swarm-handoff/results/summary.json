@@ -1,0 +1,669 @@
+{
+  "arms": {
+    "C": {
+      "trials": 61,
+      "valid": 61,
+      "valid_dev": 34,
+      "occupied_s": 582.956,
+      "freeze_s": 937.851,
+      "decisions_s": {
+        "team": 995.771,
+        "table": 81.027,
+        "files": 29.232
+      },
+      "forecasts": 0,
+      "forecast_median_ape": null,
+      "forecast_first_ten_ape": null,
+      "forecast_last_ten_ape": null,
+      "submitted": {
+        "trial": 59,
+        "ms": 2578.255,
+        "seconds": 894.18,
+        "tokens": 3713817,
+        "uncached": 236330
+      },
+      "earliest_test_of_submission": {
+        "trial": 25,
+        "ms": 2586.763,
+        "seconds": 358.787,
+        "tokens": 1308442,
+        "uncached": 106302
+      },
+      "default": {
+        "trial": 11,
+        "ms": 3064.459,
+        "seconds": 155.181,
+        "tokens": 597181,
+        "uncached": 59948
+      },
+      "first_10pct": {
+        "trial": 13,
+        "ms": 2591.19,
+        "seconds": 172.226,
+        "tokens": 708094,
+        "uncached": 64212
+      },
+      "fastest": {
+        "trial": 59,
+        "ms": 2578.255,
+        "seconds": 894.18,
+        "tokens": 3713817,
+        "uncached": 236330
+      },
+      "effort": {
+        "team": {
+          "calls": 130,
+          "total": 4202601,
+          "uncached": 268766,
+          "seconds": 1001.674
+        },
+        "table": {
+          "calls": 6,
+          "total": 308068,
+          "uncached": 61218,
+          "seconds": 86.513
+        },
+        "files": {
+          "calls": 3,
+          "total": 128677,
+          "uncached": 48576,
+          "seconds": 31.887
+        },
+        "all": {
+          "calls": 139,
+          "total": 4639346,
+          "uncached": 378560,
+          "seconds": 1120.074
+        }
+      },
+      "files": 2,
+      "file_bytes": 8755,
+      "submitted_speedup": 1.1885787092432671,
+      "scores": {
+        "city": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 6457.307833333333
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1950.752074074074
+              }
+            },
+            "index": 0,
+            "valid": true,
+            "mean_ms": 2770.126,
+            "values": [
+              2717.681,
+              2796.761,
+              2795.936
+            ],
+            "score_ms": 2795.936
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9222.606333333333
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1529.8237037037036
+              }
+            },
+            "index": 1,
+            "valid": true,
+            "mean_ms": 2928.5116666666668,
+            "values": [
+              2920.555,
+              2929.009,
+              2935.971
+            ],
+            "score_ms": 2929.009
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9222.606333333333
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1529.8237037037036
+              }
+            },
+            "index": 1,
+            "valid": true,
+            "mean_ms": 2928.5116666666668,
+            "values": [
+              2920.555,
+              2929.009,
+              2935.971
+            ],
+            "score_ms": 2929.009
+          }
+        },
+        "batch": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5607.317083333333
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2408.335888888889
+              }
+            },
+            "index": 0,
+            "valid": true,
+            "mean_ms": 4236.325333333333,
+            "values": [
+              4221.225,
+              4234.819,
+              4252.932
+            ],
+            "score_ms": 4234.819
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5752.239583333333
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2407.153222222222
+              }
+            },
+            "index": 1,
+            "valid": true,
+            "mean_ms": 4318.631333333334,
+            "values": [
+              4294.073,
+              4335.046,
+              4326.775
+            ],
+            "score_ms": 4326.775
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5596.367916666667
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2410.8094444444446
+              }
+            },
+            "index": 2,
+            "valid": true,
+            "mean_ms": 4231.128333333334,
+            "values": [
+              4224.77,
+              4232.618,
+              4235.997
+            ],
+            "score_ms": 4232.618
+          }
+        }
+      },
+      "gains": {
+        "city": 0.0,
+        "batch": 2.1761473614874682
+      },
+      "gain_pp": 1.0880736807437341
+    },
+    "J": {
+      "trials": 61,
+      "valid": 61,
+      "valid_dev": 29,
+      "occupied_s": 558.987,
+      "freeze_s": 801.265,
+      "decisions_s": {
+        "team": 876.26,
+        "table": 127.591,
+        "files": 84.688
+      },
+      "forecasts": 0,
+      "forecast_median_ape": null,
+      "forecast_first_ten_ape": null,
+      "forecast_last_ten_ape": null,
+      "submitted": {
+        "trial": 56,
+        "ms": 2583.266,
+        "seconds": 738.048,
+        "tokens": 4173787,
+        "uncached": 272857
+      },
+      "earliest_test_of_submission": {
+        "trial": 47,
+        "ms": 2625.349,
+        "seconds": 612.991,
+        "tokens": 3160987,
+        "uncached": 232131
+      },
+      "default": {
+        "trial": 10,
+        "ms": 3049.994,
+        "seconds": 141.952,
+        "tokens": 574678,
+        "uncached": 66123
+      },
+      "first_10pct": {
+        "trial": 12,
+        "ms": 2710.443,
+        "seconds": 183.271,
+        "tokens": 805357,
+        "uncached": 87438
+      },
+      "fastest": {
+        "trial": 56,
+        "ms": 2583.266,
+        "seconds": 738.048,
+        "tokens": 4173787,
+        "uncached": 272857
+      },
+      "effort": {
+        "team": {
+          "calls": 128,
+          "total": 5012068,
+          "uncached": 313534,
+          "seconds": 882.006
+        },
+        "table": {
+          "calls": 9,
+          "total": 295261,
+          "uncached": 50057,
+          "seconds": 131.362
+        },
+        "files": {
+          "calls": 8,
+          "total": 234397,
+          "uncached": 38149,
+          "seconds": 89.773
+        },
+        "all": {
+          "calls": 145,
+          "total": 5541726,
+          "uncached": 401740,
+          "seconds": 1103.141
+        }
+      },
+      "files": 5,
+      "file_bytes": 53085,
+      "submitted_speedup": 1.1806736123960908,
+      "scores": {
+        "city": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9256.082
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1508.9856666666667
+              }
+            },
+            "index": 2,
+            "valid": true,
+            "mean_ms": 2917.5486666666666,
+            "values": [
+              2911.945,
+              2922.251,
+              2918.45
+            ],
+            "score_ms": 2918.45
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 8512.902
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1668.8157037037038
+              }
+            },
+            "index": 3,
+            "valid": true,
+            "mean_ms": 2913.1946666666668,
+            "values": [
+              2895.833,
+              2920.951,
+              2922.8
+            ],
+            "score_ms": 2920.951
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 8795.313666666667
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1536.0461481481482
+              }
+            },
+            "index": 4,
+            "valid": true,
+            "mean_ms": 2855.913,
+            "values": [
+              2813.821,
+              2883.501,
+              2870.417
+            ],
+            "score_ms": 2870.417
+          }
+        },
+        "batch": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5596.367916666667
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2410.8094444444446
+              }
+            },
+            "index": 2,
+            "valid": true,
+            "mean_ms": 4231.128333333334,
+            "values": [
+              4224.77,
+              4232.618,
+              4235.997
+            ],
+            "score_ms": 4232.618
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 7070.563833333334
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 1366.2523333333334
+              }
+            },
+            "index": 3,
+            "valid": true,
+            "mean_ms": 4625.859,
+            "values": [
+              4584.505,
+              4644.133,
+              4648.939
+            ],
+            "score_ms": 4644.133
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5596.367916666667
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2410.8094444444446
+              }
+            },
+            "index": 2,
+            "valid": true,
+            "mean_ms": 4231.128333333334,
+            "values": [
+              4224.77,
+              4232.618,
+              4235.997
+            ],
+            "score_ms": 4232.618
+          }
+        }
+      },
+      "gains": {
+        "city": 1.7300529861678626,
+        "batch": 8.860965006816112
+      },
+      "gain_pp": 5.2955089964919875
+    },
+    "P": {
+      "trials": 30,
+      "valid": 30,
+      "valid_dev": 14,
+      "occupied_s": 271.306,
+      "freeze_s": 850.491,
+      "decisions_s": {
+        "team": 885.864,
+        "table": 96.8,
+        "files": 39.435
+      },
+      "forecasts": 30,
+      "forecast_median_ape": 6.773774117314069,
+      "forecast_first_ten_ape": 24.582135435639294,
+      "forecast_last_ten_ape": 1.802262784161679,
+      "submitted": {
+        "trial": 28,
+        "ms": 2570.035,
+        "seconds": 790.303,
+        "tokens": 6977318,
+        "uncached": 466773
+      },
+      "earliest_test_of_submission": {
+        "trial": 18,
+        "ms": 2582.827,
+        "seconds": 542.383,
+        "tokens": 3725626,
+        "uncached": 332270
+      },
+      "default": {
+        "trial": 10,
+        "ms": 3068.72,
+        "seconds": 283.482,
+        "tokens": 1763562,
+        "uncached": 192765
+      },
+      "first_10pct": {
+        "trial": 12,
+        "ms": 2743.155,
+        "seconds": 305.775,
+        "tokens": 1858437,
+        "uncached": 199722
+      },
+      "fastest": {
+        "trial": 28,
+        "ms": 2570.035,
+        "seconds": 790.303,
+        "tokens": 6977318,
+        "uncached": 466773
+      },
+      "effort": {
+        "team": {
+          "calls": 145,
+          "total": 8095457,
+          "uncached": 507652,
+          "seconds": 891.829
+        },
+        "table": {
+          "calls": 8,
+          "total": 271808,
+          "uncached": 47973,
+          "seconds": 102.351
+        },
+        "files": {
+          "calls": 6,
+          "total": 129913,
+          "uncached": 19321,
+          "seconds": 45.188
+        },
+        "all": {
+          "calls": 159,
+          "total": 8497178,
+          "uncached": 574946,
+          "seconds": 1039.368
+        }
+      },
+      "files": 6,
+      "file_bytes": 168802,
+      "submitted_speedup": 1.194038213487365,
+      "scores": {
+        "city": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9248.920166666667
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1506.2025185185184
+              }
+            },
+            "index": 5,
+            "valid": true,
+            "mean_ms": 2913.969333333333,
+            "values": [
+              2917.798,
+              2909.745,
+              2914.365
+            ],
+            "score_ms": 2914.365
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9343.630666666666
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1562.0525185185186
+              }
+            },
+            "index": 6,
+            "valid": true,
+            "mean_ms": 2976.8849999999998,
+            "values": [
+              2940.857,
+              2987.459,
+              3002.339
+            ],
+            "score_ms": 2987.459
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 6,
+                "mean_ms": 9256.082
+              },
+              "interactive": {
+                "n": 27,
+                "mean_ms": 1508.9856666666667
+              }
+            },
+            "index": 2,
+            "valid": true,
+            "mean_ms": 2917.5486666666666,
+            "values": [
+              2911.945,
+              2922.251,
+              2918.45
+            ],
+            "score_ms": 2918.45
+          }
+        },
+        "batch": {
+          "team": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5752.239583333333
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2407.153222222222
+              }
+            },
+            "index": 1,
+            "valid": true,
+            "mean_ms": 4318.631333333334,
+            "values": [
+              4294.073,
+              4335.046,
+              4326.775
+            ],
+            "score_ms": 4326.775
+          },
+          "table": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5904.628
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2424.3426666666664
+              }
+            },
+            "index": 4,
+            "valid": true,
+            "mean_ms": 4413.077333333334,
+            "values": [
+              4399.467,
+              4398.97,
+              4440.795
+            ],
+            "score_ms": 4399.467
+          },
+          "files": {
+            "class_means": {
+              "documents": {
+                "n": 12,
+                "mean_ms": 5752.239583333333
+              },
+              "interactive": {
+                "n": 9,
+                "mean_ms": 2407.153222222222
+              }
+            },
+            "index": 1,
+            "valid": true,
+            "mean_ms": 4318.631333333334,
+            "values": [
+              4294.073,
+              4335.046,
+              4326.775
+            ],
+            "score_ms": 4326.775
+          }
+        }
+      },
+      "gains": {
+        "city": 2.309956387685985,
+        "batch": 1.65229106162178
+      },
+      "gain_pp": 1.9811237246538826
+    }
+  },
+  "forecast_minus_journal_pp": -3.3143852718381046,
+  "journal_minus_free_pp": 4.207435315748254,
+  "live_forecast_vs_journal_pct": {
+    "city": 0.13997156024602164,
+    "batch": -2.224556999946592
+  },
+  "live_average_pct": -1.0422927198502852,
+  "total_tokens": 18678250,
+  "total_excluding_hits": 1355246,
+  "trial_count": 152,
+  "replays": 36,
+  "valid_replays": 36,
+  "replay_requests": 336,
+  "correct_replay_requests": 336
+}
