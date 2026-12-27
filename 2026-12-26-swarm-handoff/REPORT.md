@@ -20,7 +20,9 @@ For concurrent serving I fixed the backend at Vulkan and gave each worker three 
 
 The first team coordinated freely. The journal team recorded each test's purpose, outcome, lesson and next decision. The third team kept the same journal and also predicted latency before each test, checked the error and revised a shared model.
 
-All 30 forecast trials had estimates at queue entry. Median absolute percentage error was 6.77%. The journal team first cut development latency by 10% at 3m 03s, the forecasting team at 5m 06s. The three teams’ [submitted development times](results/summary.json) spanned just 13 ms, from 2.570 to 2.583 s.
+On 26 trials, median absolute percentage error was **5.0% for the forecasts versus 5.2% for reusing the closest earlier measurement** on the [same workload](code/README.md#forecast-baseline). The first trial of each workload had no match. Including those four trials raised forecast error to 6.77% overall.
+
+The journal team first cut development latency by 10% at 3m 03s, the forecasting team at 5m 06s. The three teams’ [submitted development times](results/summary.json) spanned just 13 ms, from 2.570 to 2.583 s.
 
 ## The handoff
 

@@ -649,6 +649,11 @@
         "city": 2.309956387685985,
         "batch": 1.65229106162178
       },
+      "forecast_baseline": {
+        "n": 26,
+        "forecast_median_ape": 4.96002526736094,
+        "closest_median_ape": 5.221866627661487
+      },
       "gain_pp": 1.9811237246538826
     }
   },

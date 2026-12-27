@@ -5,9 +5,50 @@ from unittest.mock import patch
 
 import bench as b
 import lab
+from summarize import DEFAULT, forecast_baseline
 
 
 class TestHarness(unittest.TestCase):
+    def test_forecast_baseline(self):
+        trial = dict(
+            DEFAULT,
+            arm="P",
+            suite="docs",
+            valid="1",
+            in_budget="1",
+            queued_s=10,
+            elapsed_s=14,
+            mean_ms=100,
+            forecast_ms=125,
+        )
+        previous = dict(trial, queued_s=1, elapsed_s=2, mean_ms=50, forecast_ms="")
+        # No history for the first forecast, even if an exact match is in flight.
+        earlier = [
+            dict(previous, suite="burst"),
+            dict(previous, arm="J"),
+            dict(previous, valid="0"),
+            dict(previous, in_budget="0"),
+            dict(previous, elapsed_s=10),
+            dict(previous, elapsed_s=11),
+        ]
+        self.assertIsNone(forecast_baseline(earlier + [trial]))
+        # A tie on differing fields goes to the latest completed neighbour.
+        earlier.extend(
+            [
+                dict(previous, slots=3, elapsed_s=3, mean_ms=75),
+                dict(previous, priority="drain", elapsed_s=4),
+                dict(previous, slots=3, priority="short", elapsed_s=5, mean_ms=90),
+            ]
+        )
+        self.assertEqual(
+            forecast_baseline(earlier + [trial]),
+            {
+                "n": 1,
+                "forecast_median_ape": 25,
+                "closest_median_ape": 50,
+            },
+        )
+
     def test_choose(self):
         pending = {
             i: dict(at=m, kind=k) for i, (m, k) in enumerate([(0, "D"), (80, "G"), (120, "S")])

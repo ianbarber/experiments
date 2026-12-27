@@ -48,6 +48,47 @@ def config(t):
     return {k: type(v)(t[k]) if k != "continuous" else t[k] == "True" for k, v in DEFAULT.items()}
 
 
+def closest_earlier(trials, target):
+    def rank(t):
+        differences = sum(t[k] != target[k] for k in DEFAULT)
+        return differences, -float(t["elapsed_s"])
+
+    eligible = (
+        t
+        for t in trials
+        if t["arm"] == target["arm"]
+        and t["suite"] == target["suite"]
+        and t["valid"] == t["in_budget"] == "1"
+        and float(t["elapsed_s"]) < float(target["queued_s"])
+    )
+    return min(eligible, key=rank, default=None)
+
+
+def forecast_baseline(trials):
+    """Compare both predictions on the same trials, excluding cold starts."""
+    paired = []
+    for t in trials:
+        if not t["forecast_ms"] or t["valid"] != "1" or t["in_budget"] != "1":
+            continue
+        closest = closest_earlier(trials, t)
+        if closest is None:
+            continue
+        observed = float(t["mean_ms"])
+        paired.append(
+            (
+                100 * abs(float(t["forecast_ms"]) / observed - 1),
+                100 * abs(float(closest["mean_ms"]) / observed - 1),
+            )
+        )
+    if not paired:
+        return None
+    return {
+        "n": len(paired),
+        "forecast_median_ape": st.median(a for a, _ in paired),
+        "closest_median_ape": st.median(b for _, b in paired),
+    }
+
+
 def summary(out):
     design = json.loads((out / "design.json").read_text())
     trials = read(out / "trials.csv")
@@ -131,6 +172,8 @@ def summary(out):
             scores={},
             gains={},
         )
+        if forecasts:
+            info["forecast_baseline"] = forecast_baseline(ts)
         for m in MIXES:
             sch = design["schedule"][m]
             info["scores"][m] = {}

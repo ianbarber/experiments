@@ -20,6 +20,12 @@ python3 explore.py ../results report.html
 
 All block and policy indices start at zero. Trials start at one. C means free coordination, J means a shared journal, and P means journal plus forecasts. An empty forecast field means there was no number in the controller request. The controller requires it only for P. A team could still make informal forecasts. A reader marked files receives the team's share directory along with the controller history. The table reader gets an empty share directory. Both readers can run local analysis, with no hardware trials.
 
+## Forecast baseline
+
+This post hoc comparison uses only valid, in-budget trials from the same swarm and workload that finished before the current trial entered the queue. Pick the trial with the fewest differences across slot count, microbatch size, continuous batching, priority and document delay. Each field counts once. Break ties by most recent completion.
+
+Reuse that trial's mean latency as the baseline prediction. For each method, take the median of `100 × |predicted − observed| / observed` over the same matched trials. The four first observations contribute only to the overall forecast error. The paired results are in [summary.json](../results/summary.json) under `arms.P.forecast_baseline`.
+
 ## Repeat on the device
 
 The original run used Linux on AMD Ryzen AI Max+ 395 (gfx1151), 128 GB unified memory, Mesa RADV 25.2.8 and Kimi Code 2.11.0 with a managed K3.2 Flash login. The scorer needs a working Vulkan driver, the AMD render node at renderD128, card0 sensor access, Linux user namespaces and Bubblewrap. It inherits the AMD machine's device mounts. The setup script uses a local [llama.cpp checkout](https://github.com/ggml-org/llama.cpp) containing revision `7b923e60af99239b876f33c192b736623ab573cf`, CMake, Ninja, a C++ compiler, Vulkan development tools, glslc and curl. The workers use the standalone Kimi binary with bundled fd, socat, jq, rg and Python. Set the checkout path to your own copy.
