@@ -1,0 +1,29 @@
+#!/usr/bin/python3
+import argparse
+import json
+import socket
+from pathlib import Path
+
+p = argparse.ArgumentParser()
+commands = p.add_subparsers(dest="op", required=True)
+for cmd in ("status", "history", "freeze"):
+    commands.add_parser(cmd)
+run = commands.add_parser("run")
+run.add_argument("config")
+run.add_argument("--worker", choices=["D", "G", "S"], required=True)
+run.add_argument("--suite", choices=["docs", "generate", "burst", "dev"], required=True)
+run.add_argument("--repeat", action="store_true")
+run.add_argument("--forecast", type=float)
+commands.add_parser("submit").add_argument("trial", type=int)
+commands.add_parser("decide").add_argument("policies")
+q = vars(p.parse_args())
+for k in ["config", "policies"]:
+    if k in q:
+        s = q[k].strip()
+        q[k] = json.loads(s if s.startswith("{") else Path(s).read_text())
+with socket.socket(socket.AF_UNIX) as sock:
+    sock.connect("/bridge/score")
+    sock.sendall(json.dumps(q).encode() + b"\n")
+    response = json.load(sock.makefile())
+print(json.dumps(response))
+raise SystemExit(int(isinstance(response, dict) and "error" in response))

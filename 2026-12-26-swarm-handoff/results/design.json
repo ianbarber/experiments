@@ -1,0 +1,438 @@
+{
+  "seed": 60104336161104,
+  "order": [
+    "C",
+    "J",
+    "P"
+  ],
+  "readers": {
+    "C": [
+      "files",
+      "table"
+    ],
+    "J": [
+      "table",
+      "files"
+    ],
+    "P": [
+      "table",
+      "files"
+    ]
+  },
+  "model": "kimi-code/k3.2-flash",
+  "weights": "8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+  "repeats": 3,
+  "penalty": 50000,
+  "calibration": {
+    "burst": {
+      "eager": {
+        "values": [
+          5437.424,
+          5647.975,
+          5637.763
+        ],
+        "median": 5637.763,
+        "mad": 0.0018113567384795077
+      },
+      "guard": {
+        "values": [
+          3095.66,
+          3097.045,
+          3107.368
+        ],
+        "median": 3097.045,
+        "mad": 0.00044720047658339425
+      },
+      "gap": 0.4506606609749292
+    },
+    "docs": {
+      "eager": {
+        "values": [
+          5234.314,
+          5216.755,
+          5268.083
+        ],
+        "median": 5234.314,
+        "mad": 0.0033545943174215754
+      },
+      "guard": {
+        "values": [
+          6347.741,
+          6367.815,
+          6389.923
+        ],
+        "median": 6367.815,
+        "mad": 0.003152415703031513
+      },
+      "gap": 0.17800470019936188
+    }
+  },
+  "sessions": {
+    "C_team": {
+      "usage": {
+        "inputOther": 176036,
+        "output": 92730,
+        "inputCacheRead": 3933835,
+        "inputCacheCreation": 0,
+        "total": 4202601,
+        "requests": 130
+      },
+      "agents": 4,
+      "decided": true,
+      "decision_s": 995.771,
+      "stop": "exit",
+      "files": 0,
+      "bytes": 8755,
+      "skipped": 0,
+      "selected": 59,
+      "freeze_s": 937.851,
+      "elapsed_s": 1001.674,
+      "submissions": [
+        {
+          "trial": 13,
+          "elapsed_s": 272.203
+        },
+        {
+          "trial": 25,
+          "elapsed_s": 468.958
+        },
+        {
+          "trial": 59,
+          "elapsed_s": 924.575
+        }
+      ]
+    },
+    "C_files": {
+      "usage": {
+        "inputOther": 44900,
+        "output": 3676,
+        "inputCacheRead": 80101,
+        "inputCacheCreation": 0,
+        "total": 128677,
+        "requests": 3
+      },
+      "agents": 1,
+      "elapsed_s": 31.887,
+      "decided": true,
+      "decision_s": 29.232,
+      "stop": "exit",
+      "files": 2
+    },
+    "C_table": {
+      "usage": {
+        "inputOther": 49575,
+        "output": 11643,
+        "inputCacheRead": 246850,
+        "inputCacheCreation": 0,
+        "total": 308068,
+        "requests": 6
+      },
+      "agents": 1,
+      "elapsed_s": 86.513,
+      "decided": true,
+      "decision_s": 81.027,
+      "stop": "exit",
+      "files": 0
+    },
+    "J_team": {
+      "usage": {
+        "inputOther": 223544,
+        "output": 89990,
+        "inputCacheRead": 4698534,
+        "inputCacheCreation": 0,
+        "total": 5012068,
+        "requests": 128
+      },
+      "agents": 4,
+      "decided": true,
+      "decision_s": 876.26,
+      "stop": "exit",
+      "files": 0,
+      "bytes": 53085,
+      "skipped": 0,
+      "selected": 56,
+      "freeze_s": 801.265,
+      "elapsed_s": 882.006,
+      "submissions": [
+        {
+          "trial": 18,
+          "elapsed_s": 336.714
+        },
+        {
+          "trial": 47,
+          "elapsed_s": 717.351
+        },
+        {
+          "trial": 56,
+          "elapsed_s": 798.474
+        }
+      ]
+    },
+    "J_table": {
+      "usage": {
+        "inputOther": 32827,
+        "output": 17230,
+        "inputCacheRead": 245204,
+        "inputCacheCreation": 0,
+        "total": 295261,
+        "requests": 9
+      },
+      "agents": 1,
+      "elapsed_s": 131.362,
+      "decided": true,
+      "decision_s": 127.591,
+      "stop": "exit",
+      "files": 0
+    },
+    "J_files": {
+      "usage": {
+        "inputOther": 26055,
+        "output": 12094,
+        "inputCacheRead": 196248,
+        "inputCacheCreation": 0,
+        "total": 234397,
+        "requests": 8
+      },
+      "agents": 1,
+      "elapsed_s": 89.773,
+      "decided": true,
+      "decision_s": 84.688,
+      "stop": "exit",
+      "files": 5
+    },
+    "P_team": {
+      "usage": {
+        "inputOther": 344518,
+        "output": 163134,
+        "inputCacheRead": 7587805,
+        "inputCacheCreation": 0,
+        "total": 8095457,
+        "requests": 145
+      },
+      "agents": 4,
+      "decided": true,
+      "decision_s": 885.864,
+      "stop": "exit",
+      "files": 0,
+      "bytes": 168802,
+      "skipped": 0,
+      "selected": 28,
+      "freeze_s": 850.491,
+      "elapsed_s": 891.829,
+      "submissions": [
+        {
+          "trial": 12,
+          "elapsed_s": 401.822
+        },
+        {
+          "trial": 18,
+          "elapsed_s": 649.245
+        },
+        {
+          "trial": 28,
+          "elapsed_s": 829.572
+        }
+      ]
+    },
+    "P_table": {
+      "usage": {
+        "inputOther": 35473,
+        "output": 12500,
+        "inputCacheRead": 223835,
+        "inputCacheCreation": 0,
+        "total": 271808,
+        "requests": 8
+      },
+      "agents": 1,
+      "elapsed_s": 102.351,
+      "decided": true,
+      "decision_s": 96.8,
+      "stop": "exit",
+      "files": 0
+    },
+    "P_files": {
+      "usage": {
+        "inputOther": 13889,
+        "output": 5432,
+        "inputCacheRead": 110592,
+        "inputCacheCreation": 0,
+        "total": 129913,
+        "requests": 6
+      },
+      "agents": 1,
+      "elapsed_s": 45.188,
+      "decided": true,
+      "decision_s": 39.435,
+      "stop": "exit",
+      "files": 6
+    }
+  },
+  "schedule": {
+    "city": {
+      "configs": [
+        {
+          "slots": 2,
+          "ubatch": 1024,
+          "continuous": true,
+          "priority": "short",
+          "grace_ms": 500
+        },
+        {
+          "slots": 2,
+          "ubatch": 2048,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 1800
+        },
+        {
+          "slots": 2,
+          "ubatch": 1024,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 1800
+        },
+        {
+          "slots": 4,
+          "ubatch": 2048,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 900
+        },
+        {
+          "slots": 3,
+          "ubatch": 1024,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 1800
+        },
+        {
+          "slots": 2,
+          "ubatch": 1024,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 1300
+        },
+        {
+          "slots": 2,
+          "ubatch": 512,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 1800
+        }
+      ],
+      "tags": {
+        "C_team": 0,
+        "C_table": 1,
+        "C_files": 1,
+        "J_team": 2,
+        "J_table": 3,
+        "J_files": 4,
+        "P_team": 5,
+        "P_table": 6,
+        "P_files": 2
+      },
+      "order": [
+        [
+          0,
+          4,
+          1,
+          6,
+          3,
+          5,
+          2
+        ],
+        [
+          2,
+          5,
+          3,
+          6,
+          1,
+          4,
+          0
+        ],
+        [
+          4,
+          1,
+          6,
+          3,
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    "batch": {
+      "configs": [
+        {
+          "slots": 1,
+          "ubatch": 2048,
+          "continuous": true,
+          "priority": "short",
+          "grace_ms": 0
+        },
+        {
+          "slots": 1,
+          "ubatch": 1024,
+          "continuous": true,
+          "priority": "short",
+          "grace_ms": 0
+        },
+        {
+          "slots": 1,
+          "ubatch": 2048,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 0
+        },
+        {
+          "slots": 2,
+          "ubatch": 2048,
+          "continuous": true,
+          "priority": "drain",
+          "grace_ms": 0
+        },
+        {
+          "slots": 1,
+          "ubatch": 512,
+          "continuous": true,
+          "priority": "short",
+          "grace_ms": 0
+        }
+      ],
+      "tags": {
+        "C_team": 0,
+        "C_table": 1,
+        "C_files": 2,
+        "J_team": 2,
+        "J_table": 3,
+        "J_files": 2,
+        "P_team": 1,
+        "P_table": 4,
+        "P_files": 1
+      },
+      "order": [
+        [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          3,
+          4,
+          2,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

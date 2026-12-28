@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+for n in 2 3 4 5; do
+  socat TCP4-LISTEN:443,bind=127.0.0.$n,reuseaddr,fork UNIX-CONNECT:/bridge/tls$n &
+done
+exec "$@"

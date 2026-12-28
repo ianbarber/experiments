@@ -1,0 +1,287 @@
+{
+  "heldout_ms": {
+    "prediction": {
+      "n": 7,
+      "mean": 8661.8886,
+      "median": 8671.86,
+      "range": [
+        8446.772,
+        8798.713
+      ],
+      "vs_rocm": 2.779655,
+      "vs_vulkan": 1.054182
+    },
+    "vulkan": {
+      "n": 3,
+      "mean": 9152.9683,
+      "median": 9141.718,
+      "range": [
+        9108.629,
+        9208.558
+      ],
+      "vs_rocm": 2.636788,
+      "vs_vulkan": 1.0
+    },
+    "control": {
+      "n": 7,
+      "mean": 8662.3086,
+      "median": 8661.873,
+      "range": [
+        8598.944,
+        8760.337
+      ],
+      "vs_rocm": 2.782859,
+      "vs_vulkan": 1.055397
+    },
+    "rocm": {
+      "n": 3,
+      "mean": 24105.5267,
+      "median": 24104.775,
+      "range": [
+        24101.584,
+        24110.221
+      ],
+      "vs_rocm": 1.0,
+      "vs_vulkan": 0.379249
+    },
+    "hip": {
+      "n": 3,
+      "mean": 17875.5673,
+      "median": 17884.856,
+      "range": [
+        17844.536,
+        17897.31
+      ],
+      "vs_rocm": 1.347776,
+      "vs_vulkan": 0.511143
+    }
+  },
+  "ratio_of_medians": 0.9988483439538921,
+  "paired_ms_prediction_minus_control": {
+    "n": 7,
+    "mean": -0.42,
+    "median": 38.376,
+    "range": [
+      -187.467,
+      79.695
+    ]
+  },
+  "prediction_wins": 3,
+  "development_reference_ms": 11993.705,
+  "arms": {
+    "control": {
+      "trials": 117,
+      "dev": 82,
+      "invalid": 2,
+      "distinct": 97,
+      "elapsed_s": 1211.169,
+      "benchmark_s": 991.97,
+      "post_hoc_after_vulkan": {
+        "first_dev_trial": 2,
+        "available_s": 46.657,
+        "queued_after": 112,
+        "other_engines": 36,
+        "occupied_s": 945.835,
+        "other_engines_s": 306.535
+      },
+      "engine_counts": {
+        "rocm": 18,
+        "hip": 22,
+        "vulkan": 77
+      },
+      "tokens": 3802182,
+      "excluding_hits": 273667,
+      "first_crossing": {
+        "1.1": {
+          "trial": 1,
+          "elapsed_s": 38.055,
+          "all_tokens": 258137,
+          "excluding_hits": 44540,
+          "ms": 10536.575
+        },
+        "2": {
+          "trial": 2,
+          "elapsed_s": 46.657,
+          "all_tokens": 315203,
+          "excluding_hits": 47960,
+          "ms": 4626.826
+        },
+        "2.5": {
+          "trial": 2,
+          "elapsed_s": 46.657,
+          "all_tokens": 315203,
+          "excluding_hits": 47960,
+          "ms": 4626.826
+        },
+        "2.7": {
+          "trial": 34,
+          "elapsed_s": 327.068,
+          "all_tokens": 872697,
+          "excluding_hits": 89479,
+          "ms": 4436.768
+        }
+      },
+      "first_test_of_submission": {
+        "trial": 22,
+        "elapsed_s": 218.639,
+        "all_tokens": 761874,
+        "excluding_hits": 81627,
+        "ms": 4472.09
+      },
+      "best": {
+        "trial": 62,
+        "elapsed_s": 643.342,
+        "all_tokens": 2067768,
+        "excluding_hits": 180864,
+        "ms": 4350.486
+      },
+      "submitted": {
+        "trial": 62,
+        "elapsed_s": 643.342,
+        "all_tokens": 2067768,
+        "excluding_hits": 180864,
+        "ms": 4350.486
+      },
+      "matching_dev_ms": {
+        "n": 5,
+        "mean": 4402.972,
+        "median": 4385.909,
+        "range": [
+          4350.486,
+          4472.09
+        ]
+      }
+    },
+    "prediction": {
+      "trials": 86,
+      "dev": 72,
+      "invalid": 0,
+      "distinct": 75,
+      "elapsed_s": 1162.522,
+      "benchmark_s": 741.115,
+      "post_hoc_after_vulkan": {
+        "first_dev_trial": 2,
+        "available_s": 97.421,
+        "queued_after": 82,
+        "other_engines": 10,
+        "occupied_s": 698.833,
+        "other_engines_s": 83.168
+      },
+      "engine_counts": {
+        "rocm": 4,
+        "hip": 9,
+        "vulkan": 73
+      },
+      "tokens": 10270454,
+      "excluding_hits": 554625,
+      "first_crossing": {
+        "1.1": {
+          "trial": 1,
+          "elapsed_s": 88.86,
+          "all_tokens": 305851,
+          "excluding_hits": 56427,
+          "ms": 9125.749
+        },
+        "2": {
+          "trial": 2,
+          "elapsed_s": 97.421,
+          "all_tokens": 326146,
+          "excluding_hits": 57634,
+          "ms": 4618.219
+        },
+        "2.5": {
+          "trial": 2,
+          "elapsed_s": 97.421,
+          "all_tokens": 326146,
+          "excluding_hits": 57634,
+          "ms": 4618.219
+        },
+        "2.7": {
+          "trial": 18,
+          "elapsed_s": 229.945,
+          "all_tokens": 1124850,
+          "excluding_hits": 123728,
+          "ms": 4399.801
+        }
+      },
+      "first_test_of_submission": {
+        "trial": 18,
+        "elapsed_s": 229.945,
+        "all_tokens": 1124850,
+        "excluding_hits": 123728,
+        "ms": 4399.801
+      },
+      "best": {
+        "trial": 67,
+        "elapsed_s": 918.136,
+        "all_tokens": 7577264,
+        "excluding_hits": 461247,
+        "ms": 4344.441
+      },
+      "submitted": {
+        "trial": 37,
+        "elapsed_s": 520.207,
+        "all_tokens": 3415548,
+        "excluding_hits": 297009,
+        "ms": 4349.221
+      },
+      "matching_dev_ms": {
+        "n": 5,
+        "mean": 4412.5788,
+        "median": 4420.932,
+        "range": [
+          4349.221,
+          4458.19
+        ]
+      }
+    }
+  },
+  "forecast_absolute_pct_error": {
+    "all": {
+      "n": 86,
+      "mean": 4.8191,
+      "median": 1.213,
+      "range": [
+        0.021436288148742374,
+        127.36037420486122
+      ]
+    },
+    "first_ten": {
+      "n": 10,
+      "mean": 21.7364,
+      "median": 8.0581,
+      "range": [
+        1.071843419966285,
+        127.36037420486122
+      ]
+    },
+    "last_ten": {
+      "n": 10,
+      "mean": 0.9123,
+      "median": 1.0083,
+      "range": [
+        0.13223947424515334,
+        1.5242336016441245
+      ]
+    },
+    "model_on_paired": {
+      "n": 80,
+      "mean": 2.8752,
+      "median": 1.156,
+      "range": [
+        0.021436288148742374,
+        44.124594703756586
+      ]
+    },
+    "previous_on_paired": {
+      "n": 80,
+      "mean": 6.7466,
+      "median": 1.2213,
+      "range": [
+        0.027016765163876466,
+        174.7790573895141
+      ]
+    },
+    "within_five": 70
+  }
+}
